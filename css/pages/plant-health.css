@@ -1,0 +1,59 @@
+/* Plant health catalogue
+   File: plant-health-products.html
+   Sections: hero and stats, search, nine category groups, product modal */
+
+body.page-plant-health { --cat: var(--ag-plant); }
+
+body.page-plant-health .cat-hero {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(255, 255, 255, 0.08), transparent 28%),
+    radial-gradient(circle at 88% 0%, rgba(227, 163, 60, 0.18), transparent 26%),
+    var(--ag-green-900);
+  color: #fff;
+}
+
+body.page-plant-health .cat-hero h1,
+body.page-plant-health .cat-hero p { color: #fff; }
+
+body.page-plant-health .cat-hero .ag-eyebrow { color: var(--ag-earth-400); }
+
+body.page-plant-health .cat-hero h1 {
+  display: grid;
+  margin: 0;
+  line-height: 1.05;
+}
+
+body.page-plant-health .cat-lead {
+  max-width: 66ch;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+body.page-plant-health .cat-stats {
+  display: grid;
+  gap: var(--ag-s3);
+  margin-top: var(--ag-s5);
+}
+
+body.page-plant-health .cat-stat {
+  padding: var(--ag-s4);
+  border-radius: var(--ag-r-md);
+  background: #fff;
+  color: var(--ag-ink);
+}
+
+body.page-plant-health .cat-stat b {
+  display: block;
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ag-green-900);
+}
+
+body.page-plant-health .cat-stat span {
+  font-size: var(--ag-fs-sm);
+  font-weight: 600;
+  color: var(--ag-muted);
+}
+
+@media (min-width: 700px) {
+  body.page-plant-health .cat-stats { grid-template-columns: repeat(3, 1fr); }
+}

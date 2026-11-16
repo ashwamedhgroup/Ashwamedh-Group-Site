@@ -1,0 +1,43 @@
+/* Company profile
+   File: company-profile.html
+   Sections: brochure gallery, introduction, organic cultivation, inputs, benefits */
+
+body.page-company-profile .brochures {
+  display: grid;
+  gap: var(--ag-s4);
+}
+
+body.page-company-profile .brochure {
+  position: relative;
+  display: block;
+  border-radius: var(--ag-r-lg);
+  overflow: hidden;
+  border: 1px solid var(--ag-line);
+}
+
+body.page-company-profile .brochure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform var(--ag-t) var(--ag-ease);
+}
+
+body.page-company-profile .brochure:hover img,
+body.page-company-profile .brochure:focus-visible img { transform: scale(1.04); }
+
+body.page-company-profile .brochure span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: var(--ag-s4);
+  background: linear-gradient(transparent, var(--ag-green-900));
+  color: #fff;
+  font-weight: 700;
+}
+
+@media (min-width: 800px) {
+  body.page-company-profile .brochures { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.page-company-profile .brochure img { transition: none; }
+}

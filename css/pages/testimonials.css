@@ -1,0 +1,60 @@
+/* Testimonials
+   File: testimonials.html
+   Sections: client films, click-to-load players */
+
+body.page-testimonials .films {
+  display: grid;
+  gap: var(--ag-s5);
+}
+
+body.page-testimonials .yt {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ag-r-lg);
+  overflow: hidden;
+  background: var(--ag-green-900) center / cover no-repeat;
+  cursor: pointer;
+  position: relative;
+}
+
+body.page-testimonials .yt img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.page-testimonials .yt i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 4.5rem;
+  height: 4.5rem;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--ag-green-700);
+  box-shadow: var(--ag-sh-2);
+}
+
+body.page-testimonials .yt i::before {
+  content: "";
+  position: absolute;
+  left: 1.85rem;
+  top: 1.45rem;
+  border-style: solid;
+  border-width: 0.8rem 0 0.8rem 1.3rem;
+  border-color: transparent transparent transparent #fff;
+}
+
+body.page-testimonials .yt-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--ag-r-lg);
+}
+
+@media (min-width: 800px) {
+  body.page-testimonials .films { grid-template-columns: 1fr 1fr; }
+}

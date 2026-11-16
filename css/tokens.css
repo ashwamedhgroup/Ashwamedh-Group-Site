@@ -1,0 +1,126 @@
+/* Ashwamedh Group — design tokens
+   Colours, type, space, radius, shadow, motion, dark mode.
+   Loaded on redesigned pages only. Do not load css/ag-design.css. */
+
+:root {
+  --ag-green-900: #0b3d26;
+  --ag-green-800: #0f4f32;
+  --ag-green-700: #176b45;
+  --ag-green-500: #3e9b6b;
+  --ag-green-100: #dcebe1;
+  --ag-green-50: #ebf3ee;
+  --ag-leaf: #88b44e; /* decorative only — never text or buttons */
+
+  --ag-earth-600: #9a5510;
+  --ag-earth-400: #e3a33c;
+  --ag-earth-100: #fbebd0;
+  --ag-on-earth: #2a1a00;
+
+  --ag-plant: #247a43;
+  --ag-human: #0b63a8;
+  --ag-animal: #9a5510;
+
+  --ag-bg: #f7f9f6;
+  --ag-surface: #ffffff;
+  --ag-surface-2: #f1f5f2;
+  --ag-ink: #17251d;
+  --ag-muted: #55655c;
+  --ag-line: #e5ebe6;
+  --ag-on-primary: #ffffff;
+
+  --ag-danger: #b42318;
+  --ag-danger-soft: #fde8e4;
+
+  --ag-font-ui: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ag-font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+
+  --ag-fs-xs: 0.75rem;
+  --ag-fs-sm: 0.875rem;
+  --ag-fs-md: 1rem;
+  --ag-fs-lg: 1.125rem;
+  --ag-fs-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --ag-fs-2xl: clamp(1.6rem, 1.3rem + 1.2vw, 2.25rem);
+  --ag-fs-3xl: clamp(2rem, 1.5rem + 2.2vw, 3.25rem);
+  --ag-fs-4xl: clamp(2.4rem, 1.6rem + 3vw, 4.25rem);
+
+  --ag-s1: 0.25rem;
+  --ag-s2: 0.5rem;
+  --ag-s3: 0.75rem;
+  --ag-s4: 1rem;
+  --ag-s5: 1.5rem;
+  --ag-s6: 2rem;
+  --ag-s7: 3rem;
+  --ag-s8: 4.5rem;
+  --ag-s9: 6rem;
+
+  --ag-r-sm: 8px;
+  --ag-r-md: 12px;
+  --ag-r-lg: 20px;
+  --ag-r-xl: 28px;
+  --ag-r-pill: 999px;
+
+  --ag-sh-1: 0 1px 2px rgba(15, 79, 50, 0.06), 0 2px 8px rgba(15, 79, 50, 0.05);
+  --ag-sh-2: 0 6px 18px rgba(15, 79, 50, 0.09), 0 2px 4px rgba(15, 79, 50, 0.05);
+  --ag-sh-3: 0 18px 44px rgba(11, 61, 38, 0.16);
+
+  --ag-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ag-t: 0.22s;
+  --ag-touch: 44px;
+  --ag-focus: 0 0 0 3px var(--ag-surface), 0 0 0 5px var(--ag-green-700);
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --ag-bg: #0e1511;
+  --ag-surface: #151f19;
+  --ag-surface-2: #1b2820;
+  --ag-ink: #e8efea;
+  --ag-muted: #a3b3a9;
+  --ag-line: #26352b;
+  --ag-green-700: #4fb27f;
+  --ag-green-800: #6cc794;
+  --ag-green-50: #17271e;
+  --ag-green-100: #1f3628;
+  --ag-on-primary: #07140d;
+  --ag-earth-600: #f0b65a;
+  --ag-earth-100: #2e2412;
+  --ag-plant: #6cc794;
+  --ag-human: #8ec4ef;
+  --ag-animal: #f0b65a;
+  --ag-danger: #ffb4a8;
+  --ag-danger-soft: #3a201c;
+  --ag-sh-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --ag-sh-2: 0 8px 22px rgba(0, 0, 0, 0.45);
+  --ag-sh-3: 0 20px 50px rgba(0, 0, 0, 0.6);
+  --ag-focus: 0 0 0 3px var(--ag-surface), 0 0 0 5px var(--ag-green-700);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ag-bg: #0e1511;
+    --ag-surface: #151f19;
+    --ag-surface-2: #1b2820;
+    --ag-ink: #e8efea;
+    --ag-muted: #a3b3a9;
+    --ag-line: #26352b;
+    --ag-green-700: #4fb27f;
+    --ag-green-800: #6cc794;
+    --ag-green-50: #17271e;
+    --ag-green-100: #1f3628;
+    --ag-on-primary: #07140d;
+    --ag-earth-600: #f0b65a;
+    --ag-earth-100: #2e2412;
+    --ag-plant: #6cc794;
+    --ag-human: #8ec4ef;
+    --ag-animal: #f0b65a;
+    --ag-danger: #ffb4a8;
+    --ag-danger-soft: #3a201c;
+    --ag-sh-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --ag-sh-2: 0 8px 22px rgba(0, 0, 0, 0.45);
+    --ag-sh-3: 0 20px 50px rgba(0, 0, 0, 0.6);
+    --ag-focus: 0 0 0 3px var(--ag-surface), 0 0 0 5px var(--ag-green-700);
+    color-scheme: dark;
+  }
+}

@@ -1,0 +1,243 @@
+/* ==========================================================================
+   Ashwamedh Group — unified design layer  (css/ag-design.css)
+   Load LAST on every page:  bootstrap.min.css → style.css → site-nav.css → ag-design.css
+   Opt-in per page: add class="ag" to <body>. Remove the class to roll back.
+   Fonts: Plus Jakarta Sans (UI/body) + Playfair Display (display headings only)
+   ========================================================================== */
+
+/* ---------- 1. TOKENS ---------- */
+:root {
+  /* brand */
+  --ag-green-900: #0B3D26;
+  --ag-green-800: #0F4F32;   /* hover / hero */
+  --ag-green-700: #176B45;   /* PRIMARY (matches live navbar) */
+  --ag-green-500: #3E9B6B;
+  --ag-green-100: #DCEBE1;
+  --ag-green-50:  #EBF3EE;
+  --ag-leaf:      #88B44E;   /* legacy template green: decorative only, never text */
+  --ag-earth-600: #9A5510;   /* accent text on light (AA 5.7:1 on white, 4.9:1 on earth-100) */
+  --ag-earth-400: #E3A33C;   /* accent fill (turmeric) – use dark text on it */
+  --ag-earth-100: #FBEBD0;
+
+  /* neutrals / surfaces (light) */
+  --ag-bg:       #F7F9F6;
+  --ag-surface:  #FFFFFF;
+  --ag-surface-2:#F1F5F2;
+  --ag-ink:      #17251D;    /* 15.5:1 on white */
+  --ag-muted:    #55655C;    /* 6.1:1 on white */
+  --ag-line:     #E5EBE6;
+  --ag-on-primary:#FFFFFF;
+
+  /* status */
+  --ag-success:#198754; --ag-warn:#B45309; --ag-danger:#B42318; --ag-info:#0B63A8;
+
+  /* type */
+  --ag-font-ui:   "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ag-font-display:"Playfair Display", Georgia, serif;
+  --ag-fs-xs: .75rem;  --ag-fs-sm: .875rem; --ag-fs-md: 1rem;
+  --ag-fs-lg: 1.125rem; --ag-fs-xl: clamp(1.25rem, 1.1rem + .6vw, 1.5rem);
+  --ag-fs-2xl: clamp(1.6rem, 1.3rem + 1.2vw, 2.25rem);
+  --ag-fs-3xl: clamp(2rem, 1.5rem + 2.2vw, 3.25rem);
+  --ag-fs-4xl: clamp(2.4rem, 1.7rem + 3.4vw, 4.25rem);
+
+  /* spacing (4px base) */
+  --ag-s1:.25rem; --ag-s2:.5rem; --ag-s3:.75rem; --ag-s4:1rem; --ag-s5:1.5rem;
+  --ag-s6:2rem;   --ag-s7:3rem;  --ag-s8:4.5rem; --ag-s9:6rem;
+
+  /* radius / shadow / motion */
+  --ag-r-sm:8px; --ag-r-md:12px; --ag-r-lg:20px; --ag-r-xl:28px; --ag-r-pill:999px;
+  --ag-sh-1: 0 1px 2px rgba(15,79,50,.06), 0 2px 8px rgba(15,79,50,.05);
+  --ag-sh-2: 0 6px 18px rgba(15,79,50,.09), 0 2px 4px rgba(15,79,50,.05);
+  --ag-sh-3: 0 18px 44px rgba(11,61,38,.16);
+  --ag-ease: cubic-bezier(.2,.7,.2,1);
+  --ag-t: .22s;
+
+  --ag-touch: 44px;          /* min hit target */
+  --ag-focus: 0 0 0 3px var(--ag-surface), 0 0 0 5px var(--ag-green-700);
+}
+
+/* dark mode: automatic by OS, or force with <html data-theme="dark|light"> */
+:root[data-theme="dark"] {
+  --ag-bg:#0E1511; --ag-surface:#151F19; --ag-surface-2:#1B2820; --ag-ink:#E8EFEA;
+  --ag-muted:#A3B3A9; --ag-line:#26352B; --ag-green-700:#4FB27F; --ag-green-800:#6CC794;
+  --ag-green-50:#17271E; --ag-green-100:#1F3628; --ag-on-primary:#07140D;
+  --ag-earth-600:#F0B65A; --ag-earth-100:#2E2412;
+  --ag-sh-1:0 1px 2px rgba(0,0,0,.4); --ag-sh-2:0 8px 22px rgba(0,0,0,.45); --ag-sh-3:0 20px 50px rgba(0,0,0,.6);
+  --ag-focus: 0 0 0 3px var(--ag-surface), 0 0 0 5px var(--ag-green-700);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ag-bg:#0E1511; --ag-surface:#151F19; --ag-surface-2:#1B2820; --ag-ink:#E8EFEA;
+    --ag-muted:#A3B3A9; --ag-line:#26352B; --ag-green-700:#4FB27F; --ag-green-800:#6CC794;
+    --ag-green-50:#17271E; --ag-green-100:#1F3628; --ag-on-primary:#07140D;
+    --ag-earth-600:#F0B65A; --ag-earth-100:#2E2412;
+    --ag-sh-1:0 1px 2px rgba(0,0,0,.4); --ag-sh-2:0 8px 22px rgba(0,0,0,.45); --ag-sh-3:0 20px 50px rgba(0,0,0,.6);
+  }
+}
+
+/* ---------- 2. BASE ---------- */
+body.ag {
+  font-family: var(--ag-font-ui); font-size: var(--ag-fs-md); line-height: 1.6;
+  color: var(--ag-ink); background: var(--ag-bg);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+body.ag h1, body.ag h2, body.ag h3 { font-family: var(--ag-font-display); color: var(--ag-ink); letter-spacing: -.01em; }
+body.ag h4, body.ag h5, body.ag h6 { font-family: var(--ag-font-ui); font-weight: 700; color: var(--ag-ink); }
+body.ag h1, body.ag .display-2 { font-size: var(--ag-fs-4xl); font-weight: 800; line-height: 1.08; }
+body.ag h2, body.ag .display-5, body.ag .display-6 { font-size: var(--ag-fs-2xl); font-weight: 800; line-height: 1.2; }
+body.ag h3 { font-size: var(--ag-fs-xl); font-weight: 700; }
+body.ag p  { color: var(--ag-muted); max-width: 70ch; }
+body.ag .text-center p, body.ag p.mx-auto { margin-inline: auto; }
+body.ag a:not(.btn) { color: var(--ag-green-700); text-underline-offset: 3px; }
+body.ag a:not(.btn):hover { color: var(--ag-green-800); }
+body.ag .text-primary { color: var(--ag-green-700) !important; }
+body.ag .text-dark    { color: var(--ag-ink) !important; }
+body.ag .bg-light     { background: var(--ag-surface-2) !important; }
+body.ag .bg-white     { background: var(--ag-surface) !important; }
+/* eyebrow: replaces the big green Playfair "Founder / Chairman" labels */
+body.ag .ag-eyebrow, body.ag .text-uppercase.text-success {
+  font: 700 var(--ag-fs-xs)/1 var(--ag-font-ui); letter-spacing: .16em; text-transform: uppercase; color: var(--ag-earth-600) !important;
+}
+body.ag :focus-visible { outline: none; box-shadow: var(--ag-focus); border-radius: var(--ag-r-sm); }
+.ag-skip { position:absolute; left:-999px; top:8px; background:var(--ag-green-800); color:#fff; padding:.6rem 1rem; border-radius:var(--ag-r-sm); z-index:2000 }
+.ag-skip:focus { left:8px }
+
+/* ---------- 3. LAYOUT HELPERS ---------- */
+.ag-section { padding-block: clamp(3rem, 6vw, 6rem); }
+.ag-wrap    { width: min(1200px, 100% - clamp(1.5rem, 5vw, 4rem)); margin-inline: auto; }
+.ag-grid    { display:grid; gap: var(--ag-s5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+
+/* section title: keeps the existing .section-title markup, drops the dot-on-line gimmick */
+body.ag .section-title { padding: 0; margin-bottom: var(--ag-s7); position: relative; }
+body.ag .section-title::before { content:""; display:block; width:48px; height:4px; border-radius:4px; background:linear-gradient(90deg,var(--ag-green-700),var(--ag-earth-400)); margin:0 0 var(--ag-s4); }
+body.ag .section-title.text-center::before, body.ag .section-title.mx-auto::before { margin-inline:auto; }
+body.ag .section-title::after { display:none !important; }
+
+/* ---------- 4. BUTTONS ---------- */
+body.ag .btn { min-height: var(--ag-touch); display:inline-flex; align-items:center; justify-content:center; gap:.5rem;
+  font: 700 var(--ag-fs-sm)/1 var(--ag-font-ui); border-radius: var(--ag-r-pill); padding: .75rem 1.4rem; border:1.5px solid transparent;
+  transition: transform var(--ag-t) var(--ag-ease), box-shadow var(--ag-t) var(--ag-ease), background var(--ag-t), color var(--ag-t), border-color var(--ag-t); }
+body.ag .btn:active { transform: translateY(1px) scale(.99); }
+body.ag .btn-primary { background: var(--ag-green-700); border-color: var(--ag-green-700); color: var(--ag-on-primary); }
+body.ag .btn-primary:hover { background: var(--ag-green-800); border-color: var(--ag-green-800); color: var(--ag-on-primary); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(23,107,69,.28); }
+body.ag .btn-dark { background: var(--ag-ink); border-color: var(--ag-ink); color: var(--ag-bg); }
+body.ag .btn-dark:hover { background: var(--ag-green-800); border-color: var(--ag-green-800); color:#fff; transform: translateY(-1px); }
+body.ag .btn-outline-primary { color: var(--ag-green-700); border-color: var(--ag-green-700); background: transparent; }
+body.ag .btn-outline-primary:hover { background: var(--ag-green-50); color: var(--ag-green-800); }
+body.ag .ag-btn-accent { background: var(--ag-earth-400); border-color: var(--ag-earth-400); color:#2A1A00; }
+body.ag .ag-btn-accent:hover { filter: brightness(.95); color:#2A1A00; }
+body.ag .ag-btn-light { background: transparent; border-color: rgba(255,255,255,.55); color:#fff; }
+body.ag .ag-btn-light:hover { background: rgba(255,255,255,.12); color:#fff; }
+body.ag .btn-square { width: var(--ag-touch); height: var(--ag-touch); padding:0; border-radius: var(--ag-r-md); }
+
+/* ---------- 5. FORMS ---------- */
+body.ag .form-control, body.ag .form-select {
+  min-height: 48px; border-radius: var(--ag-r-md); border:1.5px solid var(--ag-line);
+  background: var(--ag-surface); color: var(--ag-ink); font-family: var(--ag-font-ui); }
+body.ag .form-control:focus, body.ag .form-select:focus { border-color: var(--ag-green-700); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ag-green-700) 18%, transparent); }
+body.ag .form-floating > label { color: var(--ag-muted); }
+body.ag .invalid-feedback, body.ag .ag-error { color: var(--ag-danger); font-size: var(--ag-fs-sm); }
+
+/* ---------- 6. CARDS (generic, store, team, pillar) ---------- */
+body.ag .card, body.ag .store-item, body.ag .team .member, body.ag .ag-card {
+  background: var(--ag-surface); border: 1px solid var(--ag-line); border-radius: var(--ag-r-lg); box-shadow: var(--ag-sh-1);
+  transition: transform var(--ag-t) var(--ag-ease), box-shadow var(--ag-t) var(--ag-ease), border-color var(--ag-t); overflow:hidden; }
+body.ag .store-item:hover, body.ag .team .member:hover, body.ag .ag-card:hover { transform: translateY(-4px); box-shadow: var(--ag-sh-2); border-color: var(--ag-green-100); }
+body.ag .store-item { padding: var(--ag-s2); text-align:left; }
+body.ag .store-item img { width:100%; height:auto; aspect-ratio: 16/10; object-fit:cover; border-radius: calc(var(--ag-r-lg) - 6px); }
+body.ag .store-item h4, body.ag .store-item h5 { margin: var(--ag-s4) var(--ag-s3) var(--ag-s1); font-size: var(--ag-fs-lg); }
+body.ag .store-item p { margin-inline: var(--ag-s3); font-size: var(--ag-fs-sm); }
+body.ag .store-item .btn { margin: var(--ag-s3); }
+body.ag .team .member { padding: var(--ag-s5); }
+body.ag .team .member img { border-radius: 50%; aspect-ratio:1; object-fit:cover; width:60%; box-shadow: 0 0 0 4px var(--ag-green-50), 0 0 0 5px var(--ag-green-100); }
+body.ag .team .member .social a { color: var(--ag-muted); } body.ag .team .member .social a:hover { color: var(--ag-green-700); }
+body.ag .team .member span, body.ag .team .member p { color: var(--ag-muted); font-style: normal; font-size: var(--ag-fs-sm); }
+body.ag .border-ex { background: var(--ag-surface); border-radius: var(--ag-r-xl); box-shadow: var(--ag-sh-2); padding: clamp(1.25rem,3vw,3rem); }
+
+/* badges (e.g. Human Health "coming soon") */
+.ag-badge { display:inline-flex; align-items:center; gap:.35rem; padding:.3rem .7rem; border-radius:var(--ag-r-pill); font:700 var(--ag-fs-xs)/1 var(--ag-font-ui); letter-spacing:.04em; }
+.ag-badge--soon { background: var(--ag-earth-100); color: var(--ag-earth-600); }
+.ag-badge--new  { background: var(--ag-green-50); color: var(--ag-green-700); }
+
+/* ---------- 7. PAGE BANNER ---------- */
+body.ag .page-header { position:relative; isolation:isolate; padding-block: clamp(3.5rem,8vw,7rem); background-size:cover; background-position:center; }
+body.ag .page-header::before { content:""; position:absolute; inset:0; z-index:-1;
+  background: linear-gradient(115deg, rgba(11,61,38,.92) 0%, rgba(23,107,69,.78) 55%, rgba(23,107,69,.45) 100%); }
+body.ag .page-header h1, body.ag .page-header .display-2, body.ag .page-header .breadcrumb-item,
+body.ag .page-header .breadcrumb-item a, body.ag .page-header .breadcrumb-item.active { color:#fff !important; }
+body.ag .page-header .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,.6); }
+/* fixes the dark-title-on-green contrast issue on Human/Animal Health & Testimonials */
+
+/* ---------- 8. MODALS (product popups) ---------- */
+body.ag .modal-content { background: var(--ag-surface); color: var(--ag-ink); border:0; border-radius: var(--ag-r-xl); box-shadow: var(--ag-sh-3); overflow:hidden; }
+body.ag .modal-header, body.ag .modal-header.bg-info { background: var(--ag-green-800) !important; color:#fff; border:0; padding: var(--ag-s5); }
+body.ag .modal-header .modal-title { color:#fff; font-weight:800; }
+body.ag .modal-header .btn-close { filter: invert(1) grayscale(1) brightness(2); opacity:.9; min-width:var(--ag-touch); min-height:var(--ag-touch); }
+body.ag .modal-body { padding: var(--ag-s5); }
+body.ag .modal-body table { width:100%; border-collapse:separate; border-spacing:0; border:1px solid var(--ag-line); border-radius:var(--ag-r-md); overflow:hidden; }
+body.ag .modal-body th { background: var(--ag-surface-2); font-weight:700; }
+body.ag .modal-body th, body.ag .modal-body td { border:0; border-bottom:1px solid var(--ag-line); padding:.7rem .9rem; }
+body.ag .modal-body tr:hover td { background: var(--ag-green-50); }
+body.ag .modal-body td:first-child { font-weight:700; }
+body.ag .modal-body .text-primary, body.ag .modal-body [style*="#007BFF"], body.ag .modal-body [style*="#007bff"] { color: var(--ag-green-700) !important; }
+@media (max-width: 575.98px){ body.ag .modal-dialog { margin:0; min-height:100%; } body.ag .modal-content { border-radius:0; min-height:100dvh; } }
+
+/* ---------- 9. TOAST / EMPTY / SKELETON ---------- */
+.ag-toast { position:fixed; inset:auto 1rem 1rem auto; max-width: 22rem; background: var(--ag-ink); color: var(--ag-bg);
+  padding:.9rem 1.1rem; border-radius: var(--ag-r-md); box-shadow: var(--ag-sh-3); animation: ag-up .3s var(--ag-ease); z-index:1080; }
+.ag-empty { text-align:center; padding: var(--ag-s8) var(--ag-s5); color: var(--ag-muted); border:1.5px dashed var(--ag-line); border-radius: var(--ag-r-lg); }
+.ag-skel { background: linear-gradient(90deg, var(--ag-surface-2) 25%, var(--ag-line) 37%, var(--ag-surface-2) 63%); background-size:400% 100%; animation: ag-shimmer 1.4s infinite; border-radius: var(--ag-r-md); }
+@keyframes ag-shimmer { 0%{background-position:100% 0} 100%{background-position:0 0} }
+@keyframes ag-up { from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none} }
+.js .ag-reveal { opacity:0; transform:translateY(14px); transition: opacity .6s var(--ag-ease), transform .6s var(--ag-ease); }
+.js .ag-reveal.is-in { opacity:1; transform:none; }
+
+/* ---------- 10. HERO (home) ---------- */
+.ag-hero { position:relative; isolation:isolate; color:#fff; background: var(--ag-green-900); overflow:hidden; }
+.ag-hero::before { content:""; position:absolute; inset:0; z-index:-1;
+  background: radial-gradient(60% 80% at 85% 10%, rgba(227,163,60,.22), transparent 60%), radial-gradient(70% 90% at 0% 100%, rgba(62,155,107,.35), transparent 60%); }
+body.ag .ag-hero h1 { color:#fff; max-width: 16ch; }
+body.ag .ag-hero p { color: rgba(255,255,255,.86); font-size: var(--ag-fs-lg); }
+body.ag .ag-hero .ag-eyebrow { color: var(--ag-earth-400) !important; }
+.ag-hero__grid { display:grid; gap:var(--ag-s7); align-items:center; padding-block: clamp(3rem,7vw,6.5rem); }
+@media (min-width: 992px){ .ag-hero__grid { grid-template-columns: 1.05fr .95fr; } }
+.ag-hero__media { border-radius: var(--ag-r-xl); overflow:hidden; box-shadow: var(--ag-sh-3); aspect-ratio: 4/3; }
+.ag-hero__media img { width:100%; height:100%; object-fit:cover; }
+.ag-stats { display:grid; grid-template-columns: repeat(3,1fr); gap:var(--ag-s3); margin-top:var(--ag-s6); }
+.ag-stat { background: rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); border-radius:var(--ag-r-md); padding:var(--ag-s4); backdrop-filter: blur(6px); }
+.ag-stat b { display:block; font-size: var(--ag-fs-xl); font-variant-numeric: tabular-nums; }
+.ag-stat span { font-size: var(--ag-fs-xs); opacity:.8; }
+
+/* pillar cards (replaces the Owl carousel: 3 items need no carousel) */
+.ag-pillar { display:flex; flex-direction:column; text-decoration:none; color:inherit; }
+.ag-pillar__img { aspect-ratio: 16/10; background-size:cover; background-position:center; }
+.ag-pillar__body { padding: var(--ag-s5); display:flex; flex-direction:column; gap: var(--ag-s3); flex:1; }
+.ag-pillar__body h3 { margin:0; }
+.ag-pillar__body .btn { margin-top:auto; align-self:flex-start; }
+.ag-pillar--plant  { --accent: #247A43; } .ag-pillar--human { --accent:#0B63A8; } .ag-pillar--animal { --accent:#9A5510; }
+body.ag .ag-pillar .ag-eyebrow { color: var(--accent) !important; }
+
+/* ---------- 11. FOOTER ---------- */
+body.ag .footer, body.ag footer.bg-light { background: var(--ag-green-900) !important; color: rgba(255,255,255,.82); }
+body.ag .footer h4, body.ag .footer h5, body.ag footer.bg-light h4, body.ag footer.bg-light h5 { color:#fff; }
+body.ag .footer a, body.ag footer.bg-light a, body.ag .footer p, body.ag footer.bg-light p, body.ag footer.bg-light .text-dark { color: rgba(255,255,255,.82) !important; }
+body.ag .footer a:hover, body.ag footer.bg-light a:hover { color:#fff !important; }
+body.ag footer .btn-square { background: rgba(255,255,255,.1); border-color: transparent; color:#fff; }
+body.ag footer .btn-square:hover { background: var(--ag-earth-400); color:#2A1A00; }
+body.ag footer :focus-visible { box-shadow: 0 0 0 3px var(--ag-green-900), 0 0 0 5px #fff; }
+body.ag .copyright { background: #072A1A !important; color: rgba(255,255,255,.7); }
+
+/* ---------- 12. NAVBAR TOKEN BRIDGE (site-nav.css keeps its own rules; just aligns colours) ---------- */
+body.ag .site-nav { --sn-g1: var(--ag-green-700); --sn-g1-dk: var(--ag-green-800); --sn-tx: var(--ag-ink); --sn-bd: var(--ag-line); --sn-tint: var(--ag-green-50); --sn-tint2: var(--ag-green-100); }
+body.ag .site-nav, body.ag header.site-nav { background-color: color-mix(in srgb, var(--ag-surface) 90%, transparent); }
+
+/* ---------- 13. PLANT-HEALTH BRIDGE (so both systems share tokens) ---------- */
+body.ag.ph-page { --ph-green: var(--ag-green-700); --ph-green-dark: var(--ag-green-900); --ph-green-soft: var(--ag-green-50);
+  --ph-bg: var(--ag-bg); --ph-card: var(--ag-surface); --ph-ink: var(--ag-ink); --ph-muted: var(--ag-muted); --ph-line: var(--ag-line); }
+
+/* ---------- 14. MOTION / PRINT / A11Y ---------- */
+@media (prefers-reduced-motion: reduce) {
+  body.ag *, body.ag *::before, body.ag *::after { animation-duration:.001ms !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
+  .js .ag-reveal { opacity:1; transform:none; }
+}
+@media print { .site-nav, footer, .ag-toast { display:none !important; } body.ag { background:#fff; } }

@@ -1,0 +1,9 @@
+/* Group of companies
+   File: group-of-companies.html
+   Sections: Agritech, Agrochemicals, Medicare */
+
+body.page-group-of-companies .company + .company {
+  border-top: 1px solid var(--ag-line);
+}
+
+body.page-group-of-companies .company h2 { margin-bottom: var(--ag-s2); }

@@ -1,0 +1,42 @@
+/* Thank you
+   File: thankyou.html
+   Sections: success state */
+
+body.page-thankyou .thanks {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding-block: var(--ag-s7);
+}
+
+body.page-thankyou .mark {
+  width: 5.5rem;
+  height: 5.5rem;
+  margin-inline: auto;
+  border-radius: 50%;
+  background: var(--ag-green-50);
+  display: grid;
+  place-items: center;
+}
+
+body.page-thankyou .mark svg { width: 3rem; height: 3rem; }
+
+html.js body.page-thankyou .mark circle,
+html.js body.page-thankyou .mark path {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: ag-draw 0.8s var(--ag-ease) forwards;
+}
+
+html.js body.page-thankyou .mark path { animation-delay: 0.35s; }
+
+@keyframes ag-draw { to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html.js body.page-thankyou .mark circle,
+  html.js body.page-thankyou .mark path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

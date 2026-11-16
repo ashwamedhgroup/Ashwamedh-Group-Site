@@ -1,0 +1,30 @@
+/* Success stories
+   File: successStories.html
+   Sections: photo slider, company history */
+
+body.page-success-stories .story-slider {
+  border-radius: var(--ag-r-xl);
+  overflow: hidden;
+  background: var(--ag-surface);
+}
+
+body.page-success-stories .story-slider img {
+  display: block;
+  width: 100%;
+  height: clamp(16rem, 48vw, 32rem);
+  object-fit: cover;
+}
+
+body.page-success-stories .swiper-button-prev,
+body.page-success-stories .swiper-button-next {
+  width: var(--ag-touch);
+  height: var(--ag-touch);
+  border-radius: 50%;
+  background: var(--ag-surface);
+  color: var(--ag-green-700);
+}
+
+body.page-success-stories .swiper-button-prev::after,
+body.page-success-stories .swiper-button-next::after { font-size: 1rem; font-weight: 700; }
+
+body.page-success-stories .swiper-pagination-bullet-active { background: var(--ag-green-700); }

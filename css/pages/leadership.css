@@ -1,0 +1,18 @@
+/* Leadership
+   File: leadership.html
+   Sections: portrait banner, roles, biography */
+
+body.page-leadership .banner {
+  margin: 0 0 var(--ag-s6);
+  border-radius: var(--ag-r-xl);
+  overflow: hidden;
+}
+
+body.page-leadership .banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+body.page-leadership .bio { max-width: 72ch; }
+body.page-leadership .bio p { color: var(--ag-muted); }

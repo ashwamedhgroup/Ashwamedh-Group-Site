@@ -1,0 +1,157 @@
+[26-Dec-2024 07:30:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 9
+[26-Dec-2024 07:30:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 9
+[26-Dec-2024 07:30:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 9
+[26-Dec-2024 07:30:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 9
+[26-Dec-2024 07:31:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 9
+[26-Dec-2024 07:31:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 9
+[26-Dec-2024 07:32:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'orderms.orders' doesn't exist in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:18
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(18): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 18
+[26-Dec-2024 07:33:05 UTC] PHP Warning:  Undefined variable $completedCount in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 104
+[26-Dec-2024 07:33:05 UTC] PHP Warning:  Undefined variable $pendingCount in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 108
+[26-Dec-2024 07:33:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'orderms.orders' doesn't exist in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:19
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(19): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 19
+[26-Dec-2024 07:33:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'orderms.orders' doesn't exist in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php:19
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php(19): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/index.php on line 19
+[26-Dec-2024 07:35:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php on line 9
+[26-Dec-2024 07:35:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php on line 9
+[26-Dec-2024 07:36:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:36:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:37:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:37:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:37:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:37:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:38:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:38:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:38:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:40:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:40:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:40:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:40:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:40:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:8
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(8): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 8
+[26-Dec-2024 07:40:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php on line 9
+[26-Dec-2024 07:41:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php:9
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php(9): mysqli->__construct()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/completed_orders.php on line 9
+[05-Apr-2025 04:30:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 's ', 'Dhodambe ', ' ', ' ', 'Ramesh Shinde', 'Pending', '', '', '')' at line 2 in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:32
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 32
+[05-Apr-2025 04:30:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 's ', 'Dhodambe ', ' ', ' ', 'Ramesh Shinde', 'Pending', '', '', '')' at line 2 in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:32
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 32
+[05-Apr-2025 04:30:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 's ', 'Dhodambe ', ' ', ' ', 'Ramesh Shinde', 'Pending', '', '', '')' at line 2 in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:32
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 32
+[05-Apr-2025 04:32:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 's ', 'Dhodambe ', ' ', ' ', 'Ramesh Shinde', 'Pending', '', '', '')' at line 2 in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php:32
+Stack trace:
+#0 /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php(32): mysqli->query()
+#1 {main}
+  thrown in /home/gggrb5xx2f0e/public_html/ashwamedhagrochemicals.com/new_order.php on line 32

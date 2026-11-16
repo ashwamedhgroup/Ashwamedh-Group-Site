@@ -1,0 +1,5 @@
+/* Human health catalogue
+   File: human-health-products.html
+   Sections: search, lozenges, ayurvedic medicines, product modal */
+
+body.page-human-health { --cat: var(--ag-human); }

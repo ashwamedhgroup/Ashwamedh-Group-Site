@@ -1,0 +1,5 @@
+/* Animal health catalogue
+   File: animal-health-products.html
+   Sections: search, poultry, veterinary, product modal */
+
+body.page-animal-health { --cat: var(--ag-animal); }

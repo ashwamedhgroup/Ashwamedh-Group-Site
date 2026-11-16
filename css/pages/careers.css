@@ -1,0 +1,13 @@
+/* Careers
+   File: careers.html
+   Sections: introduction, application form */
+
+body.page-careers .intro { max-width: 68ch; font-size: 1.0625rem; }
+
+body.page-careers .career-frame {
+  width: 100%;
+  height: min(1400px, 180vh);
+  border: 0;
+  border-radius: var(--ag-r-lg);
+  background: var(--ag-surface);
+}
