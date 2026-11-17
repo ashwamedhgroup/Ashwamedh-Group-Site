@@ -406,12 +406,12 @@ body.page-about-company .pillar-num {
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.05em;
-  color: transparent;
-  -webkit-text-stroke: 1.5px color-mix(in srgb, var(--accent) 38%, transparent);
-  transition: color 0.6s var(--sm), -webkit-text-stroke-color 0.6s;
+  color: color-mix(in srgb, var(--accent) 22%, transparent);
+  -webkit-text-stroke: 0;
+  transition: color 0.6s var(--sm);
   pointer-events: none;
 }
-body.page-about-company .pillar-card:hover .pillar-num { color: color-mix(in srgb, var(--accent) 12%, transparent); }
+body.page-about-company .pillar-card:hover .pillar-num { color: color-mix(in srgb, var(--accent) 40%, transparent); }
 
 @media (min-width: 900px) {
   body.page-about-company .pillar-card { display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: stretch; min-height: 26rem; }

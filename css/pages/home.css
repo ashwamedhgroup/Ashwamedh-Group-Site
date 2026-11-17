@@ -320,8 +320,8 @@ body.page-home .m7 { --m: #8a3d55; }
 /* ==========================================================================
    Who we are (split) + company cards
    ========================================================================== */
-body.page-home .split { display: grid; gap: var(--ag-s7); align-items: center; }
-@media (min-width: 900px) { body.page-home .split { grid-template-columns: 1fr 0.9fr; gap: var(--ag-s8); } }
+body.page-home .split { display: grid; gap: var(--ag-s7); align-items: center; min-width: 0; }
+@media (min-width: 900px) { body.page-home .split { grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); gap: var(--ag-s8); } }
 body.page-home .split-copy h2 { margin-bottom: var(--ag-s4); }
 body.page-home .split-copy p { font-size: var(--ag-fs-lg); line-height: 1.75; max-width: 34rem; }
 body.page-home .text-link {
@@ -337,12 +337,20 @@ body.page-home .text-link {
 body.page-home .text-link:hover { gap: 0.8rem; }
 body.page-home .text-link svg { width: 18px; height: 18px; }
 
-body.page-home .split-media { position: relative; }
+body.page-home .split-media {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
 body.page-home .split-media img {
   display: block;
   width: 100%;
+  max-width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: center;
   border-radius: var(--ag-r-lg);
   box-shadow: 0 22px 50px rgba(11, 61, 38, 0.18);
   background: var(--ag-surface);
@@ -512,7 +520,7 @@ body.page-home .cta-panel .ag-btn-ghost { color: #fff; border-color: rgba(255, 2
    ========================================================================== */
 @media (max-width: 699.98px) {
   body.page-home .hero-stats span { font-size: 0.62rem; letter-spacing: 0.1em; }
-  body.page-home .float-badge { left: 0.6rem; bottom: -1.2rem; }
+  body.page-home .float-badge { left: 0.75rem; bottom: 0.75rem; }
   body.page-home .logo-marquee { padding-block: 0; }
   body.page-home .logo-track { flex-direction: column; align-items: stretch; gap: 0.65rem; }
   body.page-home .logo-card {
