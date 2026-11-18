@@ -3,33 +3,34 @@
    Loaded on redesigned pages only. Do not load css/ag-design.css. */
 
 :root {
-  --ag-green-900: #0b3d26;
-  --ag-green-800: #0f4f32;
-  --ag-green-700: #176b45;
-  --ag-green-500: #3e9b6b;
-  --ag-green-100: #dcebe1;
-  --ag-green-50: #ebf3ee;
-  --ag-leaf: #88b44e; /* decorative only — never text or buttons */
+  --ag-green-900: #1a5c3a;
+  --ag-green-800: #14663a;
+  --ag-green-700: #1b8049;
+  --ag-green-500: #4cb36e;
+  --ag-green-100: #d7edcf;
+  --ag-green-50: #e9f5e3;
+  --ag-leaf: #a8d63f; /* decorative only — never text or buttons */
 
-  --ag-earth-600: #9a5510;
-  --ag-earth-400: #e3a33c;
-  --ag-earth-100: #fbebd0;
-  --ag-on-earth: #2a1a00;
+  --ag-earth-600: #b84a22;
+  --ag-earth-400: #f6a623;
+  --ag-earth-100: #fff1d6;
+  --ag-on-earth: #3a2200;
+  --ag-coral: #ff7a59; /* small highlights only — never body text */
 
-  --ag-plant: #247a43;
-  --ag-human: #0b63a8;
-  --ag-animal: #9a5510;
+  --ag-plant: #3c7f17;
+  --ag-human: #0b7699;
+  --ag-animal: #b84a22;
 
-  --ag-bg: #f7f9f6;
+  --ag-bg: #fdfaf3;
   --ag-surface: #ffffff;
-  --ag-surface-2: #f1f5f2;
-  --ag-ink: #17251d;
-  --ag-muted: #55655c;
-  --ag-line: #e5ebe6;
+  --ag-surface-2: #f5f3e7;
+  --ag-ink: #23302a;
+  --ag-muted: #5f6b62;
+  --ag-line: #e9e4d6;
   --ag-on-primary: #ffffff;
 
-  --ag-danger: #b42318;
-  --ag-danger-soft: #fde8e4;
+  --ag-danger: #c2331f;
+  --ag-danger-soft: #fdece8;
 
   --ag-font-ui: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --ag-font-display: "Playfair Display", Georgia, "Times New Roman", serif;
@@ -59,9 +60,9 @@
   --ag-r-xl: 28px;
   --ag-r-pill: 999px;
 
-  --ag-sh-1: 0 1px 2px rgba(15, 79, 50, 0.06), 0 2px 8px rgba(15, 79, 50, 0.05);
-  --ag-sh-2: 0 6px 18px rgba(15, 79, 50, 0.09), 0 2px 4px rgba(15, 79, 50, 0.05);
-  --ag-sh-3: 0 18px 44px rgba(11, 61, 38, 0.16);
+  --ag-sh-1: 0 1px 2px rgba(26, 92, 58, 0.06), 0 2px 8px rgba(26, 92, 58, 0.05);
+  --ag-sh-2: 0 6px 18px rgba(26, 92, 58, 0.09), 0 2px 4px rgba(26, 92, 58, 0.05);
+  --ag-sh-3: 0 18px 44px rgba(26, 92, 58, 0.16);
 
   --ag-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --ag-t: 0.22s;
@@ -72,22 +73,23 @@
 }
 
 :root[data-theme="dark"] {
-  --ag-bg: #0e1511;
-  --ag-surface: #151f19;
-  --ag-surface-2: #1b2820;
-  --ag-ink: #e8efea;
-  --ag-muted: #a3b3a9;
-  --ag-line: #26352b;
-  --ag-green-700: #4fb27f;
-  --ag-green-800: #6cc794;
-  --ag-green-50: #17271e;
-  --ag-green-100: #1f3628;
-  --ag-on-primary: #07140d;
-  --ag-earth-600: #f0b65a;
-  --ag-earth-100: #2e2412;
-  --ag-plant: #6cc794;
-  --ag-human: #8ec4ef;
-  --ag-animal: #f0b65a;
+  --ag-bg: #17201b;
+  --ag-surface: #1f2b24;
+  --ag-surface-2: #263329;
+  --ag-ink: #f1efe6;
+  --ag-muted: #b3bdb4;
+  --ag-line: #33443a;
+  --ag-green-700: #5fcf8b;
+  --ag-green-800: #7fdca3;
+  --ag-green-50: #1f3328;
+  --ag-green-100: #28402f;
+  --ag-on-primary: #08150e;
+  --ag-earth-400: #ffc15e;
+  --ag-earth-600: #ff9f7a;
+  --ag-earth-100: #3a2d16;
+  --ag-plant: #9bd66a;
+  --ag-human: #7cc7e3;
+  --ag-animal: #ff9f7a;
   --ag-danger: #ffb4a8;
   --ag-danger-soft: #3a201c;
   --ag-sh-1: 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -99,22 +101,23 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ag-bg: #0e1511;
-    --ag-surface: #151f19;
-    --ag-surface-2: #1b2820;
-    --ag-ink: #e8efea;
-    --ag-muted: #a3b3a9;
-    --ag-line: #26352b;
-    --ag-green-700: #4fb27f;
-    --ag-green-800: #6cc794;
-    --ag-green-50: #17271e;
-    --ag-green-100: #1f3628;
-    --ag-on-primary: #07140d;
-    --ag-earth-600: #f0b65a;
-    --ag-earth-100: #2e2412;
-    --ag-plant: #6cc794;
-    --ag-human: #8ec4ef;
-    --ag-animal: #f0b65a;
+    --ag-bg: #17201b;
+    --ag-surface: #1f2b24;
+    --ag-surface-2: #263329;
+    --ag-ink: #f1efe6;
+    --ag-muted: #b3bdb4;
+    --ag-line: #33443a;
+    --ag-green-700: #5fcf8b;
+    --ag-green-800: #7fdca3;
+    --ag-green-50: #1f3328;
+    --ag-green-100: #28402f;
+    --ag-on-primary: #08150e;
+    --ag-earth-400: #ffc15e;
+    --ag-earth-600: #ff9f7a;
+    --ag-earth-100: #3a2d16;
+    --ag-plant: #9bd66a;
+    --ag-human: #7cc7e3;
+    --ag-animal: #ff9f7a;
     --ag-danger: #ffb4a8;
     --ag-danger-soft: #3a201c;
     --ag-sh-1: 0 1px 2px rgba(0, 0, 0, 0.4);

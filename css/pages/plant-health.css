@@ -6,16 +6,19 @@ body.page-plant-health { --cat: var(--ag-plant); }
 
 body.page-plant-health .cat-hero {
   background:
-    radial-gradient(circle at 12% 20%, rgba(255, 255, 255, 0.08), transparent 28%),
-    radial-gradient(circle at 88% 0%, rgba(227, 163, 60, 0.18), transparent 26%),
-    var(--ag-green-900);
-  color: #fff;
+    radial-gradient(circle at 12% 20%, rgba(255, 241, 214, 0.95), transparent 28%),
+    radial-gradient(circle at 88% 0%, rgba(246, 166, 35, 0.25), transparent 26%),
+    #fdfaf3;
+  color: #23302a;
 }
 
 body.page-plant-health .cat-hero h1,
-body.page-plant-health .cat-hero p { color: #fff; }
+body.page-plant-health .cat-hero p { color: #23302a; }
 
-body.page-plant-health .cat-hero .ag-eyebrow { color: var(--ag-earth-400); }
+body.page-plant-health .cat-hero .ag-eyebrow {
+  color: #3a2200;
+  box-shadow: inset 0 -2px 0 #f6a623;
+}
 
 body.page-plant-health .cat-hero h1 {
   display: grid;
@@ -25,7 +28,7 @@ body.page-plant-health .cat-hero h1 {
 
 body.page-plant-health .cat-lead {
   max-width: 66ch;
-  color: rgba(255, 255, 255, 0.9);
+  color: #5f6b62;
 }
 
 body.page-plant-health .cat-stats {

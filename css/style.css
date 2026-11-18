@@ -1,6 +1,6 @@
 :root {
-    --primary: #88B44E;
-    --secondary: #FB9F38;
+    --primary: #1b8049;
+    --secondary: #f6a623;
     --light: #F5F8F2;
     --dark: #252C30;
 }
@@ -122,7 +122,7 @@
 }
 
 .csnav {
-    background-color: #007bff;
+    background-color: #1b8049;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     padding: 10px;
 }
@@ -556,13 +556,13 @@
 .modal-description2 {
     font-size: 16px;
     line-height: 1.5;
-    color: #007bff;
+    color: #1b8049;
     margin-bottom: 35px;
 }
 
 .modal-description1 {
     font-size: 24px;
-    color: #007bff;
+    color: #1b8049;
 }
 
 table {
@@ -605,7 +605,7 @@ tbody tr td:first-child {
     }
 
     .primary-button {
-      background-color: #007BFF;
+      background-color: #1b8049;
       color: #ffffff;
       border: none;
       border-radius: 10px;
@@ -617,7 +617,7 @@ tbody tr td:first-child {
     }
 
     .primary-button:hover {
-      background-color: #0056b3;
+      background-color: #14663a;
     }
 
     @keyframes blink {

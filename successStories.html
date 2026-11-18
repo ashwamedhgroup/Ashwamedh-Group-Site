@@ -21,8 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2" />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link href="css/bootstrap.min.css" rel="stylesheet" />
   <link href="css/tokens.css" rel="stylesheet" />
   <link href="css/base.css" rel="stylesheet" />
@@ -36,7 +35,7 @@
 <header class="site-nav" id="siteNav">
   <div class="site-nav-wrap">
     <nav class="navbar navbar-expand-lg navbar-light site-navbar" aria-label="Primary">
-      <a href="index.html" class="site-logo"><img src="images/home/logo.webp" width="122" height="43" alt="Ashwamedh" /></a>
+      <a href="index.html" class="site-logo"><img src="images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" /></a>
       <div class="collapse navbar-collapse" id="navbarCollapse">
         <div class="navbar-nav">
           <a href="index.html" class="nav-item nav-link">Home</a>
@@ -77,37 +76,138 @@
 </header>
 <!-- /ag:navbar -->
   <main id="main">
-    <section class="ag-section" aria-labelledby="story-title">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <section class="story-hero" aria-labelledby="story-title">
+      <span class="hero-arc hero-arc-1" aria-hidden="true"></span>
+      <span class="hero-arc hero-arc-2" aria-hidden="true"></span>
       <div class="ag-wrap">
-        <p class="ag-eyebrow">Since 1999</p>
-        <h1 id="story-title">Success stories</h1>
-        <div class="swiper story-slider" aria-label="Photographs from the field">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="images/succes-story/agriculturaindiana48365671.jpg" alt="Irrigated crop field" /></div>
-            <div class="swiper-slide"><img src="images/succes-story/organicfarming.jpg" alt="Organic farming" /></div>
-            <div class="swiper-slide"><img src="images/succes-story/organicfarming21650_032615060308.jpg" alt="Farm landscape" /></div>
-            <div class="swiper-slide"><img src="images/succes-story/otaheite_gooseberry.jpg" alt="Gooseberry fruit" /></div>
-            <div class="swiper-slide"><img src="images/succes-story/potatoes.jpg" alt="Potatoes" /></div>
+        <p class="pill hero-rise">Since 1999</p>
+        <p class="ag-eyebrow hero-rise">Our journey</p>
+        <h1 id="story-title" class="hero-rise">Success stories</h1>
+        <p class="lede hero-rise">Established its first activity in 1999 in the field of agriculture. “Ashwamedh” has its office in Kopargaon.</p>
+        <p class="hero-rise"><a class="ag-btn ag-btn-line" href="about-company.html">About the company <svg class="ag-arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <div class="ag-wrap gallery-wrap">
+      <div class="reel" data-reel tabindex="0" aria-roledescription="carousel" aria-label="Photographs from the field">
+        <div class="reel-viewport">
+          <div class="reel-track">
+            <figure class="shot"><img src="images/succes-story/agriculturaindiana48365671.jpg" width="640" height="360" alt="Irrigated crop field" /></figure>
+            <figure class="shot"><img src="images/succes-story/organicfarming.jpg" width="640" height="360" alt="Organic farming" /></figure>
+            <figure class="shot"><img src="images/succes-story/organicfarming21650_032615060308.jpg" width="640" height="360" alt="Farm landscape" /></figure>
+            <figure class="shot"><img src="images/succes-story/otaheite_gooseberry.jpg" width="640" height="360" alt="Gooseberry fruit" /></figure>
+            <figure class="shot"><img src="images/succes-story/potatoes.jpg" width="640" height="360" alt="Potatoes" /></figure>
           </div>
-          <button class="swiper-button-prev" type="button" aria-label="Previous photograph"></button>
-          <button class="swiper-button-next" type="button" aria-label="Next photograph"></button>
-          <div class="swiper-pagination"></div>
+          <button type="button" class="reel-btn reel-prev" aria-label="Previous photograph"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button type="button" class="reel-btn reel-next" aria-label="Next photograph"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg></button>
         </div>
-        <h2>Success story of "Ashwamedh"</h2>
-        <ul class="ag-checks">
-          <li>Established its first activity in 1999 in the field of agriculture. “Ashwamedh” has its office in Kopargaon. In 2001 “Ashwamedh Research &amp; Development” rised up. On 16th Feb. 2004. first release of “Exposer” was done &amp; the new firm “Ashwamedh Agritech &amp; Farm Solutions Systems” was started. The manufacturing units are located in Kopargaon Industrial Estate, tal – Kopargaon, Dist – A. Nagar. The farmers in this area are progressive &amp; adapters of new agricultural techniques &amp; advanced technology. The area is also known for its sugarcane production, vegetable, cereals and pulses. Which in two years of establishment company release its few products i.e. Decision, Silicon Super, Recover, Remote in Maharashtra, Karnataka, &amp; Andhra Pradesh. In 2007 company established a state level bio-control laboratory &amp; release of few pesticides like Replace &amp; Bio toxin. In 2009 “Ashwamedh” fulfilled the range of Bio fertilizers in Indian market. In the same year “Ashwamedh” received the big achievement with the release of amino acid based chelated micronutrient formulation.</li>
-          <li>“Ashwamedh” entered in the field of publications by starting “Ashwamedh Krushidoot” on Dec. 2007. It is published monthly on 15th of the month.</li>
-          <li>In 2008 “Ashwamedh” started its marketing firm “Ashwamedh Agrochemicals Pvt. Ltd.” for the marketing of all the products. This firm deals with marketing distribution, service, &amp; increasing the business of Agrochemicals.</li>
-          <li>Very soon after its establishment“Ashwamedh” became well known in the farmers due to its quality products, personal contacts, field visits, field guidance, field demonstration &amp; group discussions.</li>
-          <li>As the world is moving from “Allopathic” medicines to wards “Ayurveda” , “Ashwamedh” entered in the field of “Medicinal Plants”. The firm name “Ashwamedh Herbal &amp; Research Development Trust” came to origin in 2010. Studies on their cultivation practices, their uses &amp; biochemical properties.</li>
-          <li>“Ashwamedh” is having its own “Nursery” of Medicinal plants which works for developing cultivation practices &amp; studies on the economics for the production of medicinal plants.</li>
-          <li>“Ashwamedh” is having its own Nematode Laboratory, which is first lab. In the private sector in Maharashtra.</li>
-          <li>“Ashwamedh” is the manufacturer of different products viz. Bio fertilizers, Bio pesticides, Bio fungicides &amp; Nematicide, micronutrient fertilizer and specialty products.</li>
-          <li>“Ashwamedh” organizes farmers meeting at different location to solve the problems faced by the farmers in the production. As due to climatic change and global warming farmers are facing a big problem in maintaing size of the plot due to death of the plants caused by attack of the nematodes.</li>
-          <li>We have developed homely relation with Agro dealers, Distributors, raw material suppliers, farmers and the entire staff in the field laboratory, production, marketing, office, Herbals, Krushidoot . It is known as “Ashwamedh Group”.</li>
-          <li>Most of the tools like posters, banners, radio etc. are being used by the “Ashwamedh”.</li>
-          <li>The main purpose behind this is to have increase national production rather than profit making.</li>
-        </ul>
+        <div class="reel-dots" role="tablist" aria-label="Choose a photograph"></div>
+      </div>
+    </div>
+
+    <section class="chapters ag-section" aria-labelledby="chapters-title">
+      <div class="ag-wrap">
+        <div class="sec-head reveal"><h2 id="chapters-title">Success story of "Ashwamedh"</h2><span class="rule" aria-hidden="true"></span></div>
+        <ol class="storyline">
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">1999</p>
+              <p>Established its first activity in 1999 in the field of agriculture. “Ashwamedh” has its office in Kopargaon.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">2001</p>
+              <p>In 2001 “Ashwamedh Research &amp; Development” rised up.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">2004</p>
+              <p>On 16th Feb. 2004. first release of “Exposer” was done &amp; the new firm “Ashwamedh Agritech &amp; Farm Solutions Systems” was started. The manufacturing units are located in Kopargaon Industrial Estate, tal – Kopargaon, Dist – A. Nagar. The farmers in this area are progressive &amp; adapters of new agricultural techniques &amp; advanced technology. The area is also known for its sugarcane production, vegetable, cereals and pulses. Which in two years of establishment company release its few products i.e. Decision, Silicon Super, Recover, Remote in Maharashtra, Karnataka, &amp; Andhra Pradesh.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Farmers</p>
+              <p>Very soon after its establishment“Ashwamedh” became well known in the farmers due to its quality products, personal contacts, field visits, field guidance, field demonstration &amp; group discussions.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">2007</p>
+              <p>In 2007 company established a state level bio-control laboratory &amp; release of few pesticides like Replace &amp; Bio toxin.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Dec 2007</p>
+              <p>“Ashwamedh” entered in the field of publications by starting “Ashwamedh Krushidoot” on Dec. 2007. It is published monthly on 15th of the month.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">2008</p>
+              <p>In 2008 “Ashwamedh” started its marketing firm “Ashwamedh Agrochemicals Pvt. Ltd.” for the marketing of all the products. This firm deals with marketing distribution, service, &amp; increasing the business of Agrochemicals.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">2009</p>
+              <p>In 2009 “Ashwamedh” fulfilled the range of Bio fertilizers in Indian market. In the same year “Ashwamedh” received the big achievement with the release of amino acid based chelated micronutrient formulation.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">2010</p>
+              <p>As the world is moving from “Allopathic” medicines to wards “Ayurveda” , “Ashwamedh” entered in the field of “Medicinal Plants”. The firm name “Ashwamedh Herbal &amp; Research Development Trust” came to origin in 2010. Studies on their cultivation practices, their uses &amp; biochemical properties.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Nursery</p>
+              <p>“Ashwamedh” is having its own “Nursery” of Medicinal plants which works for developing cultivation practices &amp; studies on the economics for the production of medicinal plants.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Laboratory</p>
+              <p>“Ashwamedh” is having its own Nematode Laboratory, which is first lab. In the private sector in Maharashtra.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Products</p>
+              <p>“Ashwamedh” is the manufacturer of different products viz. Bio fertilizers, Bio pesticides, Bio fungicides &amp; Nematicide, micronutrient fertilizer and specialty products.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Meetings</p>
+              <p>“Ashwamedh” organizes farmers meeting at different location to solve the problems faced by the farmers in the production. As due to climatic change and global warming farmers are facing a big problem in maintaing size of the plot due to death of the plants caused by attack of the nematodes.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Group</p>
+              <p>We have developed homely relation with Agro dealers, Distributors, raw material suppliers, farmers and the entire staff in the field laboratory, production, marketing, office, Herbals, Krushidoot . It is known as “Ashwamedh Group”.</p>
+            </article>
+          </li>
+          <li class="beat reveal">
+            <article class="beat-card" data-spot>
+              <p class="beat-mark">Outreach</p>
+              <p>Most of the tools like posters, banners, radio etc. are being used by the “Ashwamedh”.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="intro ag-section" aria-label="Our purpose">
+      <div class="ag-wrap">
+        <p class="quote reveal">The main purpose behind this is to have increase national production rather than profit making.</p>
       </div>
     </section>
   </main>
@@ -164,7 +264,6 @@
 </footer>
 <!-- /ag:footer -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
   <script src="js/theme.js" defer></script>
   <script src="js/motion.js" defer></script>
   <script src="js/pages/success-stories.js" defer></script>

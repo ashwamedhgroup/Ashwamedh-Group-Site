@@ -1,60 +1,293 @@
 /* Testimonials
-   File: testimonials.html
-   Sections: client films, click-to-load players */
+   HTML: testimonials.html
+   Sections: title band, featured film, plant-health films, animal-health films
+   Same visual language as the other redesigned pages.
+   JS: js/pages/testimonials.js loads a player only after a film is chosen.
+*/
 
-body.page-testimonials .films {
-  display: grid;
-  gap: var(--ag-s5);
+body.page-testimonials {
+  --sm: cubic-bezier(0.16, 1, 0.3, 1);
+  --mint: #ffc15e;
+  --gold: #ffc15e;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
 }
 
-body.page-testimonials .yt {
+body.page-testimonials h1,
+body.page-testimonials h2,
+body.page-testimonials h3 {
+  font-family: var(--ag-font-ui);
+  font-weight: 800;
+  letter-spacing: -0.028em;
+  line-height: 1.15;
+}
+body.page-testimonials h2 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); }
+body.page-testimonials h3 { font-size: clamp(1.05rem, 1rem + 0.25vw, 1.2rem); letter-spacing: -0.015em; }
+
+body.page-testimonials .sec-head { max-width: 46rem; margin: 0 auto var(--ag-s7); text-align: center; }
+body.page-testimonials .sec-head h2 { margin: 0; }
+body.page-testimonials .rule {
+  display: block;
+  width: min(14rem, 60%);
+  height: 10px;
+  margin: var(--ag-s4) auto 0;
+  background:
+    radial-gradient(circle at center, var(--ag-green-700) 0 4px, transparent 4.5px) center / 10px 10px no-repeat,
+    linear-gradient(90deg, transparent, color-mix(in srgb, var(--ag-green-700) 70%, transparent) 30%, color-mix(in srgb, var(--ag-green-700) 70%, transparent) 70%, transparent) center / 100% 1px no-repeat;
+}
+
+body.page-testimonials .scroll-progress { display: none; }
+@supports (animation-timeline: scroll()) {
+  body.page-testimonials .scroll-progress {
+    display: block;
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 3px;
+    z-index: 1100;
+    transform-origin: left center;
+    transform: scaleX(0);
+    background: linear-gradient(90deg, var(--ag-green-700), var(--ag-earth-400, #f6a623));
+    animation: ag-progress linear both;
+    animation-timeline: scroll(root);
+  }
+  @keyframes ag-progress { to { transform: scaleX(1); } }
+}
+
+/* Title band */
+body.page-testimonials .voice-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(3rem, 7vw, 5.5rem) clamp(7.5rem, 14vw, 11rem);
+  color: #fff;
+  background:
+    radial-gradient(60% 70% at 85% 10%, rgba(255, 193, 94, 0.14), transparent 70%),
+    linear-gradient(165deg, #1a5c3a 0%, #14663a 100%);
+}
+body.page-testimonials .hero-arc {
+  position: absolute;
+  z-index: -1;
+  left: -30%;
+  top: 38%;
+  width: 110%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: radial-gradient(closest-side, rgba(255, 193, 94, 0.09), rgba(255, 255, 255, 0.03) 72%, transparent);
+  pointer-events: none;
+  translate: calc(var(--px, 0) * -18px) calc(var(--py, 0) * -14px);
+}
+body.page-testimonials .hero-arc-2 {
+  left: auto;
+  right: -34%;
+  top: -80%;
+  width: 70%;
+  border-color: rgba(246, 166, 35, 0.22);
+  background: radial-gradient(closest-side, rgba(246, 166, 35, 0.12), transparent 75%);
+  translate: calc(var(--px, 0) * 22px) calc(var(--py, 0) * 16px);
+}
+html.js body.page-testimonials .hero-arc { animation: ag-drift 22s ease-in-out infinite alternate; }
+html.js body.page-testimonials .hero-arc-2 { animation-duration: 28s; animation-direction: alternate-reverse; }
+@keyframes ag-drift {
+  from { transform: translate3d(0, 0, 0) rotate(0); }
+  to { transform: translate3d(-14px, -18px, 0) rotate(2deg); }
+}
+
+body.page-testimonials .voice-hero .ag-wrap { max-width: 46rem; }
+body.page-testimonials .voice-hero .pill {
+  display: inline-flex;
+  margin: 0 0 var(--ag-s4);
+  padding: 0.4rem 1.1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--ag-r-pill);
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--mint);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+body.ag.page-testimonials .voice-hero .ag-eyebrow { margin: 0 0 var(--ag-s2); color: var(--gold); }
+body.page-testimonials .voice-hero h1 {
+  margin: 0 0 var(--ag-s4);
+  max-width: 12ch;
+  color: #fff;
+  font-size: clamp(2.3rem, 1.5rem + 3.6vw, 4.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+body.page-testimonials .lede {
+  max-width: 36rem;
+  margin: 0 0 var(--ag-s6);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: clamp(1.05rem, 1rem + 0.35vw, 1.2rem);
+  line-height: 1.7;
+}
+body.page-testimonials .voice-hero p:last-child { margin: 0; }
+
+body.ag.page-testimonials .voice-hero .ag-btn {
+  min-height: 50px;
+  padding-inline: 1.5rem;
+  border-radius: var(--ag-r-md);
+  background: var(--mint);
+  border-color: var(--mint);
+  color: #3a2200;
+  transition: transform 0.4s var(--sm), box-shadow 0.4s var(--sm), background-color 0.3s;
+}
+body.ag.page-testimonials .voice-hero .ag-btn:hover {
+  background: #ffc15e;
+  color: #3a2200;
+  box-shadow: 0 10px 28px rgba(246, 166, 35, 0.3);
+  transform: translateY(-2px);
+}
+body.page-testimonials .voice-hero .ag-btn .ag-arrow { width: 18px; height: 18px; transition: transform 0.4s var(--sm); }
+body.page-testimonials .voice-hero .ag-btn:hover .ag-arrow { transform: translateX(4px); }
+
+html.js body.page-testimonials .hero-rise { animation: ag-rise 1.1s var(--sm) both; }
+html.js body.page-testimonials .voice-hero .hero-rise:nth-child(1) { animation-delay: 0.1s; }
+html.js body.page-testimonials .voice-hero .hero-rise:nth-child(2) { animation-delay: 0.22s; }
+html.js body.page-testimonials .voice-hero .hero-rise:nth-child(3) { animation-delay: 0.36s; }
+html.js body.page-testimonials .voice-hero .hero-rise:nth-child(4) { animation-delay: 0.5s; }
+html.js body.page-testimonials .voice-hero .hero-rise:nth-child(5) { animation-delay: 0.64s; }
+@keyframes ag-rise {
+  from { opacity: 0; transform: translate3d(0, 26px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Featured film, framed and pulled up into the band */
+body.page-testimonials .stage-wrap {
+  position: relative;
+  z-index: 2;
+  margin-top: calc(-1 * clamp(4rem, 8vw, 6.5rem));
+}
+body.page-testimonials .stage {
+  display: grid;
+  gap: 0;
+  overflow: hidden;
+  border: 6px solid var(--ag-bg);
+  border-radius: var(--ag-r-xl);
+  background: var(--ag-surface);
+  box-shadow: 0 30px 60px -24px rgba(26, 92, 58, 0.45);
+}
+@media (min-width: 860px) {
+  body.page-testimonials .stage { grid-template-columns: 1.45fr 0.9fr; align-items: stretch; }
+}
+body.page-testimonials .stage-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.15rem, 2vw, 2rem);
+}
+body.page-testimonials .stage-copy .ag-eyebrow { margin-bottom: 0.55rem; }
+body.page-testimonials .stage-copy h2 { margin: 0; }
+
+/* Film grid */
+body.page-testimonials .chapter { padding-block: clamp(3rem, 6vw, 5rem); }
+body.page-testimonials .chapter-band {
+  background: var(--ag-surface-2);
+  border-block: 1px solid var(--ag-line);
+}
+body.page-testimonials .films {
+  display: grid;
+  gap: 1.15rem;
+}
+@media (min-width: 760px) {
+  body.page-testimonials .films { grid-template-columns: 1fr 1fr; }
+}
+body.page-testimonials .clip {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--ag-line);
+  border-radius: var(--ag-r-lg);
+  background: var(--ag-surface);
+  box-shadow: var(--ag-sh-1);
+  transition: border-color 0.4s var(--sm), box-shadow 0.45s var(--sm), transform 0.45s var(--sm);
+}
+body.page-testimonials .chapter-band .clip { background: var(--ag-bg); }
+body.page-testimonials .clip:hover {
+  border-color: color-mix(in srgb, var(--ag-green-700) 38%, var(--ag-line));
+  box-shadow: var(--ag-sh-2);
+  transform: translateY(-4px);
+}
+body.page-testimonials .clip-copy { padding: 1rem 1.1rem 1.15rem; }
+body.page-testimonials .clip-copy .ag-eyebrow { margin-bottom: 0.4rem; }
+body.page-testimonials .clip-copy h3 { margin: 0; }
+
+/* Play surface. The script swaps the button for an iframe. */
+body.page-testimonials .yt,
+body.page-testimonials .yt-frame {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  padding: 0;
   border: 0;
-  border-radius: var(--ag-r-lg);
-  overflow: hidden;
-  background: var(--ag-green-900) center / cover no-repeat;
-  cursor: pointer;
-  position: relative;
+  background: #123524;
 }
-
+body.page-testimonials .yt {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
 body.page-testimonials .yt img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.7s var(--sm);
 }
-
-body.page-testimonials .yt i {
+body.page-testimonials .yt:hover img,
+body.page-testimonials .yt:focus-visible img { transform: scale(1.04); }
+body.page-testimonials .yt:focus-visible { outline: 2px solid var(--ag-green-700); outline-offset: -4px; }
+body.page-testimonials .play {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 4.5rem;
-  height: 4.5rem;
-  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 4.25rem;
+  height: 4.25rem;
   border-radius: 50%;
+  background: #fff;
+  color: var(--ag-green-700);
+  box-shadow: 0 10px 28px rgba(8, 21, 14, 0.35);
+  translate: -50% -50%;
+  transition: transform 0.35s var(--sm), background-color 0.3s var(--sm), color 0.3s var(--sm);
+}
+body.page-testimonials .play svg { width: 1.7rem; height: 1.7rem; margin-left: 0.15rem; fill: currentColor; }
+body.page-testimonials .yt:hover .play,
+body.page-testimonials .yt:focus-visible .play {
   background: var(--ag-green-700);
-  box-shadow: var(--ag-sh-2);
+  color: #fff;
+  transform: scale(1.06);
 }
 
-body.page-testimonials .yt i::before {
-  content: "";
-  position: absolute;
-  left: 1.85rem;
-  top: 1.45rem;
-  border-style: solid;
-  border-width: 0.8rem 0 0.8rem 1.3rem;
-  border-color: transparent transparent transparent #fff;
+html.js body.ag.page-testimonials .reveal {
+  opacity: 0;
+  translate: 0 30px;
+  transform: none;
+  transition:
+    opacity 0.9s var(--sm),
+    translate 1.1s var(--sm),
+    transform 0.45s var(--sm),
+    box-shadow 0.45s var(--sm),
+    border-color 0.4s var(--sm);
+  will-change: opacity, translate;
 }
+html.js body.ag.page-testimonials .reveal.is-in { opacity: 1; translate: 0 0; }
+html.js body.ag.page-testimonials .films > .reveal:nth-child(2) { transition-delay: 0.08s; }
+html.js body.ag.page-testimonials .films > .reveal:nth-child(3) { transition-delay: 0.16s; }
+html.js body.ag.page-testimonials .reveal.is-done { transition-delay: 0s !important; will-change: auto; }
+body.page-testimonials .hero-arc { will-change: transform; backface-visibility: hidden; }
 
-body.page-testimonials .yt-frame {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  border-radius: var(--ag-r-lg);
-}
-
-@media (min-width: 800px) {
-  body.page-testimonials .films { grid-template-columns: 1fr 1fr; }
+@media (prefers-reduced-motion: reduce) {
+  html.js body.ag.page-testimonials .reveal { opacity: 1; translate: none; transition: none; }
+  html.js body.page-testimonials .hero-rise,
+  html.js body.page-testimonials .hero-arc { animation: none !important; }
+  body.page-testimonials .scroll-progress { animation: none !important; transform: none; }
+  body.page-testimonials .yt img,
+  body.page-testimonials .yt:hover .play,
+  body.page-testimonials .clip:hover,
+  body.page-testimonials .voice-hero .ag-btn:hover { transform: none !important; }
 }

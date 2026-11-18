@@ -7,29 +7,33 @@
 
 /* ---------- 1. TOKENS ---------- */
 :root {
-  /* brand */
-  --ag-green-900: #0B3D26;
-  --ag-green-800: #0F4F32;   /* hover / hero */
-  --ag-green-700: #176B45;   /* PRIMARY (matches live navbar) */
-  --ag-green-500: #3E9B6B;
-  --ag-green-100: #DCEBE1;
-  --ag-green-50:  #EBF3EE;
-  --ag-leaf:      #88B44E;   /* legacy template green: decorative only, never text */
-  --ag-earth-600: #9A5510;   /* accent text on light (AA 5.7:1 on white, 4.9:1 on earth-100) */
-  --ag-earth-400: #E3A33C;   /* accent fill (turmeric) – use dark text on it */
-  --ag-earth-100: #FBEBD0;
+  /* brand — matches css/tokens.css. This file is a reference and is not loaded. */
+  --ag-green-900: #1a5c3a;
+  --ag-green-800: #14663a;
+  --ag-green-700: #1b8049;
+  --ag-green-500: #4cb36e;
+  --ag-green-100: #d7edcf;
+  --ag-green-50:  #e9f5e3;
+  --ag-leaf:      #a8d63f;   /* decorative only, never text or buttons */
+  --ag-earth-600: #b84a22;
+  --ag-earth-400: #f6a623;
+  --ag-earth-100: #fff1d6;
+  --ag-on-earth:  #3a2200;
+  --ag-coral:     #ff7a59;   /* small highlights only, never body text */
+  --ag-plant:     #3c7f17;
+  --ag-human:     #0b7699;
+  --ag-animal:    #b84a22;
 
   /* neutrals / surfaces (light) */
-  --ag-bg:       #F7F9F6;
+  --ag-bg:       #fdfaf3;
   --ag-surface:  #FFFFFF;
-  --ag-surface-2:#F1F5F2;
-  --ag-ink:      #17251D;    /* 15.5:1 on white */
-  --ag-muted:    #55655C;    /* 6.1:1 on white */
-  --ag-line:     #E5EBE6;
+  --ag-surface-2:#f5f3e7;
+  --ag-ink:      #23302a;
+  --ag-muted:    #5f6b62;
+  --ag-line:     #e9e4d6;
   --ag-on-primary:#FFFFFF;
 
-  /* status */
-  --ag-success:#198754; --ag-warn:#B45309; --ag-danger:#B42318; --ag-info:#0B63A8;
+  --ag-danger:#c2331f;
 
   /* type */
   --ag-font-ui:   "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -46,9 +50,9 @@
 
   /* radius / shadow / motion */
   --ag-r-sm:8px; --ag-r-md:12px; --ag-r-lg:20px; --ag-r-xl:28px; --ag-r-pill:999px;
-  --ag-sh-1: 0 1px 2px rgba(15,79,50,.06), 0 2px 8px rgba(15,79,50,.05);
-  --ag-sh-2: 0 6px 18px rgba(15,79,50,.09), 0 2px 4px rgba(15,79,50,.05);
-  --ag-sh-3: 0 18px 44px rgba(11,61,38,.16);
+  --ag-sh-1: 0 1px 2px rgba(26,92,58,.06), 0 2px 8px rgba(26,92,58,.05);
+  --ag-sh-2: 0 6px 18px rgba(26,92,58,.09), 0 2px 4px rgba(26,92,58,.05);
+  --ag-sh-3: 0 18px 44px rgba(26,92,58,.16);
   --ag-ease: cubic-bezier(.2,.7,.2,1);
   --ag-t: .22s;
 
@@ -58,19 +62,21 @@
 
 /* dark mode: automatic by OS, or force with <html data-theme="dark|light"> */
 :root[data-theme="dark"] {
-  --ag-bg:#0E1511; --ag-surface:#151F19; --ag-surface-2:#1B2820; --ag-ink:#E8EFEA;
-  --ag-muted:#A3B3A9; --ag-line:#26352B; --ag-green-700:#4FB27F; --ag-green-800:#6CC794;
-  --ag-green-50:#17271E; --ag-green-100:#1F3628; --ag-on-primary:#07140D;
-  --ag-earth-600:#F0B65A; --ag-earth-100:#2E2412;
+  --ag-bg:#17201b; --ag-surface:#1f2b24; --ag-surface-2:#263329; --ag-ink:#f1efe6;
+  --ag-muted:#b3bdb4; --ag-line:#33443a; --ag-green-700:#5fcf8b; --ag-green-800:#7fdca3;
+  --ag-green-50:#1f3328; --ag-green-100:#28402f; --ag-on-primary:#08150e;
+  --ag-earth-400:#ffc15e; --ag-earth-600:#ff9f7a; --ag-earth-100:#3a2d16;
+  --ag-plant:#9bd66a; --ag-human:#7cc7e3; --ag-animal:#ff9f7a;
   --ag-sh-1:0 1px 2px rgba(0,0,0,.4); --ag-sh-2:0 8px 22px rgba(0,0,0,.45); --ag-sh-3:0 20px 50px rgba(0,0,0,.6);
   --ag-focus: 0 0 0 3px var(--ag-surface), 0 0 0 5px var(--ag-green-700);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ag-bg:#0E1511; --ag-surface:#151F19; --ag-surface-2:#1B2820; --ag-ink:#E8EFEA;
-    --ag-muted:#A3B3A9; --ag-line:#26352B; --ag-green-700:#4FB27F; --ag-green-800:#6CC794;
-    --ag-green-50:#17271E; --ag-green-100:#1F3628; --ag-on-primary:#07140D;
-    --ag-earth-600:#F0B65A; --ag-earth-100:#2E2412;
+    --ag-bg:#17201b; --ag-surface:#1f2b24; --ag-surface-2:#263329; --ag-ink:#f1efe6;
+    --ag-muted:#b3bdb4; --ag-line:#33443a; --ag-green-700:#5fcf8b; --ag-green-800:#7fdca3;
+    --ag-green-50:#1f3328; --ag-green-100:#28402f; --ag-on-primary:#08150e;
+    --ag-earth-400:#ffc15e; --ag-earth-600:#ff9f7a; --ag-earth-100:#3a2d16;
+    --ag-plant:#9bd66a; --ag-human:#7cc7e3; --ag-animal:#ff9f7a;
     --ag-sh-1:0 1px 2px rgba(0,0,0,.4); --ag-sh-2:0 8px 22px rgba(0,0,0,.45); --ag-sh-3:0 20px 50px rgba(0,0,0,.6);
   }
 }
@@ -214,7 +220,7 @@ body.ag .ag-hero .ag-eyebrow { color: var(--ag-earth-400) !important; }
 .ag-pillar__body { padding: var(--ag-s5); display:flex; flex-direction:column; gap: var(--ag-s3); flex:1; }
 .ag-pillar__body h3 { margin:0; }
 .ag-pillar__body .btn { margin-top:auto; align-self:flex-start; }
-.ag-pillar--plant  { --accent: #247A43; } .ag-pillar--human { --accent:#0B63A8; } .ag-pillar--animal { --accent:#9A5510; }
+.ag-pillar--plant  { --accent: #3c7f17; } .ag-pillar--human { --accent:#0b7699; } .ag-pillar--animal { --accent:#b84a22; }
 body.ag .ag-pillar .ag-eyebrow { color: var(--accent) !important; }
 
 /* ---------- 11. FOOTER ---------- */

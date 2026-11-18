@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2" />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet" />
   <link href="css/bootstrap.min.css" rel="stylesheet" />
   <link href="css/tokens.css" rel="stylesheet" />
@@ -36,7 +36,7 @@
 <header class="site-nav" id="siteNav">
   <div class="site-nav-wrap">
     <nav class="navbar navbar-expand-lg navbar-light site-navbar" aria-label="Primary">
-      <a href="index.html" class="site-logo"><img src="images/home/logo.webp" width="122" height="43" alt="Ashwamedh" /></a>
+      <a href="index.html" class="site-logo"><img src="images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" /></a>
       <div class="collapse navbar-collapse" id="navbarCollapse">
         <div class="navbar-nav">
           <a href="index.html" class="nav-item nav-link">Home</a>
@@ -77,28 +77,47 @@
 </header>
 <!-- /ag:navbar -->
   <main id="main">
-    <section class="ag-section" aria-labelledby="profile-title">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <section class="profile-hero" aria-labelledby="profile-title">
+      <span class="hero-arc hero-arc-1" aria-hidden="true"></span>
+      <span class="hero-arc hero-arc-2" aria-hidden="true"></span>
       <div class="ag-wrap">
-        <p class="ag-eyebrow">Company Profile</p>
-        <h1 id="profile-title">Company Profile</h1>
-        <div class="brochures">
-          <a class="brochure glightbox" href="images/company-proile/page1.jpg" data-gallery="profile" aria-label="Open the mission brochure">
-            <img src="images/company-proile/page1.jpg" alt="Mission brochure page" />
-            <span>Mission<br />Think Globally Work Honestly</span>
-          </a>
-          <a class="brochure glightbox" href="images/company-proile/page2.jpg" data-gallery="profile" aria-label="Open the technology brochure">
-            <img src="images/company-proile/page2.jpg" alt="Technology brochure page" />
-            <span>Technology<br />Speciality Products, Services</span>
-          </a>
-          <a class="brochure glightbox" href="images/company-proile/page3.jpg" data-gallery="profile" aria-label="Open the leadership brochure">
-            <img src="images/company-proile/page3.jpg" alt="Leadership brochure page" />
-            <span>Leadership<br />Awards And Achievement</span>
-          </a>
-        </div>
-        <h2>Introduction</h2>
-        <p>Since from ancient times farming remains the main business and means of livelihood for Indian people with a long tradition of 5000 years. To meet the demand of ever growing population Government has taken effective steps during mid 60’ through Green Revolution. After that use of chemical pesticides and fertilizer started increasing and at the same timen degradation of ecological cycle is started. In 1958 Kerala observed several food poisoning cases due to synthetic insecticides, in 1968 around 450 people were died due to harmful pesticide in Malda, Dinjanpur, West Bengal and Assam. To avoid such incidences and reduce pesticides use Ashwamedh has started working on organic agriculture in1999 and established farm laboratory at Kopargaon and started working of organic food cultivation using organic practice. And in 2003 successfully entered in manufacture of bio organic input for agriculture. Now Ashwamedh has developed need base alternative products to hazardous synthetic chemicals pesticides and fertilizers. After a long history different challenges arise in farming with a scientific approach developed and launched 60 products for making suitable and sustainable farming in central India.</p>
-        <h2>Why organic cultivations?</h2>
-        <ul class="ag-checks">
+        <p class="pill hero-rise">Since 1999</p>
+        <p class="ag-eyebrow hero-rise">Ashwamedh Group</p>
+        <h1 id="profile-title" class="hero-rise">Company profile</h1>
+        <p class="hero-rise"><a class="ag-btn ag-btn-line" href="group-of-companies.html">Group of companies <svg class="ag-arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <div class="ag-wrap sheets-wrap">
+      <div class="sheets">
+        <a class="sheet glightbox" href="images/company-proile/page1.jpg" data-gallery="profile" aria-label="Open the mission brochure">
+          <img src="images/company-proile/page1.jpg" width="800" height="1112" alt="Mission brochure page" />
+          <span>Mission<br />Think Globally Work Honestly</span>
+        </a>
+        <a class="sheet glightbox" href="images/company-proile/page2.jpg" data-gallery="profile" aria-label="Open the technology brochure">
+          <img src="images/company-proile/page2.jpg" width="800" height="1112" alt="Technology brochure page" />
+          <span>Technology<br />Speciality Products, Services</span>
+        </a>
+        <a class="sheet glightbox" href="images/company-proile/page3.jpg" data-gallery="profile" aria-label="Open the leadership brochure">
+          <img src="images/company-proile/page3.jpg" width="800" height="1112" alt="Leadership brochure page" />
+          <span>Leadership<br />Awards And Achievement</span>
+        </a>
+      </div>
+    </div>
+
+    <section class="chapter" aria-labelledby="intro-title">
+      <div class="ag-wrap">
+        <div class="sec-head reveal"><h2 id="intro-title">Introduction</h2><span class="rule" aria-hidden="true"></span></div>
+        <p class="prose reveal">Since from ancient times farming remains the main business and means of livelihood for Indian people with a long tradition of 5000 years. To meet the demand of ever growing population Government has taken effective steps during mid 60’ through Green Revolution. After that use of chemical pesticides and fertilizer started increasing and at the same timen degradation of ecological cycle is started. In 1958 Kerala observed several food poisoning cases due to synthetic insecticides, in 1968 around 450 people were died due to harmful pesticide in Malda, Dinjanpur, West Bengal and Assam. To avoid such incidences and reduce pesticides use Ashwamedh has started working on organic agriculture in1999 and established farm laboratory at Kopargaon and started working of organic food cultivation using organic practice. And in 2003 successfully entered in manufacture of bio organic input for agriculture. Now Ashwamedh has developed need base alternative products to hazardous synthetic chemicals pesticides and fertilizers. After a long history different challenges arise in farming with a scientific approach developed and launched 60 products for making suitable and sustainable farming in central India.</p>
+      </div>
+    </section>
+
+    <section class="chapter chapter-band" aria-labelledby="organic-title">
+      <div class="ag-wrap">
+        <div class="sec-head reveal"><h2 id="organic-title">Why organic cultivations?</h2><span class="rule" aria-hidden="true"></span></div>
+        <ul class="ag-checks reveal">
           <li>Improves soil structure , fertility and soil health.</li>
           <li>Avoid soil and water pollution.</li>
           <li>Reduce The Toxic Load: Keep Chemicals Out of the Air, Water, Soil and Human Body.</li>
@@ -107,8 +126,13 @@
           <li>Celebrate the Culture of Agriculture.</li>
           <li>Protect Future Generations.</li>
         </ul>
-        <h2>Inputs developed by Ashwamedh</h2>
-        <ul class="ag-checks">
+      </div>
+    </section>
+
+    <section class="chapter" aria-labelledby="inputs-title">
+      <div class="ag-wrap">
+        <div class="sec-head reveal"><h2 id="inputs-title">Inputs developed by Ashwamedh</h2><span class="rule" aria-hidden="true"></span></div>
+        <ul class="ag-checks reveal">
           <li>Organic specialty products for plant growth promoter for all crop</li>
           <li>Organic bio-pesticides alternative for chemical pesticides</li>
           <li>Organic mineral fertilizers protein chelate</li>
@@ -116,8 +140,13 @@
           <li>City west water purification products.</li>
           <li>Onion storage to promote shelf life</li>
         </ul>
-        <h2>Benefits of Microbial origin products</h2>
-        <ul class="ag-checks">
+      </div>
+    </section>
+
+    <section class="chapter chapter-band" aria-labelledby="benefits-title">
+      <div class="ag-wrap">
+        <div class="sec-head reveal"><h2 id="benefits-title">Benefits of Microbial origin products</h2><span class="rule" aria-hidden="true"></span></div>
+        <ul class="ag-checks wide reveal">
           <li>Increase Soil water holding capacity</li>
           <li>Enhancing Carbon Nitrogen ratio</li>
           <li>Recycling of organic material and increased availability of plant nutrients</li>

@@ -2,12 +2,12 @@
    Colours come from tokens.css when a page loads it, with the current
    navbar hex as the fallback so pages that are not redesigned yet stay intact. */
 .site-nav {
-  --sn-g1: var(--ag-green-700, #176b45);
-  --sn-g1-dk: var(--ag-green-800, #0f4f32);
-  --sn-tx: var(--ag-ink, #17251d);
-  --sn-bd: var(--ag-line, #e5ebe6);
-  --sn-tint: var(--ag-green-50, #ebf3ee);
-  --sn-tint2: var(--ag-green-100, #dcebe1);
+  --sn-g1: var(--ag-green-700, #1b8049);
+  --sn-g1-dk: var(--ag-green-800, #14663a);
+  --sn-tx: var(--ag-ink, #23302a);
+  --sn-bd: var(--ag-line, #e9e4d6);
+  --sn-tint: var(--ag-green-50, #e9f5e3);
+  --sn-tint2: var(--ag-green-100, #d7edcf);
   --sn-surface: var(--ag-surface, #fff);
   position: sticky;
   top: 0;
@@ -53,9 +53,9 @@ body .site-nav .site-logo {
 
 body .site-nav .site-logo img {
   display: block;
-  height: 36px;
+  height: 52px;
   width: auto;
-  max-width: min(122px, 34vw);
+  max-width: none;
   margin: 0;
 }
 
@@ -67,7 +67,7 @@ body .site-nav .site-shop {
   justify-self: end;
   min-height: 44px;
   background: var(--sn-g1);
-  color: #fff !important;
+  color: var(--ag-on-primary, #fff) !important;
   font-weight: 700;
   font-size: 0.9rem;
   line-height: 1;
@@ -82,9 +82,9 @@ body .site-nav .site-shop {
 
 body .site-nav .site-shop:hover {
   background: var(--sn-g1-dk);
-  color: #fff !important;
+  color: var(--ag-on-primary, #fff) !important;
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(23, 107, 69, 0.28);
+  box-shadow: 0 6px 16px rgba(27, 128, 73, 0.28);
 }
 
 body .site-nav .navbar-toggler {
@@ -262,8 +262,7 @@ body .site-nav .dropdown-toggle::after {
 
 @media (max-width: 399.98px) {
   body .site-nav .site-logo img {
-    height: 30px;
-    max-width: 96px;
+    height: 44px;
   }
 
   body .site-nav .site-shop {
@@ -285,7 +284,7 @@ body .site-nav .dropdown-toggle::after {
   }
 
   body .site-nav .site-logo img {
-    height: 28px;
+    height: 36px;
   }
 
   body .site-nav .navbar-nav .nav-link,
@@ -328,7 +327,7 @@ body .site-nav .dropdown-toggle::after {
   }
 
   body .site-nav .site-logo img {
-    height: 39px;
+    height: 64px;
     max-width: none;
   }
 
@@ -439,7 +438,7 @@ body.ag .site-nav .site-theme .icon-moon { display: none; }
 :root[data-theme="dark"] body.ag .site-nav .site-logo img {
   background: #fff;
   border-radius: 8px;
-  padding: 3px 6px;
+  padding: 0;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -448,7 +447,7 @@ body.ag .site-nav .site-theme .icon-moon { display: none; }
   :root:not([data-theme="light"]) body.ag .site-nav .site-logo img {
     background: #fff;
     border-radius: 8px;
-    padding: 3px 6px;
+    padding: 0;
   }
 }
 
