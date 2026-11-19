@@ -1,5 +1,6 @@
 /* Success stories: optional extras. The page is complete without this file.
    - field-photo carousel
+   - chapter index highlight (scroll spy)
    - pointer spotlight on history cards ([data-spot])
    - eased pointer parallax on the title band (sets --px / --py on .story-hero)
    - marks finished reveals (.is-done) so hover transitions lose the stagger delay
@@ -105,37 +106,28 @@
     });
   }
 
-  if (!reduce) {
-    var line = document.querySelector(".storyline");
-    if (line) {
-      var drawn = 0;
-      var target = 0;
-      var running = false;
-      var measure = function () {
-        var rect = line.getBoundingClientRect();
-        var view = window.innerHeight || 1;
-        var passed = view * 1.05 - rect.top;
-        target = Math.min(1, Math.max(0, passed / rect.height));
-      };
-      var frame = function () {
-        drawn += (target - drawn) * 0.16;
-        if (Math.abs(target - drawn) < 0.002) drawn = target;
-        line.style.setProperty("--draw", drawn.toFixed(4));
-        if (drawn !== target) requestAnimationFrame(frame);
-        else running = false;
-      };
-      var kick = function () {
-        measure();
-        if (!running) {
-          running = true;
-          requestAnimationFrame(frame);
-        }
-      };
-      line.style.setProperty("--draw", "0");
-      kick();
-      window.addEventListener("scroll", kick, { passive: true });
-      window.addEventListener("resize", kick);
-    }
+  /* Chapter index: highlight the chapter in view */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".era-nav a"));
+  if (links.length && "IntersectionObserver" in window) {
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var spy = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          links.forEach(function (a) { a.removeAttribute("aria-current"); });
+          var a = byId[en.target.id];
+          if (a) {
+            a.setAttribute("aria-current", "true");
+            if (window.matchMedia("(max-width: 959px)").matches) {
+              a.parentNode.parentNode.scrollTo({ left: a.offsetLeft - 16, behavior: "smooth" });
+            }
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+    document.querySelectorAll(".era").forEach(function (el) { spy.observe(el); });
   }
 
   if (reduce) return;

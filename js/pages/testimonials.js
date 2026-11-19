@@ -1,6 +1,7 @@
 /* Testimonials.
    A film stays a poster until it is chosen, then the poster is swapped for the player.
-   Also eases the hero arcs with the pointer, and clears the reveal delay once a card has settled.
+   Also highlights the chapter in view, eases the hero arcs with the pointer,
+   and clears the reveal delay once a card has settled.
 */
 (function () {
   "use strict";
@@ -21,6 +22,26 @@
 
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  /* Switcher: highlight the chapter in view */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".switcher a"));
+  if (links.length && "IntersectionObserver" in window) {
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var spy = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          links.forEach(function (a) { a.removeAttribute("aria-current"); });
+          var a = byId[en.target.id];
+          if (a) a.setAttribute("aria-current", "true");
+        });
+      },
+      { rootMargin: "-30% 0px -60% 0px" }
+    );
+    document.querySelectorAll(".chapter").forEach(function (el) { spy.observe(el); });
+  }
+
   if (reduce) return;
 
   document.addEventListener(

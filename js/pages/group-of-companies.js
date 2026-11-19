@@ -1,6 +1,6 @@
-/* Group of companies: optional extras. The page is complete without this file.
-   - pointer spotlight on vision panels and cards  ([data-spot])
-   - eased pointer parallax on the hero            (sets --px / --py on .group-hero)
+/* Leadership: optional extras. The page is complete without this file.
+   - pointer spotlight on vision panels and cards ([data-spot])
+   - eased pointer parallax on the hero  (sets --px / --py on .group-hero)
    - marks finished reveals (.is-done) so hover transitions lose the stagger delay
 */
 (function () {
@@ -21,6 +21,25 @@
         { passive: true }
       );
     });
+  }
+
+  /* Switcher: highlight the company in view */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".switcher a"));
+  if (links.length && "IntersectionObserver" in window) {
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var spy = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          links.forEach(function (a) { a.removeAttribute("aria-current"); });
+          var a = byId[en.target.id];
+          if (a) a.setAttribute("aria-current", "true");
+        });
+      },
+      { rootMargin: "-30% 0px -60% 0px" }
+    );
+    document.querySelectorAll(".firm").forEach(function (el) { spy.observe(el); });
   }
 
   if (reduce) return;
