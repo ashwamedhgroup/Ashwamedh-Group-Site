@@ -40,8 +40,9 @@
             soon: product.soon,
             modalTitle: product.modalTitle,
             sections: product.sections,
-            page: "",
-            buy: "",
+            page: product.page || "",
+            buy: product.buy || "",
+            pack: product.pack || "",
             hay: [product.name, product.blurb, product.modalTitle].concat(sectionText(product.sections)).join(" ")
           };
         })
@@ -232,14 +233,18 @@
       render();
     });
 
-    if (plant) {
+    var productsEl = document.getElementById("statProducts");
+    var categoriesEl = document.getElementById("statCategories");
+    if (productsEl && categoriesEl) {
       var products = groups.reduce(function (sum, group) { return sum + group.products.length; }, 0);
-      var solutions = groups.reduce(function (sum, group) {
-        return sum + group.products.filter(function (product) { return product.ingredient; }).length;
-      }, 0);
-      document.getElementById("statProducts").textContent = String(products);
-      document.getElementById("statCategories").textContent = String(groups.length);
-      document.getElementById("statSolutions").textContent = String(solutions);
+      productsEl.textContent = String(products);
+      categoriesEl.textContent = String(groups.length);
+      if (plant) {
+        var solutions = groups.reduce(function (sum, group) {
+          return sum + group.products.filter(function (product) { return product.ingredient; }).length;
+        }, 0);
+        document.getElementById("statSolutions").textContent = String(solutions);
+      }
     }
 
     renderChips();

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Animal Health Products — Ashwamedh Group</title>
   <meta name="description" content="Poultry and veterinary products from Ashwamedh Group." />
   <link rel="icon" href="img/favicon.ico" sizes="any" />
@@ -17,22 +17,23 @@
     } catch (e) {}
     document.documentElement.classList.add("js");
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2" />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
   <link href="css/tokens.css" rel="stylesheet" />
   <link href="css/base.css" rel="stylesheet" />
   <link href="css/components.css" rel="stylesheet" />
   <link href="css/site-nav.css" rel="stylesheet" />
+  <link href="css/pages/plant-health.css" rel="stylesheet" />
   <link href="css/pages/animal-health.css" rel="stylesheet" />
 </head>
-<body class="ag page-animal-health" data-catalogue="animal">
+<body class="ag page-health page-animal-health" data-catalogue="animal">
   <!-- ag:navbar -->
 <a class="ag-skip" href="#main">Skip to content</a>
-<header class="site-nav" id="siteNav">
+    <header class="site-nav" id="siteNav">
   <div class="site-nav-wrap">
     <nav class="navbar navbar-expand-lg navbar-light site-navbar" aria-label="Primary">
       <a href="index.html" class="site-logo"><img src="images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" /></a>
@@ -76,46 +77,57 @@
 </header>
 <!-- /ag:navbar -->
   <main id="main">
-    <section class="ag-section" aria-labelledby="cat-title">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <section class="page-hero" aria-labelledby="cat-title">
+      <span class="hero-arc" aria-hidden="true"></span>
+      <span class="hero-arc hero-arc-2" aria-hidden="true"></span>
       <div class="ag-wrap">
-        <p class="ag-eyebrow">Animal Health</p>
-        <h1 id="cat-title">Animal Health Products</h1>
+        <p class="pill hero-rise">Animal Health</p>
+        <h1 id="cat-title" class="hero-rise">Animal Health Products</h1>
+      </div>
+    </section>
+    <section class="catalogue ag-section" aria-label="Animal health products">
+      <div class="ag-wrap">
+        <ul class="cat-stats">
+          <li class="cat-stat"><b id="statProducts">0</b><span>Total Products</span></li>
+          <li class="cat-stat"><b id="statCategories">0</b><span>Product Categories</span></li>
+        </ul>
         <div class="cat-tools" role="search">
           <div class="cat-search">
             <label class="visually-hidden" for="q">Search products</label>
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
             <input id="q" type="search" placeholder="Search products" autocomplete="off" enterkeyhint="search" />
-          </div>
+      </div>
           <div class="cat-chips" id="chips" role="toolbar" aria-label="Filter by category"></div>
-        </div>
+    </div>
         <div id="products">
           <div id="list"></div>
           <p class="cat-empty" id="empty" hidden>No products match your search.</p>
-        </div>
+          </div>
         <p class="visually-hidden" id="status" aria-live="polite"></p>
         <noscript><p>This catalogue needs JavaScript to display products.</p></noscript>
-      </div>
+        </div>
     </section>
   </main>
   <div class="modal fade" id="pm" tabindex="-1" aria-labelledby="pmT" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg modal-fullscreen-sm-down">
-      <div class="modal-content">
+              <div class="modal-content">
         <div class="cat-modal-head">
           <div class="cat-modal-img" id="pmI"></div>
           <div>
             <p class="cat-badge" id="pmC"></p>
             <h2 id="pmT"></h2>
             <span class="cat-soon" id="pmSoon" hidden>Coming Soon</span>
-          </div>
+                </div>
           <button type="button" class="cat-close" data-bs-dismiss="modal" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
+                    </div>
         <div class="modal-body" id="pmB"></div>
         <div class="modal-footer">
           <a class="ag-btn" href="contact-us.html">Enquire About This Product</a>
-        </div>
-      </div>
-    </div>
-  </div>
+                  </div>
+                    </div>
+                    </div>
+                  </div>
   <!-- ag:footer -->
 <footer class="ag-footer">
   <div class="ag-wrap ag-footer-grid">
@@ -129,8 +141,8 @@
         <a href="https://www.facebook.com/ashwamedh.agri" aria-label="Ashwamedh on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1Z"/></svg></a>
         <a href="https://www.youtube.com/@AshwamedhAgri" aria-label="Ashwamedh on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23 12.2s0-3.2-.4-4.6c-.2-.9-.9-1.6-1.8-1.8C19.2 5.4 12 5.4 12 5.4s-7.2 0-8.8.4c-.9.2-1.6.9-1.8 1.8C1 9 1 12.2 1 12.2s0 3.2.4 4.6c.2.9.9 1.6 1.8 1.8 1.6.4 8.8.4 8.8.4s7.2 0 8.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.4.4-4.6.4-4.6ZM9.8 15.5v-6.6l6.2 3.3-6.2 3.3Z"/></svg></a>
         <a href="https://www.linkedin.com/company/ashwamedh-group/" aria-label="Ashwamedh on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5.7 8.7H2.9V21h2.8V8.7ZM4.3 3C3.2 3 2.4 3.8 2.4 4.8S3.2 6.6 4.3 6.6 6.2 5.8 6.2 4.8 5.4 3 4.3 3ZM21 21h-2.8v-6.2c0-1.8-.8-2.4-1.8-2.4s-2 .9-2 2.5V21H11.6V8.7h2.7v1.7c.5-.9 1.7-1.9 3.5-1.9 2.3 0 4.2 1.5 4.2 4.8V21Z"/></svg></a>
-      </div>
-    </div>
+                    </div>
+                    </div>
     <div>
       <h2>Quick Links</h2>
       <ul>
@@ -138,16 +150,16 @@
         <li><a href="plant-health-products.html">Products</a></li>
         <li><a href="testimonials.html">Testimonials</a></li>
         <li><a href="contact-us.html">Contact us</a></li>
-      </ul>
-    </div>
+                      </ul>
+                    </div>
     <div>
       <h2>Product Categories</h2>
       <ul>
         <li><a href="plant-health-products.html">Plant Health</a></li>
         <li><a href="human-health-products.html">Human Health</a></li>
         <li><a href="animal-health-products.html">Animal Health</a></li>
-      </ul>
-    </div>
+                      </ul>
+                    </div>
     <div>
       <h2>Subscribe</h2>
       <p>For Daily Update</p>
@@ -155,17 +167,17 @@
         <label class="visually-hidden" for="footer-whatsapp">Your WhatsApp number</label>
         <div class="ag-sub">
           <input id="footer-whatsapp" type="tel" name="whatsapp" inputmode="tel" autocomplete="tel" required minlength="8" placeholder="Your WhatsApp No." aria-describedby="footer-whatsapp-error" />
-          <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_captcha" value="false" />
           <input type="hidden" name="_next" value="https://ashwamedhgroup.com/thankyou.html" />
           <button type="submit">Send</button>
-        </div>
+              </div>
         <p class="ag-field-error" id="footer-whatsapp-error">Enter a WhatsApp number so we can reach you.</p>
-      </form>
-    </div>
-  </div>
+            </form>
+          </div>
+        </div>
   <div class="ag-wrap ag-copy">
     <p>&copy; <a href="index.html">Ashwamedh@copyright</a>, All Right Reserved.</p>
-  </div>
+      </div>
 </footer>
 <!-- /ag:footer -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js" defer></script>
@@ -173,5 +185,6 @@
   <script src="js/theme.js" defer></script>
   <script src="js/motion.js" defer></script>
   <script src="js/pages/catalogue.js" defer></script>
-</body>
+  <script src="js/pages/plant-health.js" defer></script>
+  </body>
 </html>

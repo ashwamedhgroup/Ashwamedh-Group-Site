@@ -6,7 +6,7 @@ window.AG_CATALOGUE = {
       "products": [
         {
           "name": "Poultrica",
-          "image": "images/products-photos/pol/poultrica-pol.png",
+          "image": "images/products-photos/animal-webp/poultrica_2.webp",
           "blurb": "Respiratory disease support.Helps maintain respiratory health in poultry.",
           "soon": false,
           "modalTitle": "Poultrica",
@@ -718,6 +718,91 @@ window.AG_CATALOGUE = {
           ]
         },
         {
+          "name": "Flytroler",
+          "image": "images/products-photos/animal-webp/flytroler.webp",
+          "blurb": "Sanitary Waste Management Solution",
+          "soon": false,
+          "modalTitle": "Flytroler",
+          "page": "products/flytroler.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "5kg, 10kg",
+          "sections": [
+            {
+              "type": "text",
+              "label": "",
+              "text": "Sanitary Waste Management Solution"
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "Odour Control | Faster Decomposition | Fly & Larval Management"
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "Cleaner Environment | Resource Recovery"
+            },
+            {
+              "type": "list",
+              "label": "TRIPLE ACTION FORMULA",
+              "items": [
+                "CONTROLS FOUL ODOUR",
+                "ACCELERATES DECOMPOSITION",
+                "REDUCES FLY BREEDING",
+                "CONVERTS WASTE INTO COMPOST"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "From Waste to Wellness"
+            },
+            {
+              "type": "list",
+              "label": "Where to use:",
+              "items": [
+                "Municipal Waste & Dumpyards",
+                "Public Toilets & Sanitary Facilities",
+                "Markets & Organic Waste",
+                "Cattle Sheds & Animal Waste",
+                "Poultry Farms (Broiler & Layer)",
+                "Composting Areas & Manure Pits"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "A Cleaner Greener Healthier Tomorrow"
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "Net Weight: 10 Kg"
+            },
+            {
+              "type": "tables",
+              "label": "Packing:",
+              "tables": [
+                {
+                  "caption": "",
+                  "rows": [
+                    [
+                      "5kg",
+                      "925.00",
+                      "Shipping charge 250.00"
+                    ],
+                    [
+                      "10kg",
+                      "1850.00",
+                      "Shipping charge 500.00"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "ToxiFixer(for mash feed)",
           "image": "images/products-photos/pol/toxifixser-pol.png",
           "blurb": "Toxin binder for feed supplement safeguards poultry from harmful toxins.",
@@ -1139,7 +1224,7 @@ window.AG_CATALOGUE = {
       "products": [
         {
           "name": "Mustake",
-          "image": "images/products-photos/vet/vetmitra-mustake-vet.webp",
+          "image": "images/products-photos/animal-webp/mustake.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Mustake",
@@ -1201,7 +1286,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Fertiac Syrup",
-          "image": "images/products-photos/vet/Fertiac-vet.webp",
+          "image": "images/products-photos/animal-webp/fertiac.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Fertiac Syrup",
@@ -1209,7 +1294,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Lumpox",
-          "image": "images/products-photos/vet/Vetmitra-Lumpox-vet.webp",
+          "image": "images/products-photos/animal-webp/lumpox.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Lumpox",
@@ -1217,7 +1302,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Growbull",
-          "image": "images/products-photos/vet/Vetmitra-growbull-vet.webp",
+          "image": "images/products-photos/animal-webp/growbull.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Growbull",
@@ -1225,7 +1310,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Livora",
-          "image": "images/products-photos/vet/vetmitra-livroa-vet.webp",
+          "image": "images/products-photos/animal-webp/livora.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Livora",
@@ -1241,7 +1326,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Biorelife",
-          "image": "images/products-photos/vet/Biorelief-vet.webp",
+          "image": "images/products-photos/animal-webp/biorelife.webp",
           "blurb": "Antifungal & Antibacterial Spray",
           "soon": false,
           "modalTitle": "Biorelife",
@@ -1257,7 +1342,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Dewom-20",
-          "image": "images/products-photos/vet/Vetmitra-Dewom-vet.webp",
+          "image": "images/products-photos/animal-webp/dewom.webp",
           "blurb": "Deworming Syrup",
           "soon": false,
           "modalTitle": "Dewom-20",
@@ -1265,7 +1350,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Mustake",
-          "image": "images/products-photos/vet/mustake-vet.png",
+          "image": "images/products-photos/animal-webp/mustake.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Mustake",
@@ -1327,7 +1412,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Biorelife",
-          "image": "images/products-photos/vet/biorelief-vet.png",
+          "image": "images/products-photos/animal-webp/biorelife.webp",
           "blurb": "Spray For Pet Wound Healing",
           "soon": false,
           "modalTitle": "Biorelife",
@@ -1407,7 +1492,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Dewom-20",
-          "image": "images/products-photos/vet/Dewom20-vet.png",
+          "image": "images/products-photos/animal-webp/dewom.webp",
           "blurb": "To Prevent The Deworming",
           "soon": false,
           "modalTitle": "Dewom-20",
@@ -1467,7 +1552,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Fertiac",
-          "image": "images/products-photos/vet/fertiac-vet.png",
+          "image": "images/products-photos/animal-webp/fertiac.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Fertiac",
@@ -1525,7 +1610,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Poultrica",
-          "image": "images/products-photos/vet/Poltrica-vet.png",
+          "image": "images/products-photos/animal-webp/poultrica_2.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Poultrica",

@@ -1,8 +1,8 @@
 /* Home
    HTML: index.html
    Sections: hero, companies marquee, who we are + company cards, pillars, approach, banner tiles, closing CTA
-   Layout language follows the Aubizo site: one geometric sans, centred hero over a photo with a
-   large arc, logo marquee, alternating light bands, flat bordered cards, dark closing panel.
+   Layout language follows the Aubizo site: one geometric sans, centred hero over a photo,
+   logo marquee, alternating light bands, flat bordered cards, dark closing panel.
    JS: js/pages/home.js (optional: spotlight, parallax). The page is complete without it.
 */
 
@@ -89,7 +89,7 @@ body.page-home .scroll-progress { display: none; }
 }
 
 /* ==========================================================================
-   Hero: centred copy over a photo, large arcs, stats under a hairline
+   Hero: centred white copy over a darkened photo
    ========================================================================== */
 body.page-home .hero {
   --mint: #f6a623;
@@ -98,8 +98,8 @@ body.page-home .hero {
   display: grid;
   align-items: center;
   min-height: clamp(36rem, 92vh, 54rem);
-  color: #23302a;
-  background: #fff1d6;
+  color: #fff;
+  background: #1420161c;
   overflow: hidden;
   text-align: center;
 }
@@ -123,84 +123,77 @@ html.js body.page-home .hero-zoom { animation: ag-ken 30s ease-in-out infinite a
   @keyframes ag-parallax { to { transform: translateY(14%); } }
 }
 
-/* cream scrim: keeps the photo, light enough for dark text */
+/* dark scrim so the white type stays readable on the crop photo */
 body.page-home .hero-scrim {
   position: absolute;
   inset: 0;
   z-index: -2;
-  background:
-    linear-gradient(180deg, rgba(243, 248, 253, 0) 0%, rgba(214, 230, 255, 0.3) 65%, rgba(255, 255, 255, 0.3) 100%),
-    radial-gradient(60% 60% at 50% 40%, rgba(35, 74, 246, 0.25), transparent 70%);
+  /* background:
+    radial-gradient(55% 42% at 78% 16%, rgba(246, 165, 35, 0.055), transparent 90%),
+    linear-gradient(180deg, rgba(16, 24, 14, 0.1) 0%, rgba(22, 36, 16, 0.2) 46%, rgba(10, 18, 10, 0.4) 100%); */
 }
-
-/* the big circular swoosh
-body.page-home .hero-arc {
-  position: absolute;
-  z-index: -1;
-  left: -22%;
-  top: 46%;
-  width: 144%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 1px solid rgba(27, 128, 73, 0.22);
-  background: radial-gradient(closest-side, rgba(246, 166, 35, 0.25), rgba(255, 255, 255, 0.2) 72%, transparent);
-  pointer-events: none;
-  translate: calc(var(--px, 0) * -18px) calc(var(--py, 0) * -14px);
-} */
-/* body.page-home .hero-arc-2 {
-  left: auto;
-  right: -34%;
-  top: -105%;
-  width: 78%;
-  border-color: rgba(246, 166, 35, 0.45);
-  background: radial-gradient(closest-side, rgba(246, 166, 35, 0.25), transparent 75%);
-  translate: calc(var(--px, 0) * 22px) calc(var(--py, 0) * 16px);
-} */
-html.js body.page-home .hero-arc { animation: ag-drift 22s ease-in-out infinite alternate; }
-html.js body.page-home .hero-arc-2 { animation-duration: 28s; animation-direction: alternate-reverse; }
-@keyframes ag-drift { from { transform: translate3d(0, 0, 0) rotate(0); } to { transform: translate3d(-14px, -18px, 0) rotate(2deg); } }
 
 body.page-home .hero-grid { padding-block: clamp(3.5rem, 8vw, 6rem) clamp(2.5rem, 5vw, 4rem); }
 body.page-home .hero-copy { max-width: 62rem; margin-inline: auto; }
 body.page-home .hero h1,
-body.page-home .hero p { color: #23302a; }
+body.page-home .hero p { color: #fff; }
 
 body.page-home .hero .ag-eyebrow {
   display: inline-flex;
   align-items: center;
-  padding: 0.45rem 1.2rem;
+  gap: 0.55rem;
+  padding: 0.45rem 1.05rem 0.45rem 0.8rem;
   margin: 0 0 var(--ag-s5);
-  border: 1px solid #f6a623;
+  border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: var(--ag-r-pill);
-  background: #fff1d6;
-  backdrop-filter: blur(8px);
-  color: #3a2200;
-  font-size: 0.72rem;
-  letter-spacing: 0.24em;
+  background: rgba(16, 24, 14, 0.42);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+body.page-home .hero .ag-eyebrow::before {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #f6a623;
+  box-shadow: 0 0 0 4px rgba(246, 166, 35, 0.22);
 }
 body.page-home .hero h1 {
-  font-size: clamp(2.5rem, 1.2rem + 5.2vw, 5rem);
-  line-height: 1.04;
+  font-size: clamp(2.7rem, 1rem + 5.6vw, 5.5rem);
+  line-height: 1.02;
   letter-spacing: -0.035em;
   margin: 0 auto var(--ag-s5);
-  max-width: 16ch;
+  max-width: 14ch;
+  color: #fff;
 }
 body.page-home .hero-lead {
   max-width: 44rem;
   margin: 0 auto;
   font-weight: 500;
-  font-size: clamp(1.5rem, 0.95rem + 0.35vw, 1.2rem);
-  line-height: 1.7;
-  color: #23302a;
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.28rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 body.page-home .hero-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 1rem; margin-top: var(--ag-s6); }
 body.page-home .hero .ag-btn,
 body.page-home .cta-panel .ag-btn { min-height: 50px; padding-inline: 1.5rem; border-radius: var(--ag-r-md); }
-body.page-home .hero .ag-btn:not(.ag-btn-ghost) { background: #fff; border-color: #fff; color: #23302a; }
-body.page-home .hero .ag-btn:not(.ag-btn-ghost):hover { background: #f3f1ea; color: #23302a; box-shadow: 0 10px 28px rgba(35, 48, 42, 0.12); }
-body.page-home .hero .ag-btn-ghost { background: rgba(255, 255, 255, 0.28); color: #23302a; border-color: rgba(255, 255, 255, 0.85); }
-body.page-home .hero .ag-btn-ghost:hover { background: rgba(255, 255, 255, 0.72); color: #23302a; }
+body.page-home .hero .ag-btn:not(.ag-btn-ghost) { background: #f6a623; border-color: #f6a623; color: #3a2200; }
+body.page-home .hero .ag-btn:not(.ag-btn-ghost):hover { background: #ffc15e; border-color: #ffc15e; color: #3a2200; box-shadow: 0 10px 28px rgba(246, 166, 35, 0.32); }
+body.page-home .hero .ag-btn-ghost {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px) saturate(1.35);
+  -webkit-backdrop-filter: blur(16px) saturate(1.35);
+}
+body.page-home .hero .ag-btn-ghost:hover { background: linear-gradient(180deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.14)); color: #fff; border-color: rgba(255, 255, 255, 0.6); }
 body.page-home .cta-panel .ag-btn:not(.ag-btn-ghost) { background: #f6a623; border-color: #f6a623; color: #3a2200; }
 body.page-home .cta-panel .ag-btn:not(.ag-btn-ghost):hover { background: #ffc15e; color: #3a2200; box-shadow: 0 10px 28px rgba(246, 166, 35, 0.3); }
 body.page-home .hero-link { color: #1b8049; font-weight: 600; text-decoration: none; padding: 0.6rem 0.4rem; border-bottom: 1.5px solid transparent; transition: border-color 0.2s; }
@@ -215,16 +208,31 @@ html.js body.page-home .hero-rise:nth-child(5) { animation-delay: 0.72s; }
 @keyframes ag-rise { from { opacity: 0; transform: translate3d(0, 26px, 0); } to { opacity: 1; transform: translate3d(0, 0, 0); } }
 
 body.page-home .hero-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin: clamp(2.5rem, 5vw, 4rem) auto 0;
-  padding: var(--ag-s5) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: clamp(2rem, 4vw, 3.25rem) auto 0;
+  padding: 0;
   list-style: none;
-  border-top: 1px solid rgba(35, 48, 42, 0.16);
 }
-body.page-home .hero-stats li { display: flex; flex-direction: column-reverse; gap: 0.3rem; }
-body.page-home .hero-stats b { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: var(--ag-coral); }
-body.page-home .hero-stats span { font-size: 0.72rem; font-weight: 1000; letter-spacing: 0.16em; text-transform: uppercase; color: #000000; }
+body.page-home .hero-stats li {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 10.5rem;
+  padding: 1.05rem 1.4rem 1.15rem;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 1.15rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.1));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+}
+body.page-home .hero-stats b { font-size: clamp(1.8rem, 1.3rem + 1.5vw, 2.6rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: #f6a623; }
+body.page-home .hero-stats span { font-size: 0.95rem; font-weight: 500; letter-spacing: 0; text-transform: none; color: rgba(255, 255, 255, 0.92); text-align: center; }
 
 /* ==========================================================================
    Companies marquee
@@ -522,7 +530,10 @@ body.page-home .cta-panel .ag-btn-ghost { color: #fff; border-color: rgba(255, 2
    Small screens
    ========================================================================== */
 @media (max-width: 699.98px) {
-  body.page-home .hero-stats span { font-size: 0.62rem; letter-spacing: 0.1em; }
+  body.page-home .hero-stats { gap: 0.5rem; }
+  body.page-home .hero-stats li { min-width: 0; flex: 1 1 30%; padding: 0.75rem 0.4rem 0.85rem; border-radius: 0.9rem; }
+  body.page-home .hero-stats b { font-size: 1.45rem; }
+  body.page-home .hero-stats span { font-size: 0.72rem; line-height: 1.25; }
   body.page-home .float-badge { left: 0.75rem; bottom: 0.75rem; }
   body.page-home .logo-marquee { padding-block: 0; }
   body.page-home .logo-track { flex-direction: column; align-items: stretch; gap: 0.65rem; }
@@ -625,7 +636,6 @@ body.page-home .dark-card a svg { transition: transform 0.45s var(--sm); }
 
 /* Keep animated layers on the GPU without forcing everything */
 body.page-home .hero-bg,
-body.page-home .hero-arc,
 body.page-home .cta-ring,
 body.page-home .float-badge { will-change: transform; backface-visibility: hidden; }
 
@@ -635,7 +645,6 @@ body.page-home .float-badge { will-change: transform; backface-visibility: hidde
 @media (prefers-reduced-motion: reduce) {
   html.js body.ag.page-home .reveal { opacity: 1; translate: none; transition: none; }
   html.js body.page-home .hero-zoom,
-  html.js body.page-home .hero-arc,
   html.js body.page-home .hero-rise,
   html.js body.page-home .float-badge,
   html.js body.page-home .cta-ring,

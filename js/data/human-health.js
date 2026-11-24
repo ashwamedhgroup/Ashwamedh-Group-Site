@@ -6,7 +6,7 @@ window.AG_CATALOGUE = {
       "products": [
         {
           "name": "Coufex Lozenge (Mint)",
-          "image": "images/confect/coufexcandy.jpg",
+          "image": "images/products-photos/human-webp/coufex-mint.webp",
           "blurb": "Say GoodBye To Cough And Cold",
           "soon": false,
           "modalTitle": "Coufex Lozenge",
@@ -58,7 +58,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Coufex Lozenges (Orange)",
-          "image": "images/confect/coufexorange.jpeg",
+          "image": "images/products-photos/human-webp/coufex-orange.webp",
           "blurb": "Cough And Cold",
           "soon": true,
           "modalTitle": "Coufex Lozenges (orange) Coming Soon",
@@ -111,7 +111,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Coufex Lozenges (Ginger)",
-          "image": "images/confect/coufexgarlic.jpeg",
+          "image": "images/products-photos/human-webp/coufex-ginger.webp",
           "blurb": "Cough And Cold",
           "soon": true,
           "modalTitle": "Coufex Lozenges (ginger)Coming Soon",
@@ -164,7 +164,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Reflux Lozenge",
-          "image": "images/confect/refluxcandy.jpg",
+          "image": "images/products-photos/human-webp/reflux_2.webp",
           "blurb": "Say GoodBye To Acidity",
           "soon": false,
           "modalTitle": "Reflux Lozenge",
@@ -218,7 +218,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Rectimac Lozenge",
-          "image": "images/confect/rectimaccandy.jpg",
+          "image": "images/products-photos/human-webp/rectimac_2.webp",
           "blurb": "Say Good Bye To Indigestion And Constipation",
           "soon": false,
           "modalTitle": "Rectimac Lozenge",
@@ -267,7 +267,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Pomegra Charge",
-          "image": "images/confect/pomegramini.jpg",
+          "image": "images/products-photos/human-webp/pomegra_2.webp",
           "blurb": "Pomegra Charge",
           "soon": false,
           "modalTitle": "Pomegra Charge",
@@ -306,7 +306,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Protek",
-          "image": "images/confect/proteklozenges.jpg",
+          "image": "images/products-photos/human-webp/protek.webp",
           "blurb": "Protek",
           "soon": false,
           "modalTitle": "Protek",
@@ -538,7 +538,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Nephsol",
-          "image": "images/products-photos/human/Nepsol.jpg",
+          "image": "images/products-photos/human-webp/nephsol.webp",
           "blurb": "An Ayurvedic Polyherbal Medicine For Kidney Stone.",
           "soon": false,
           "modalTitle": "Nephsol",
@@ -626,7 +626,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Thyromon",
-          "image": "images/products-photos/human/Thyromon.jpg",
+          "image": "images/products-photos/human-webp/Thyromon.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Hyperthyroidsm.",
           "soon": false,
           "modalTitle": "Thyromon",
@@ -668,7 +668,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Prostolyte",
-          "image": "images/products-photos/human/Prostolight.jpg",
+          "image": "images/products-photos/human-webp/prostolyte.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for BPH (Benign Prostatic Hyperplasia)",
           "soon": false,
           "modalTitle": "Prostolyte",
@@ -759,7 +759,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Aloevera Syrup",
-          "image": "images/products-photos/human/Aloevera Syrup .jpg",
+          "image": "images/products-photos/human-webp/Aloevera-syrup.webp",
           "blurb": "An Ayurvedic syrup to unlock Hyperacidity",
           "soon": false,
           "modalTitle": "Aloevera Syrup",
@@ -937,7 +937,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Metabola",
-          "image": "images/products-photos/human/Metabola.jpg",
+          "image": "images/products-photos/human-webp/metabola-human.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Weight gain",
           "soon": false,
           "modalTitle": "Metabola",
@@ -984,7 +984,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Aloederma Cream",
-          "image": "images/products-photos/human/Aloe Derma Gel .jpg",
+          "image": "images/products-photos/human-webp/aloe-derma.webp",
           "blurb": "An ayurvedic cream based formulation for multi purpose skin problems",
           "soon": false,
           "modalTitle": "Aloederma Cream",
@@ -1108,7 +1108,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Carbolac",
-          "image": "images/products-photos/human/Carbolac.jpg",
+          "image": "images/products-photos/human-webp/carbolac.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for diabetes",
           "soon": false,
           "modalTitle": "Carbolac",
@@ -1150,7 +1150,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Vertica Cream",
-          "image": "images/products-photos/human/Vertica .jpg",
+          "image": "images/products-photos/human-webp/vertica.webp",
           "blurb": "An ayurvedic cream based formulation for pain relief",
           "soon": false,
           "modalTitle": "Vertica Cream",
@@ -1234,7 +1234,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Minrich",
-          "image": "images/products-photos/human/Minrich .jpg",
+          "image": "images/products-photos/human-webp/minrich.webp",
           "blurb": "An ayurvedic health supplement enriched with VITAMIN A,& B COMPLEX",
           "soon": false,
           "modalTitle": "Minrich",
