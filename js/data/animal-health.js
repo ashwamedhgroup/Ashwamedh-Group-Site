@@ -86,7 +86,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Metabola",
-          "image": "images/products-photos/pol/metabola-pol.png",
+          "image": "images/products-photos/animal-webp/pol-metabola.webp",
           "blurb": "Growth promoter boosts healthy growth in poultry.",
           "soon": false,
           "modalTitle": "Metabola",
@@ -165,7 +165,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Ashwalive",
-          "image": "images/products-photos/pol/ashwalive-pol.png",
+          "image": "images/products-photos/animal-webp/pol-ashwamlive.webp",
           "blurb": "Liver Tonic Promotes liver health and function.",
           "soon": false,
           "modalTitle": "Ashwalive",
@@ -244,7 +244,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Vimcy",
-          "image": "images/products-photos/pol/vimcy-pol.png",
+          "image": "images/products-photos/animal-webp/pol-vimcy.webp",
           "blurb": "Vitamin C supplement provides essential vitamin C for immunity.",
           "soon": false,
           "modalTitle": "Vimcy",
@@ -324,7 +324,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Layboom",
-          "image": "images/products-photos/pol/layboom-pol.png",
+          "image": "images/products-photos/animal-webp/pol-layboom.webp",
           "blurb": "Egg production booster,Boosts egg production for higher yields.",
           "soon": false,
           "modalTitle": "Layboom",
@@ -389,7 +389,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Detoxser",
-          "image": "images/products-photos/pol/detoxser-pol.png",
+          "image": "images/products-photos/animal-webp/pol-detoxser.webp",
           "blurb": "Liver and kidney function enhancer enhances liver and kidney function for overall well-being.",
           "soon": false,
           "modalTitle": "Detoxser",
@@ -470,7 +470,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Ayurlaps",
-          "image": "images/products-photos/pol/ayurlaps-pol.png",
+          "image": "images/products-photos/animal-webp/pol-ayurlaps.webp",
           "blurb": "Prolyaps sympton management , Helps manage prolyaps sympton in poultry.",
           "soon": false,
           "modalTitle": "Ayurlaps",
@@ -537,7 +537,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Ayurcal",
-          "image": "images/products-photos/pol/ayurcal-pol.png",
+          "image": "images/products-photos/animal-webp/pol-ayurcal.webp",
           "blurb": "Liquid Natural Calcium Solution",
           "soon": false,
           "modalTitle": "Ayurcal",
@@ -592,7 +592,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "GutwellPro",
-          "image": "images/products-photos/pol/gutwellpro-pol.png",
+          "image": "images/products-photos/animal-webp/pol-gutwellpro.webp",
           "blurb": "Biotechnical feed supplememt for gut health",
           "soon": false,
           "modalTitle": "GutwellPro",
@@ -649,7 +649,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "FlyDust",
-          "image": "images/products-photos/pol/FlyDust-pol.png",
+          "image": "images/products-photos/animal-webp/pol-flydust.webp",
           "blurb": "Formulated With Specialized Cell Culture For Effective Fly Management",
           "soon": false,
           "modalTitle": "FlyDust",

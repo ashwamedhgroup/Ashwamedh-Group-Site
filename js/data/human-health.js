@@ -440,7 +440,7 @@ window.AG_CATALOGUE = {
       "products": [
         {
           "name": "Coufex",
-          "image": "images/products-photos/human/Coufex.jpg",
+          "image": "images/products-photos/human-webp/coufex-liquid.webp",
           "blurb": "An Ayurvedic Polyherbal coughing Syrup.",
           "soon": false,
           "modalTitle": "Coufex",
@@ -488,7 +488,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Protek",
-          "image": "images/products-photos/human/Protck.jpg",
+          "image": "images/products-photos/human-webp/protek-liquid.webp",
           "blurb": "An Ayurvedic Polyherbal Anti-Viral Syrup.",
           "soon": false,
           "modalTitle": "Protek",
@@ -581,7 +581,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Orthorelif",
-          "image": "images/products-photos/human/OrthorelifSyrup.jpg",
+          "image": "images/products-photos/human-webp/orthorelief.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Joint pain",
           "soon": false,
           "modalTitle": "Orthorelief",
@@ -714,7 +714,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Ashwalive",
-          "image": "images/products-photos/human/Ashwalive.jpg",
+          "image": "images/products-photos/human-webp/ashwalive.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Liver disorder",
           "soon": false,
           "modalTitle": "Ashwalive",
@@ -804,7 +804,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Neuromac",
-          "image": "images/products-photos/human/Neuromac.jpg",
+          "image": "images/products-photos/human-webp/neuromac.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Brain disorder",
           "soon": false,
           "modalTitle": "Neuromac",
@@ -847,7 +847,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Rectimac",
-          "image": "images/products-photos/human/Rectimac.jpg",
+          "image": "images/products-photos/human-webp/rectimac-syrup.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Haemorrhoids",
           "soon": false,
           "modalTitle": "Rectimac",
@@ -893,7 +893,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Urogen",
-          "image": "images/products-photos/human/Urogen.jpg",
+          "image": "images/products-photos/human-webp/urogen.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Gout",
           "soon": false,
           "modalTitle": "Urogen",
@@ -1028,7 +1028,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Anarkali Cream",
-          "image": "images/products-photos/human/Anarkali Face Gream .jpg",
+          "image": "images/products-photos/human-webp/anarkali-facecream.webp",
           "blurb": "An ayurvedic cream based formulation for hyperpigmentation of skin",
           "soon": false,
           "modalTitle": "Anarkali Cream",
@@ -1070,7 +1070,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Anarkali Tea",
-          "image": "images/products-photos/human/Anarkali Tea.jpg",
+          "image": "images/products-photos/human-webp/anarkali-tea.webp",
           "blurb": "An ayurvedic tea enriched with anti-oxidants",
           "soon": false,
           "modalTitle": "Anarkali Tea",
@@ -1190,7 +1190,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Neurospinac",
-          "image": "images/products-photos/human/Neurospinac Oil .jpg",
+          "image": "images/products-photos/human-webp/neurospinac.webp",
           "blurb": "An Oil medicated with herbs for local massage",
           "soon": false,
           "modalTitle": "Neurospinac",
