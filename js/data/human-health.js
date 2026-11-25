@@ -54,7 +54,9 @@ window.AG_CATALOGUE = {
                 "Children: Take 1 lozenge as needed or as directed by healthcare professional"
               ]
             }
-          ]
+          ],
+          "page": "products/coufex-lozenge-mint.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Coufex Lozenges (Orange)",
@@ -107,7 +109,9 @@ window.AG_CATALOGUE = {
                 "Children: Take 1 lozenge as needed or as directed by healthcare professional"
               ]
             }
-          ]
+          ],
+          "page": "products/coufex-lozenges-orange.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Coufex Lozenges (Ginger)",
@@ -160,7 +164,9 @@ window.AG_CATALOGUE = {
                 "Children: Take 1 lozenge as needed or as directed by healthcare professional"
               ]
             }
-          ]
+          ],
+          "page": "products/coufex-lozenges-ginger.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Reflux Lozenge",
@@ -214,7 +220,9 @@ window.AG_CATALOGUE = {
                 "Children: Consult a healthcare professional for appropriate dosage based on age and weight"
               ]
             }
-          ]
+          ],
+          "page": "products/reflux-lozenge.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Rectimac Lozenge",
@@ -263,7 +271,9 @@ window.AG_CATALOGUE = {
                 "Children: Follow the dosage instructions provided by a healthcare professional, as it may vary based on age and weight."
               ]
             }
-          ]
+          ],
+          "page": "products/rectimac-lozenge.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Pomegra Charge",
@@ -302,7 +312,9 @@ window.AG_CATALOGUE = {
                 "For adult Male and Female only."
               ]
             }
-          ]
+          ],
+          "page": "products/pomegra-charge.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Protek",
@@ -353,7 +365,9 @@ window.AG_CATALOGUE = {
                 "Children: Take 1 lozenge as needed, or as directed by a healthcare professional."
               ]
             }
-          ]
+          ],
+          "page": "products/protek-medicated-lozenges.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Mango Pop",
@@ -393,7 +407,9 @@ window.AG_CATALOGUE = {
                 "Suitable for all age group, from kids to adults, spreading joy one candy at a time"
               ]
             }
-          ]
+          ],
+          "page": "products/mango-pop.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Sanjivani Paan",
@@ -431,7 +447,9 @@ window.AG_CATALOGUE = {
                 "Portable convenience : individually wrapped for your convenience take the taste of paan wherever you go. No tobacco or Areca nut, making it a safe and enjoyyable alternative to traditional paan"
               ]
             }
-          ]
+          ],
+          "page": "products/sanjivani-paan.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         }
       ]
     },
@@ -484,7 +502,9 @@ window.AG_CATALOGUE = {
                 "3 to 4 days(as directed by the physician)."
               ]
             }
-          ]
+          ],
+          "page": "products/coufex.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Protek",
@@ -534,7 +554,9 @@ window.AG_CATALOGUE = {
                 "3 to 4 days(as directed by the physician)."
               ]
             }
-          ]
+          ],
+          "page": "products/protek-ayurvedic-medicines.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Nephsol",
@@ -577,7 +599,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/nephsol.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Orthorelif",
@@ -622,7 +646,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/orthorelif.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Thyromon",
@@ -664,7 +690,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/thyromon.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Prostolyte",
@@ -710,7 +738,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/prostolyte.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Ashwalive",
@@ -755,7 +785,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/ashwalive.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Aloevera Syrup",
@@ -800,7 +832,9 @@ window.AG_CATALOGUE = {
                 "As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/aloevera-syrup.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Neuromac",
@@ -843,7 +877,9 @@ window.AG_CATALOGUE = {
                 "As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/neuromac.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Rectimac",
@@ -889,7 +925,9 @@ window.AG_CATALOGUE = {
                 "3 to 4 days/ 3 months depends upon the condition of disease (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/rectimac.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Urogen",
@@ -933,7 +971,9 @@ window.AG_CATALOGUE = {
                 "As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/urogen.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Metabola",
@@ -980,7 +1020,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/metabola.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Aloederma Cream",
@@ -1024,7 +1066,9 @@ window.AG_CATALOGUE = {
                 "As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/aloederma-cream.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Anarkali Cream",
@@ -1066,7 +1110,9 @@ window.AG_CATALOGUE = {
                 "21 days As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/anarkali-cream.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Anarkali Tea",
@@ -1104,7 +1150,9 @@ window.AG_CATALOGUE = {
                 "As per individual"
               ]
             }
-          ]
+          ],
+          "page": "products/anarkali-tea.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Carbolac",
@@ -1146,7 +1194,9 @@ window.AG_CATALOGUE = {
                 "3 months (As directed by physician)"
               ]
             }
-          ]
+          ],
+          "page": "products/carbolac.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Vertica Cream",
@@ -1186,7 +1236,9 @@ window.AG_CATALOGUE = {
                 "21 days As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/vertica-cream.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Neurospinac",
@@ -1230,7 +1282,9 @@ window.AG_CATALOGUE = {
                 "As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/neurospinac.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Minrich",
@@ -1278,7 +1332,9 @@ window.AG_CATALOGUE = {
                 "As directed by physician"
               ]
             }
-          ]
+          ],
+          "page": "products/minrich.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         }
       ]
     }

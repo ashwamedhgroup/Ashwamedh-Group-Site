@@ -82,7 +82,10 @@ window.AG_CATALOGUE = {
                 "2 Liter, 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/poultrica-poultry-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter, 5 Liter"
         },
         {
           "name": "Metabola",
@@ -161,7 +164,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/metabola-poultry-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "Ashwalive",
@@ -240,7 +246,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/ashwalive-poultry-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "Vimcy",
@@ -320,7 +329,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/vimcy.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "Layboom",
@@ -385,7 +397,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/layboom.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "Detoxser",
@@ -466,7 +481,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/detoxser-poultry-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "Ayurlaps",
@@ -533,7 +551,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/ayurlaps.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "Ayurcal",
@@ -588,7 +609,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/ayurcal-poultry-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "GutwellPro",
@@ -645,7 +669,10 @@ window.AG_CATALOGUE = {
                 "2 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/gutwellpro.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter , 5 Liter"
         },
         {
           "name": "FlyDust",
@@ -715,7 +742,10 @@ window.AG_CATALOGUE = {
                 "6kg , 20kg"
               ]
             }
-          ]
+          ],
+          "page": "products/flydust.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "6kg , 20kg"
         },
         {
           "name": "Flytroler",
@@ -848,7 +878,10 @@ window.AG_CATALOGUE = {
                 "6kg , 25kg"
               ]
             }
-          ]
+          ],
+          "page": "products/toxifixer-for-mash-feed.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "6kg , 25kg"
         },
         {
           "name": "Detoxser",
@@ -926,7 +959,10 @@ window.AG_CATALOGUE = {
                 "6kg, 25kg"
               ]
             }
-          ]
+          ],
+          "page": "products/detoxser-poultry-products-detosxer-pol1.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "6kg, 25kg"
         },
         {
           "name": "ToxiFixer(for pellet feed)",
@@ -974,7 +1010,10 @@ window.AG_CATALOGUE = {
                 "6kg , 25kg"
               ]
             }
-          ]
+          ],
+          "page": "products/toxifixer-for-pellet-feed.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "6kg , 25kg"
         },
         {
           "name": "Montox",
@@ -1035,7 +1074,10 @@ window.AG_CATALOGUE = {
                 "6kg, 25Kg"
               ]
             }
-          ]
+          ],
+          "page": "products/montox.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "6kg, 25Kg"
         },
         {
           "name": "3ecol Syrup",
@@ -1109,7 +1151,10 @@ window.AG_CATALOGUE = {
                 "2 Liter, 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/3ecol-syrup.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter, 5 Liter"
         },
         {
           "name": "Metabola",
@@ -1130,7 +1175,9 @@ window.AG_CATALOGUE = {
                 "Serving Size : 1 to 1.5 Kg. per ton poultry feed Supplement"
               ]
             }
-          ]
+          ],
+          "page": "products/metabola-poultry-products-metabola-powder.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Denitro",
@@ -1175,7 +1222,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/denitro.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         },
         {
           "name": "Debact",
@@ -1215,7 +1265,10 @@ window.AG_CATALOGUE = {
                 "2 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/debact.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "2 Liter"
         }
       ]
     },
@@ -1282,7 +1335,10 @@ window.AG_CATALOGUE = {
                 "500 ml, 1 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/mustake-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "500 ml, 1 Liter"
         },
         {
           "name": "Fertiac Syrup",
@@ -1290,7 +1346,9 @@ window.AG_CATALOGUE = {
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Fertiac Syrup",
-          "sections": []
+          "sections": [],
+          "page": "products/fertiac-syrup.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Lumpox",
@@ -1298,7 +1356,9 @@ window.AG_CATALOGUE = {
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Lumpox",
-          "sections": []
+          "sections": [],
+          "page": "products/lumpox.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Growbull",
@@ -1306,7 +1366,9 @@ window.AG_CATALOGUE = {
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Growbull",
-          "sections": []
+          "sections": [],
+          "page": "products/growbull.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Livora",
@@ -1314,7 +1376,9 @@ window.AG_CATALOGUE = {
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Livora",
-          "sections": []
+          "sections": [],
+          "page": "products/livora.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Cal-G",
@@ -1322,7 +1386,9 @@ window.AG_CATALOGUE = {
           "blurb": "Calcium Feed Supplement",
           "soon": false,
           "modalTitle": "Cal-G",
-          "sections": []
+          "sections": [],
+          "page": "products/cal-g.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Biorelife",
@@ -1330,7 +1396,9 @@ window.AG_CATALOGUE = {
           "blurb": "Antifungal & Antibacterial Spray",
           "soon": false,
           "modalTitle": "Biorelife",
-          "sections": []
+          "sections": [],
+          "page": "products/biorelife-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Diarol",
@@ -1338,7 +1406,9 @@ window.AG_CATALOGUE = {
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Diarol",
-          "sections": []
+          "sections": [],
+          "page": "products/diarol.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Dewom-20",
@@ -1346,7 +1416,9 @@ window.AG_CATALOGUE = {
           "blurb": "Deworming Syrup",
           "soon": false,
           "modalTitle": "Dewom-20",
-          "sections": []
+          "sections": [],
+          "page": "products/dewom-20-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products"
         },
         {
           "name": "Mustake",
@@ -1408,7 +1480,10 @@ window.AG_CATALOGUE = {
                 "200ml , 500ml , 1 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/mustake-veterinary-products-mustake.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "200ml , 500ml , 1 Liter"
         },
         {
           "name": "Biorelife",
@@ -1488,7 +1563,10 @@ window.AG_CATALOGUE = {
                 "100ml"
               ]
             }
-          ]
+          ],
+          "page": "products/biorelife-veterinary-products-biorelife.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "100ml"
         },
         {
           "name": "Dewom-20",
@@ -1548,7 +1626,10 @@ window.AG_CATALOGUE = {
                 "500ml , 1 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/dewom-20-veterinary-products-dewom.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "500ml , 1 Liter"
         },
         {
           "name": "Fertiac",
@@ -1606,7 +1687,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/fertiac.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         },
         {
           "name": "Poultrica",
@@ -1670,7 +1754,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/poultrica-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         },
         {
           "name": "Metabola",
@@ -1730,7 +1817,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/metabola-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         },
         {
           "name": "Ashwalive",
@@ -1791,7 +1881,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/ashwalive-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         },
         {
           "name": "Ayurcal",
@@ -1855,7 +1948,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/ayurcal-veterinary-products.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         },
         {
           "name": "GutewellPro",
@@ -1906,7 +2002,10 @@ window.AG_CATALOGUE = {
                 "1 Liter , 5 Liter"
               ]
             }
-          ]
+          ],
+          "page": "products/gutewellpro.html",
+          "buy": "https://www.ashwamedhmart.com/products",
+          "pack": "1 Liter , 5 Liter"
         }
       ]
     }

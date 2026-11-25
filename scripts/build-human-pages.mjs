@@ -1,0 +1,339 @@
+// Build a product detail page for every human-health catalogue entry.
+// Run from the repo root: node scripts/build-human-pages.mjs
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const shop = "https://www.ashwamedhmart.com/products";
+const leaf = '<svg class="l1" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false"><path d="M50 4C22 20 10 48 18 80c4 10 10 14 16 14 30-6 52-30 48-62C80 20 66 10 50 4zm-2 16c10 8 16 20 16 36-6-4-12-10-16-18-4-6-2-12 0-18z"/></svg><svg class="l2" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false"><path d="M50 4C22 20 10 48 18 80c4 10 10 14 16 14 30-6 52-30 48-62C80 20 66 10 50 4zm-2 16c10 8 16 20 16 36-6-4-12-10-16-18-4-6-2-12 0-18z"/></svg>';
+
+const window = {};
+const source = readFileSync(join(root, "js/data/human-health.js"), "utf8");
+Function("window", source)(window);
+const data = window.AG_CATALOGUE;
+
+function esc(value) {
+  return String(value).replace(/[&<>"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[char]);
+}
+
+function slug(value) {
+  return String(value).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+function heading(label) {
+  return String(label || "").replace(/:\s*$/, "").trim();
+}
+
+const taken = new Set(readdirSync(join(root, "products")).filter((name) => name.endsWith(".html")).map((name) => name.slice(0, -5)));
+const names = [];
+data.groups.forEach((group) => group.products.forEach((product) => names.push(product.name)));
+const counts = names.reduce((map, name) => map.set(name, (map.get(name) || 0) + 1), new Map());
+
+function pageSlug(product, group) {
+  const base = counts.get(product.name) > 1 ? slug(product.name + " " + group.name) : slug(product.name);
+  let next = base || "product";
+  let n = 2;
+  while (taken.has(next)) {
+    next = base + "-" + n;
+    n += 1;
+  }
+  taken.add(next);
+  return next;
+}
+
+function kind(label, items) {
+  const text = heading(label).toLowerCase();
+  if (text.startsWith("benefit")) return "benefits";
+  if (text.includes("ingredient")) return "chips";
+  if (text.startsWith("dosage") || text.startsWith("duration")) return "steps";
+  if (text.startsWith("about")) return "about";
+  if (items.every((item) => item.length <= 42)) return "chips";
+  return "list";
+}
+
+function sectionBody(section) {
+  if (section.type === "list") {
+    const items = section.items || [];
+    const mode = kind(section.label, items);
+    if (mode === "chips") {
+      return '<ul class="az-chips">' + items.map((item) => "<li>" + esc(item) + "</li>").join("") + "</ul>";
+    }
+    if (mode === "steps") {
+      return '<ol class="az-tl">' + items.map((item) => "<li><p>" + esc(item) + "</p></li>").join("") + "</ol>";
+    }
+    if (mode === "about") {
+      return items.map((item) => "<p>" + esc(item) + "</p>").join("");
+    }
+    return '<ul class="az-benefits">' + items.map((item, index) => {
+      const feature = index === 0 ? " is-feature" : "";
+      return '<li class="az-ben' + feature + '"><span class="az-ben-ic"><i class="fas fa-leaf" aria-hidden="true"></i></span><div><p>' + esc(item) + "</p></div></li>";
+    }).join("") + "</ul>";
+  }
+  if (section.text) return "<p>" + esc(section.text) + "</p>";
+  return "";
+}
+
+function pageHtml(product, group, file) {
+  const name = product.name;
+  const blurb = product.blurb || "";
+  const image = "../" + String(product.image || "").replace(/^\/+/, "");
+  const absolute = "https://ashwamedhgroup.com/" + encodeURI(String(product.image || "").replace(/^\/+/, ""));
+  const extra = (product.sections || []).filter((section) => section.text && section.text.trim() && section.text.trim() !== blurb.trim());
+  const blocks = (product.sections || []).filter((section) => section.label && (section.items || section.text || section.tables));
+  const ids = [];
+  function uniqueId(label) {
+    const base = slug(heading(label)) || "details";
+    let id = base;
+    let n = 2;
+    while (ids.includes(id)) {
+      id = base + "-" + n;
+      n += 1;
+    }
+    ids.push(id);
+    return id;
+  }
+  const rendered = blocks.map((section) => {
+    const title = heading(section.label);
+    return { id: uniqueId(title), title, html: sectionBody(section) };
+  }).filter((block) => block.html);
+  const nav = ['<li><a href="#specifications">Specifications</a></li>'].concat(rendered.map((block) => '<li><a href="#' + block.id + '">' + esc(block.title) + "</a></li>")).join("");
+  const tones = ["", "is-white", "is-tint"];
+  const sections = rendered.map((block, index) => {
+    const tone = tones[index % tones.length];
+    return '<section class="az-sec' + (tone ? " " + tone : "") + '" id="' + block.id + '" aria-labelledby="h-' + block.id + '"><div class="az-wrap"><div class="az-head"><span class="az-eyebrow">' + esc(group.name) + "</span><h2 id=\"h-" + block.id + '">' + esc(block.title) + "</h2></div>" + block.html + "</div></section>";
+  }).join("\n");
+  const soon = product.soon ? '<p class="az-note">Coming Soon</p>' : "";
+  const sub = extra.map((section) => '<p class="az-sub">' + esc(section.text) + "</p>").join("");
+  const description = blurb || name;
+  const json = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name,
+    description,
+    category: "Human Health",
+    image: absolute,
+    brand: { "@type": "Brand", name: "Ashwamedh" }
+  });
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>${esc(name)} | Human Health | Ashwamedh</title>
+<meta name="description" content="${esc(description)}" />
+<link rel="canonical" href="https://ashwamedhgroup.com/products/${file}.html" />
+<meta property="og:type" content="product" />
+<meta property="og:title" content="${esc(name)} | Ashwamedh" />
+<meta property="og:description" content="${esc(description)}" />
+<meta property="og:url" content="https://ashwamedhgroup.com/products/${file}.html" />
+<meta property="og:image" content="${esc(absolute)}" />
+<meta name="theme-color" content="#1b8049" />
+<link href="../img/favicon.ico" rel="icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+<link href="../css/bootstrap.min.css" rel="stylesheet" />
+<link href="../css/style.css" rel="stylesheet" />
+<link href="../css/product-detail.css" rel="stylesheet" />
+<script type="application/ld+json">${json}</script>
+<link href="../css/site-nav.css" rel="stylesheet" />
+</head>
+<body class="az-page">
+<a class="az-skip" href="#product">Skip to product</a>
+<header class="site-nav" id="azNav">
+  <div class="site-nav-wrap">
+    <nav class="navbar navbar-expand-lg navbar-light site-navbar" aria-label="Primary">
+      <a href="../index.html" class="site-logo"><img src="../images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" /></a>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <div class="navbar-nav">
+          <a href="../index.html" class="nav-item nav-link">Home</a>
+          <div class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-display="static" role="button" aria-expanded="false">About Us</a>
+            <div class="dropdown-menu site-menu">
+              <a href="../about-company.html" class="dropdown-item">About Company</a>
+              <a href="../leadership.html" class="dropdown-item">Leadership</a>
+              <a href="../nextGenLeadership.html" class="dropdown-item">Next Gen Leadership</a>
+              <a href="../successStories.html" class="dropdown-item">Success Stories</a>
+              <a href="../group-of-companies.html" class="dropdown-item">Group Of Companies</a>
+              <a href="../company-profile.html" class="dropdown-item">Company Profile</a>
+            </div>
+          </div>
+          <div class="nav-item dropdown">
+            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" data-bs-display="static" role="button" aria-expanded="false">Products</a>
+            <div class="dropdown-menu site-menu">
+              <a href="../plant-health-products.html" class="dropdown-item">Plant Health</a>
+              <a href="../human-health-products.html" class="dropdown-item active" aria-current="page">Human Health</a>
+              <a href="../animal-health-products.html" class="dropdown-item">Animal Health</a>
+            </div>
+          </div>
+          <a href="../testimonials.html" class="nav-item nav-link">Testimonials</a>
+          <a href="../contact-us.html" class="nav-item nav-link">Contact us</a>
+          <a href="../careers.html" class="nav-item nav-link">Careers</a>
+        </div>
+      </div>
+      <a class="site-shop" href="${shop}" target="_blank" rel="noopener noreferrer">Shop Now</a>
+      <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </nav>
+  </div>
+</header>
+<main id="product">
+  <section class="az-hero" aria-labelledby="azTitle">
+    <div class="az-wrap">
+      <nav class="az-crumb" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../human-health-products.html">Human Health</a></li><li><span aria-current="page">${esc(name)}</span></li></ol></nav>
+      <div class="az-hero-grid">
+        <div class="az-media"><figure class="az-frame">${leaf}<img src="${esc(encodeURI(image))}" alt="${esc(name + " product packaging")}" fetchpriority="high" decoding="async" /></figure></div>
+        <div class="az-info">
+          <span class="az-badge"><i class="fas fa-heartbeat" aria-hidden="true"></i>Human Health · ${esc(group.name)}</span>
+          <h1 id="azTitle">${esc(name)}</h1>
+          <p class="az-lead">${esc(blurb)}</p>
+          ${sub}
+          ${soon}
+          <div class="az-actions" id="azActions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i class="fas fa-shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div>
+          <dl class="az-keyfacts"><div><dt>Category</dt><dd>${esc(group.name)}</dd></div><div><dt>Range</dt><dd>Human Health</dd></div></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+  <nav class="az-subnav" id="azSub" aria-label="On this page"><div class="az-wrap"><ul>${nav}</ul></div></nav>
+  <section class="az-sec is-white" id="specifications" aria-labelledby="h-specifications">
+    <div class="az-wrap">
+      <div class="az-head"><span class="az-eyebrow">Product data</span><h2 id="h-specifications">Specifications</h2></div>
+      <dl class="az-specs">
+        <div><i class="fas fa-tag" aria-hidden="true"></i><dt>Category</dt><dd>${esc(group.name)}</dd></div>
+        <div><i class="fas fa-heartbeat" aria-hidden="true"></i><dt>Range</dt><dd>Human Health</dd></div>
+        ${product.soon ? '<div><i class="fas fa-clock" aria-hidden="true"></i><dt>Status</dt><dd>Coming Soon</dd></div>' : ""}
+      </dl>
+    </div>
+  </section>
+${sections}
+  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(blurb)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i class="fas fa-shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div></div></div></section>
+</main>
+<div class="az-sticky" id="azSticky"><div><small>${esc(group.name)}</small><b>${esc(name)}</b></div><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer">Buy ${esc(name)}</a></div>
+<footer class="az-footer">
+  <div class="az-wrap">
+    <div class="az-foot-grid">
+      <div>
+        <a class="az-foot-brand" href="../index.html"><img src="../images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" loading="lazy" /></a>
+        <p class="az-foot-about">Plant health, human health and animal health products from the Ashwamedh Group.</p>
+      </div>
+      <div>
+        <h2>Our Office</h2>
+        <p class="az-contact"><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>Plot No. B-27 (also listed as Plot No. A-27), MIDC Industrial Estate, Kopargaon, Ahilyanagar / Ahmednagar, Maharashtra 423601</span></p>
+        <p class="az-contact"><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>Alternative: Shop No.29,30, Gokul Nagari, Gokul Complex, Kopargaon, Maharashtra</span></p>
+        <p class="az-contact"><i class="fa fa-phone-alt" aria-hidden="true"></i><a href="tel:+917768004545">+91 7768004545</a></p>
+        <p class="az-contact"><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:ashwamedhoffice@gmail.com">ashwamedhoffice@gmail.com</a></p>
+        <div class="az-social">
+          <a href="https://x.com/waghc_dr?s=20" aria-label="Ashwamedh on X"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/ashwamedh.agri" aria-label="Ashwamedh on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/@AshwamedhAgri" aria-label="Ashwamedh on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/company/ashwamedh-group/" aria-label="Ashwamedh on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <ul class="az-flinks">
+          <li><a href="../about-company.html">About us</a></li>
+          <li><a href="../plant-health-products.html">Products</a></li>
+          <li><a href="../testimonials.html">Testimonials</a></li>
+          <li><a href="../contact-us.html">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Product Categories</h2>
+        <ul class="az-flinks">
+          <li><a href="../plant-health-products.html">Plant Health</a></li>
+          <li><a href="../human-health-products.html">Human Health</a></li>
+          <li><a href="../animal-health-products.html">Animal Health</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Subscribe</h2>
+        <p class="az-sub-p">For Daily Update</p>
+        <form action="https://formsubmit.co/ashwamedhit01@gmail.com" method="POST">
+          <label class="az-visually-hidden" for="whatsapp">Your WhatsApp number</label>
+          <div class="az-subscribe">
+            <input id="whatsapp" type="text" name="whatsapp" inputmode="tel" autocomplete="tel" placeholder="Your WhatsApp No." />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="https://ashwamedhgroup.com/thankyou.html" />
+            <button type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="az-copy"><p>&copy; <a href="#">Ashwamedh@copyright</a>, All Right Reserved.</p></div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+(function () {
+  var root = document.documentElement;
+  var nav = document.getElementById('azNav');
+  var sub = document.getElementById('azSub');
+  function setOffsets() {
+    var n = nav ? nav.offsetHeight : 0;
+    var s = sub ? sub.offsetHeight : 0;
+    root.style.setProperty('--az-nav', n + 'px');
+    root.style.setProperty('--az-offset', (n + s) + 'px');
+  }
+  window.addEventListener('resize', setOffsets);
+  window.addEventListener('load', setOffsets);
+  if (window.ResizeObserver) {
+    var ro = new ResizeObserver(setOffsets);
+    if (nav) ro.observe(nav);
+    if (sub) ro.observe(sub);
+  }
+  setOffsets();
+  var links = Array.prototype.slice.call(document.querySelectorAll('.az-subnav a'));
+  if ('IntersectionObserver' in window && links.length) {
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove('is-on'); a.removeAttribute('aria-current'); });
+          var a = map[e.target.id];
+          if (a) {
+            a.classList.add('is-on'); a.setAttribute('aria-current', 'true');
+            var bar = a.parentNode.parentNode;
+            if (bar.scrollWidth > bar.clientWidth) bar.scrollLeft = a.offsetLeft - 16;
+          }
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  }
+  var bar = document.getElementById('azSticky');
+  var actions = document.getElementById('azActions');
+  var cta = document.querySelector('.az-cta');
+  if (bar && actions && 'IntersectionObserver' in window) {
+    var hidden = { a: false, c: false };
+    function update() { bar.classList.toggle('is-on', hidden.a && !hidden.c); }
+    new IntersectionObserver(function (en) {
+      hidden.a = !en[0].isIntersecting && en[0].boundingClientRect.top < 0; update();
+    }).observe(actions);
+    if (cta) new IntersectionObserver(function (en) { hidden.c = en[0].isIntersecting; update(); }).observe(cta);
+  }
+})();
+</script>
+</body>
+</html>
+`;
+}
+
+const written = [];
+data.groups.forEach((group) => {
+  group.products.forEach((product) => {
+    const file = pageSlug(product, group);
+    product.page = "products/" + file + ".html";
+    product.buy = shop;
+    writeFileSync(join(root, "products", file + ".html"), pageHtml(product, group, file));
+    written.push(product.name + " -> " + file + ".html");
+  });
+});
+writeFileSync(join(root, "js/data/human-health.js"), "window.AG_CATALOGUE = " + JSON.stringify(data, null, 2) + ";\n");
+console.log(written.length + " human product pages");
+written.forEach((line) => console.log(line));
