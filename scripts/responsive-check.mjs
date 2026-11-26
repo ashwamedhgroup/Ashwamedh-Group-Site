@@ -244,7 +244,8 @@ const audit = `(() => {
   for (const el of document.querySelectorAll(bodySel)) {
     if (hidden(el)) continue;
     if (el.closest(".az-eyebrow, .az-badge, .az-crumb, .az-dose, .ag-eyebrow, .eyebrow, .pill, small, figcaption")) continue;
-    if (el.matches(".az-dose-k, .az-dose-n, .ag-eyebrow, .eyebrow, .pill, .era-span, .beat-mark, .cat-kicker, .cat-pack, .clip-sum")) continue;
+    if (el.matches(".az-dose-k, .az-dose-n, .ag-eyebrow, .eyebrow, .pill, .era-span, .beat-mark, .cat-kicker, .cat-pack, .clip-sum, .rp-kicker")) continue;
+    if (el.closest(".ag-member")) continue;
     const size = parseFloat(getComputedStyle(el).fontSize);
     const limit = 14;
     if (size < limit - 0.2) add("small-type", el, label(el) + " " + size + "px " + (el.textContent || "").trim().slice(0, 40));

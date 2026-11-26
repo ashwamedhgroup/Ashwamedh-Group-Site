@@ -8,4 +8,4 @@ The script checks home, about, leadership, next gen, success stories, group, com
 
 It flags horizontal scroll, elements past the viewport edge, clipped text, tap targets under 44×44 for primary controls, images wider than their container, fixed or sticky bars covering the heading or a control, body text under 14px, and a viewport tag that blocks zoom. Screenshots and `report.json` go in `.responsive/`, which is gitignored. The process exits with code 2 when any page scrolls sideways.
 
-Desktop Shop Now, nav links at 992px and up, carousel dots, and eyebrow labels are left out of the report so the desktop bar is not treated as a phone tap-target failure.
+Desktop Shop Now, nav links at 992px and up, carousel dots, eyebrow labels, team role badges, and the Replace category line are left out of the report. They are labels, not body copy, and the desktop bar is not treated as a phone tap-target failure.

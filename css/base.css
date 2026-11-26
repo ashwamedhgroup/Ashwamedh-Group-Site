@@ -10,7 +10,7 @@ body.ag :where(img, video, iframe, svg) {
   max-width: 100%;
 }
 
-body.ag img[width][height] {
+:where(body.ag) img[width][height] {
   height: auto;
 }
 

@@ -170,7 +170,7 @@ body.rp-page .rp-facts dt{
   text-transform:uppercase;
   color:#8A948C;
 }
-body.rp-page .rp-facts dd{margin:0;font-weight:600;font-size:.95rem;line-height:1.35;color:#163028}
+body.rp-page .rp-facts dd{margin:0;min-width:0;overflow-wrap:anywhere;font-weight:600;font-size:.95rem;line-height:1.35;color:#163028}
 
 body.rp-page .az-subnav{
   background:#F6F4EE;
@@ -196,6 +196,7 @@ body.rp-page .az-specs{
 }
 body.rp-page .az-specs>div{
   display:block;
+  min-width:0;
   background:#fff;
   border:1px solid #E6EBE4;
   border-radius:18px;
@@ -210,7 +211,7 @@ body.rp-page .az-specs svg{
   stroke-width:1.75;
 }
 body.rp-page .az-specs dt{font-weight:600}
-body.rp-page .az-specs dd{font-weight:600;font-size:1.05rem}
+body.rp-page .az-specs dd{min-width:0;overflow-wrap:anywhere;font-weight:600;font-size:1.05rem}
 
 body.rp-page .az-benefits{
   grid-template-columns:1fr 1fr;
@@ -426,7 +427,7 @@ body.rp-page .az-footer h2{font-family:Poppins,sans-serif;font-weight:600;letter
   body.rp-page .az-media{position:sticky;top:calc(var(--az-nav) + .75rem)}
 }
 @media (max-width:991.98px){
-  body.rp-page .az-specs{grid-template-columns:1fr 1fr}
+  body.rp-page .az-specs{grid-template-columns:repeat(2,minmax(0,1fr))}
   body.rp-page .az-specs>div:last-child{grid-column:1 / -1}
   body.rp-page .az-ben,
   body.rp-page .az-ben.is-feature{grid-column:auto}
