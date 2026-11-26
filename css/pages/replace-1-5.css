@@ -211,7 +211,7 @@ body.rp-page .az-specs svg{
   stroke-width:1.75;
 }
 body.rp-page .az-specs dt{font-weight:600}
-body.rp-page .az-specs dd{min-width:0;overflow-wrap:anywhere;font-weight:600;font-size:1.05rem}
+body.rp-page .az-specs dd{min-width:0;overflow-wrap:break-word;font-weight:600;font-size:1.05rem}
 
 body.rp-page .az-benefits{
   grid-template-columns:1fr 1fr;

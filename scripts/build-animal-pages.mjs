@@ -18,6 +18,12 @@ function esc(value) {
   return String(value).replace(/[&<>"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[char]);
 }
 
+function enquireHref(name) {
+  const sentence = "Hello, I would like to enquire about " + name;
+  const text = encodeURIComponent(/[.!?]$/.test(name) ? sentence : sentence + ".");
+  return "https://wa.me/917768004545?text=" + text;
+}
+
 function slug(value) {
   return String(value).toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
@@ -212,7 +218,7 @@ function pageHtml(product, group, file) {
           <p class="az-lead">${esc(blurb)}</p>
           ${sub}
           ${soon}
-          ${packLine}<div class="az-actions" id="azActions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div>
+          ${packLine}<div class="az-actions" id="azActions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="${enquireHref(name)}" target="_blank" rel="noopener noreferrer">Enquire Now</a></div>
           <dl class="az-keyfacts"><div><dt>Category</dt><dd>${esc(group.name)}</dd></div><div><dt>Range</dt><dd>Animal Health</dd></div></dl>
         </div>
       </div>
@@ -230,7 +236,7 @@ function pageHtml(product, group, file) {
     </div>
   </section>
 ${sections}
-  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(ctaText)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div></div></div></section>
+  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(ctaText)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="${enquireHref(name)}" target="_blank" rel="noopener noreferrer">Enquire Now</a></div></div></div></section>
 </main>
 <div class="az-sticky" id="azSticky"><div><small>${esc(stickyLabel)}</small><b>${esc(stickyValue)}</b></div><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer">Buy ${esc(name)}</a></div>
 <!-- ag:footer -->

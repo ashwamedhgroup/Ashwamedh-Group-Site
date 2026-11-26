@@ -371,7 +371,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Mango Pop",
-          "image": "images/confect/mangocandy.webp",
+          "image": "images/products-photos/human-webp/mango-pop.webp",
           "blurb": "Mango Treat",
           "soon": false,
           "modalTitle": "Mango Pop",
@@ -413,7 +413,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Sanjivani Paan",
-          "image": "images/confect/sanjivanicandy.webp",
+          "image": "images/products-photos/human-webp/paan.webp",
           "blurb": "Digestive Paan",
           "soon": false,
           "modalTitle": "Sanjivani Paan",

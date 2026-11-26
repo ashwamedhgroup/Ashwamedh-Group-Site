@@ -66,6 +66,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/air-clarifier.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/ampower-as.html</loc>
@@ -77,6 +80,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/azospirillum.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/azoto-n-booster.html</loc>
@@ -165,6 +171,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/borozinc.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/calmeal.html</loc>
@@ -239,6 +248,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/gluconacetobacter.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/harzen-as.html</loc>
@@ -390,6 +402,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/rhizobium.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/sacrobact.html</loc>
@@ -401,6 +416,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/scavenger.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/silfert-maiz-special.html</loc>
@@ -426,6 +444,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/silmix.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/agri-webp/silmix.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/support-liquid.html</loc>
@@ -458,6 +479,9 @@
   <url>
     <loc>https://ashwamedhgroup.com/products/turbo.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <image:image>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/zinc-12-edta.html</loc>
@@ -540,7 +564,7 @@
     <loc>https://ashwamedhgroup.com/products/mango-pop.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/confect/mangocandy.jpg</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/human-webp/mango-pop.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -638,7 +662,7 @@
     <loc>https://ashwamedhgroup.com/products/sanjivani-paan.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/confect/sanjivanicandy.jpg</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/human-webp/paan.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -666,7 +690,7 @@
     <loc>https://ashwamedhgroup.com/products/3ecol-syrup.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/3Ecol.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/3ecol.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -680,7 +704,7 @@
     <loc>https://ashwamedhgroup.com/products/ashwalive-veterinary-products.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/vet/ashwalive-vet.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/vet-ashwalive-liver.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -694,7 +718,7 @@
     <loc>https://ashwamedhgroup.com/products/ayurcal-veterinary-products.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/vet/ayurcal-vet.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/vet-ayurcal.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -722,21 +746,21 @@
     <loc>https://ashwamedhgroup.com/products/cal-g.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/vet/Cal-g-vet.webp</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/vet-cal-g.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/debact.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/debact-pol.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/debact.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/denitro.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/denitro-pol.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/denitro.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -750,7 +774,7 @@
     <loc>https://ashwamedhgroup.com/products/detoxser-poultry-products-detosxer-pol1.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/detosxer-pol1.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/detoxser.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -771,7 +795,7 @@
     <loc>https://ashwamedhgroup.com/products/diarol.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/vet/Diarol-vet.webp</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/vet-diarol.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -813,7 +837,7 @@
     <loc>https://ashwamedhgroup.com/products/gutewellpro.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/vet/gutwellpro-vet.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/vet-gutwellpro.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -855,21 +879,21 @@
     <loc>https://ashwamedhgroup.com/products/metabola-poultry-products-metabola-powder.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/metabola-powder.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/metabola-bag.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/metabola-veterinary-products.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/vet/metabola-vet.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/vet-metabola-gb.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/montox.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/montox.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/montox.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -904,14 +928,14 @@
     <loc>https://ashwamedhgroup.com/products/toxifixer-for-mash-feed.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/toxifixser-pol.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/toxifixer-mach.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/products/toxifixer-for-pellet-feed.html</loc>
     <lastmod>2026-11-26</lastmod>
     <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/pol/toxifixer2.png</image:loc>
+      <image:loc>https://ashwamedhgroup.com/images/products-photos/animal-webp/toxifixer.webp</image:loc>
     </image:image>
   </url>
   <url>

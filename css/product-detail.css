@@ -121,10 +121,10 @@
 .az-specs>div{background:#fff;padding:1.35rem 1.4rem;min-width:0}
 .az-specs i{color:var(--az-g2);font-size:1.05rem;margin-bottom:.8rem;display:block;width:1.2rem}
 .az-specs dt{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--az-tx2);margin:0 0 .3rem}
-.az-specs dd{margin:0;font-weight:700;font-size:1.02rem;line-height:1.4;overflow-wrap:anywhere}
+.az-specs dd{margin:0;font-weight:700;font-size:1.02rem;line-height:1.4;overflow-wrap:break-word}
 .az-specs dd small{display:block;font-weight:500;color:var(--az-tx2);font-size:.82rem;margin-top:.15rem}
 @media (max-width:991.98px){.az-specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:479.98px){.az-specs{grid-template-columns:1fr}.az-specs>div{display:grid;grid-template-columns:2rem 1fr;column-gap:.5rem;padding:1.1rem 1.2rem}.az-specs i{grid-row:span 2;margin:.15rem 0 0}}
+@media (max-width:479.98px){.az-specs{grid-template-columns:1fr}.az-specs>div{display:block}}
 
 /* Benefits */
 .az-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}

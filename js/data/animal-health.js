@@ -834,7 +834,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "ToxiFixer(for mash feed)",
-          "image": "images/products-photos/pol/toxifixser-pol.webp",
+          "image": "images/products-photos/animal-webp/toxifixer-mach.webp",
           "blurb": "Toxin binder for feed supplement safeguards poultry from harmful toxins.",
           "soon": false,
           "modalTitle": "ToxiFixer(for mash feed)",
@@ -885,7 +885,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Detoxser",
-          "image": "images/products-photos/pol/detosxer-pol1.webp",
+          "image": "images/products-photos/animal-webp/detoxser.webp",
           "blurb": "Liver and kidney function enhancer enhances liver and kidney function for overall well-being.",
           "soon": false,
           "modalTitle": "Detoxser",
@@ -966,7 +966,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "ToxiFixer(for pellet feed)",
-          "image": "images/products-photos/pol/toxifixer2.webp",
+          "image": "images/products-photos/animal-webp/toxifixer.webp",
           "blurb": "Toxin binder for feed supplement safeguards poultry from harmful toxins.",
           "soon": false,
           "modalTitle": "ToxiFixer(for pellet feed)",
@@ -1017,7 +1017,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Montox",
-          "image": "images/products-photos/pol/montox.webp",
+          "image": "images/products-photos/animal-webp/montox.webp",
           "blurb": "Premium Quality Toxin Binder",
           "soon": false,
           "modalTitle": "Montox",
@@ -1081,7 +1081,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "3ecol Syrup",
-          "image": "images/products-photos/pol/3Ecol.webp",
+          "image": "images/products-photos/animal-webp/3ecol.webp",
           "blurb": "Immune Booster, Protect from E.coli infections",
           "soon": false,
           "modalTitle": "3ecol Syrup",
@@ -1158,7 +1158,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Metabola",
-          "image": "images/products-photos/pol/metabola-powder.webp",
+          "image": "images/products-photos/animal-webp/metabola-bag.webp",
           "blurb": "Ayurvedic supplement to boost immunity, gain weight and increase appetite.",
           "soon": false,
           "modalTitle": "Metabola",
@@ -1181,7 +1181,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Denitro",
-          "image": "images/products-photos/pol/denitro-pol.webp",
+          "image": "images/products-photos/animal-webp/denitro.webp",
           "blurb": "An Innovative Cell Culture Designed For Efficient Denitrification To Reduce Ammonia Levels In Poultry Farms.",
           "soon": false,
           "modalTitle": "Denitro",
@@ -1229,7 +1229,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Debact",
-          "image": "images/products-photos/pol/debact-pol.webp",
+          "image": "images/products-photos/animal-webp/debact.webp",
           "blurb": "Vector fly control effective control against vector flies.",
           "soon": false,
           "modalTitle": "Debact",
@@ -1382,7 +1382,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Cal-G",
-          "image": "images/products-photos/vet/Cal-g-vet.webp",
+          "image": "images/products-photos/animal-webp/vet-cal-g.webp",
           "blurb": "Calcium Feed Supplement",
           "soon": false,
           "modalTitle": "Cal-G",
@@ -1402,7 +1402,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Diarol",
-          "image": "images/products-photos/vet/Diarol-vet.webp",
+          "image": "images/products-photos/animal-webp/vet-diarol.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Diarol",
@@ -1761,7 +1761,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Metabola",
-          "image": "images/products-photos/vet/metabola-vet.webp",
+          "image": "images/products-photos/animal-webp/vet-metabola-gb.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Metabola",
@@ -1824,7 +1824,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Ashwalive",
-          "image": "images/products-photos/vet/ashwalive-vet.webp",
+          "image": "images/products-photos/animal-webp/vet-ashwalive-liver.webp",
           "blurb": "Herbal Feed Supplement",
           "soon": false,
           "modalTitle": "Ashwalive",
@@ -1888,7 +1888,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "Ayurcal",
-          "image": "images/products-photos/vet/ayurcal-vet.webp",
+          "image": "images/products-photos/animal-webp/vet-ayurcal.webp",
           "blurb": "Calcium Feed Supplement",
           "soon": false,
           "modalTitle": "Ayurcal",
@@ -1955,7 +1955,7 @@ window.AG_CATALOGUE = {
         },
         {
           "name": "GutewellPro",
-          "image": "images/products-photos/vet/gutwellpro-vet.webp",
+          "image": "images/products-photos/animal-webp/vet-gutwellpro.webp",
           "blurb": "Ashwamedh GutwellPro - Your key to optimal digestion, enhance milk production, and preventing loose droppings.",
           "soon": false,
           "modalTitle": "GutwellPro",

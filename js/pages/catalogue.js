@@ -7,23 +7,20 @@
     });
   }
 
-  function fallback(name) {
-    return '<div class="cat-fallback" role="img" aria-label="' + esc(name) + ', image unavailable"><strong>Ashwamedh</strong><span>' + esc(name) + "</span></div>";
-  }
+  var PLACEHOLDER = "images/products-photos/placeholder.png";
 
   function imageHTML(src, name, linked) {
-    if (!src) return fallback(name);
-    var img = '<img src="' + esc(encodeURI(src)) + '" alt="' + esc(name + " product packaging") + '" data-name="' + esc(name) + '" loading="lazy" decoding="async">';
+    var img = '<img src="' + esc(encodeURI(src || PLACEHOLDER)) + '" alt="' + esc(name + " product packaging") + '" data-name="' + esc(name) + '" loading="lazy" decoding="async">';
     return linked ? '<a href="' + esc(linked) + '">' + img + "</a>" : img;
   }
 
   function watchImages(root) {
     root.querySelectorAll("img").forEach(function (img) {
       img.addEventListener("error", function () {
-        var holder = document.createElement("div");
-        holder.innerHTML = fallback(img.getAttribute("data-name") || "Ashwamedh");
-        img.replaceWith(holder.firstChild);
-      }, { once: true });
+        if (img.getAttribute("data-fallback") === "1") return;
+        img.setAttribute("data-fallback", "1");
+        img.src = PLACEHOLDER;
+      });
     });
   }
 
