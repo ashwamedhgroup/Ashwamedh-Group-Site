@@ -1,6 +1,9 @@
 /* Ashwamedh Group — design tokens
    Colours, type, space, radius, shadow, motion, dark mode.
-   Loaded on redesigned pages only. Do not load css/ag-design.css. */
+   Loaded on redesigned pages only. Do not load css/ag-design.css.
+   Layout breakpoints match Bootstrap: 576, 768, 992, 1200, 1400.
+   Content columns stay capped at 1200px so 1440, 1920, and 2560
+   keep the same measure. The nav bar may grow to 1320px from 1400. */
 
 :root {
   --ag-green-900: #1a5c3a;

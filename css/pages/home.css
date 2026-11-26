@@ -98,6 +98,7 @@ body.page-home .hero {
   display: grid;
   align-items: center;
   min-height: clamp(36rem, 92vh, 54rem);
+  min-height: clamp(36rem, 92dvh, 54rem);
   color: #fff;
   background: #1420161c;
   overflow: hidden;

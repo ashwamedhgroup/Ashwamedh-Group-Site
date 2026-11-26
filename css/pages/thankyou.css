@@ -4,6 +4,7 @@
 
 body.page-thankyou .thanks {
   min-height: 60vh;
+  min-height: 60dvh;
   display: grid;
   place-items: center;
   text-align: center;

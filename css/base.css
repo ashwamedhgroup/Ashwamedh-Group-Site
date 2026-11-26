@@ -6,6 +6,29 @@ html {
   scroll-behavior: smooth;
 }
 
+body.ag :where(img, video, iframe, svg) {
+  max-width: 100%;
+}
+
+body.ag img[width][height] {
+  height: auto;
+}
+
+body.ag :where(h1, h2, h3, h4, td, th) {
+  overflow-wrap: anywhere;
+}
+
+body.ag :where(pre) {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 767.98px) {
+  body.ag :where(input, select, textarea) {
+    font-size: 1rem;
+  }
+}
+
 body.ag {
   margin: 0;
   font-family: var(--ag-font-ui);
