@@ -608,7 +608,7 @@ window.AG_CATALOGUE = {
           "image": "images/products-photos/human-webp/orthorelief.webp",
           "blurb": "An Ayurvedic Polyherbal medicine for Joint pain",
           "soon": false,
-          "modalTitle": "Orthorelief",
+          "modalTitle": "Orthorelif",
           "sections": [
             {
               "type": "text",
@@ -619,7 +619,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Orthorelief is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Morianga oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights againt inflammation relieving the joint pain"
+                "Orthorelif is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Moringa oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights against inflammation relieving the joint pain"
               ]
             },
             {
@@ -666,7 +666,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Orthorelief is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Morianga oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights againt inflammation relieving the joint pain"
+                "Orthorelif is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Moringa oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights against inflammation relieving the joint pain"
               ]
             },
             {
@@ -897,7 +897,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Rectimac is a Polyherbal Syrup for piles consisting of Triphala, Aragwadha (Casia fistula), Kumari (Aloe barbadensis), etc helps to get rid of constipation which is the main cause of haemorrhoids"
+                "Rectimac is a Polyherbal Syrup for piles consisting of Triphala, Aragwadha (Cassia fistula), Kumari (Aloe barbadensis), etc helps to get rid of constipation which is the main cause of haemorrhoids"
               ]
             },
             {
@@ -991,7 +991,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Metabola is a Polyherbal medicine consisting of Yastimadhu (Glyegrrhiza glabra), Shankhapushpi (Convolvulus pluricaulis), Shatavari (Asparagus racemosus), Ashwagandha (Withania sominifera) etc. These herbs cold by potency promote weight gain, imaprts strenght to body,"
+                "Metabola is a Polyherbal medicine consisting of Yastimadhu (Glycyrrhiza glabra), Shankhapushpi (Convolvulus pluricaulis), Shatavari (Asparagus racemosus), Ashwagandha (Withania somnifera) etc. These herbs cold by potency promote weight gain, imparts strength to body,"
               ]
             },
             {
@@ -1001,7 +1001,7 @@ window.AG_CATALOGUE = {
                 "Anorexia",
                 "Poor metabolism",
                 "Anemia",
-                "Post surgeries to gain back strenght",
+                "Post surgeries to gain back strength",
                 "Boost Immunity"
               ]
             },
@@ -1170,7 +1170,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About:",
               "items": [
-                "Carbolac is a Polyherbal medicine made with Jambu (Eugenia jambolana), Metheki (Trigonella foenum), Yastimadhu (Glycyrrhiza glabra), Latakaranja (Caesalpina crista), etc helping to control diabetes I & II"
+                "Carbolac is a Polyherbal medicine made with Jambu (Eugenia jambolana), Metheki (Trigonella foenum), Yastimadhu (Glycyrrhiza glabra), Latakaranja (Caesalpinia crista), etc helping to control diabetes I & II"
               ]
             },
             {
