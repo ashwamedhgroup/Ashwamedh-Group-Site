@@ -2,7 +2,7 @@
 // captured from the previous HTML. Run: node scripts/check-catalogue.mjs
 import { readFileSync } from "node:fs";
 
-const baseline = JSON.parse(readFileSync("docs/catalogue-baseline.json", "utf8"));
+const baseline = JSON.parse(readFileSync("notes/catalogue-baseline.json", "utf8"));
 
 function load(file) {
   const source = readFileSync(file, "utf8").replace(/^window\.AG_CATALOGUE\s*=\s*/, "").replace(/;\s*$/, "");

@@ -20,7 +20,7 @@ function sourceFiles() {
   for (const path of walk(root)) {
     const rel = relative(root, path).replace(/\\/g, "/");
     if (rel.startsWith(".git/") || rel.includes("node_modules/")) continue;
-    if (rel === "docs/audit.md") continue;
+    if (rel === "notes/audit.md") continue;
     if (/\.(html|css|js|mjs|py|xml|txt|svg)$/i.test(path)) out.push(path);
   }
   return out;
