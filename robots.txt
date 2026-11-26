@@ -1,9 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /docs/
-Disallow: /notes/
-Disallow: /scripts/
-Disallow: /ashwamedhagrochemicals.com/
-Disallow: /assets.zip
 
 Sitemap: https://ashwamedhgroup.com/sitemap.xml

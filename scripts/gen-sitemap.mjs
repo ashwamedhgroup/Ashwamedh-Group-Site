@@ -1,6 +1,6 @@
 // Regenerate sitemap.xml from the marketing pages and the 127 product pages.
 // Run from the repo root: node scripts/gen-sitemap.mjs
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { MARKETING, ORIGIN, esc, lastmod, loadGroups } from "./catalogue-index.mjs";
@@ -43,9 +43,11 @@ ${body}
 </urlset>
 `;
 
-const sitemapPath = join(root, "sitemap.xml");
-if (!existsSync(sitemapPath) || readFileSync(sitemapPath, "utf8") !== xml) {
-  writeFileSync(sitemapPath, xml);
+for (const sitemapPath of [join(root, "sitemap.xml"), join(root, "public", "sitemap.xml")]) {
+  mkdirSync(dirname(sitemapPath), { recursive: true });
+  if (!existsSync(sitemapPath) || readFileSync(sitemapPath, "utf8") !== xml) {
+    writeFileSync(sitemapPath, xml);
+  }
 }
 const products = urls.filter((url) => url.loc.includes("/products/")).length;
 console.log("sitemap.xml " + urls.length + " urls, " + products + " products");

@@ -110,7 +110,7 @@ for (const file of pages) {
 
 console.log(updated + " page(s) with shared navbar and footer.");
 
-for (const script of ["gen-discoverability.mjs", "gen-sitemap.mjs"]) {
+for (const script of ["gen-discoverability.mjs", "gen-sitemap.mjs", "publish.mjs"]) {
   const result = spawnSync(process.execPath, [join(root, "scripts", script)], { stdio: "inherit" });
   if (result.status) process.exit(result.status);
 }

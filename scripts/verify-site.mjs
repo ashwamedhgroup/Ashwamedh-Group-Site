@@ -3,7 +3,11 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const root = join(dirname(fileURLToPath(import.meta.url)), "..", "public");
+if (!existsSync(join(root, "index.html"))) {
+  console.log("public/ is missing. Run node scripts/build.mjs first.");
+  process.exit(1);
+}
 const errors = [];
 
 function walk(dir, out = []) {
