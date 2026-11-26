@@ -7,8 +7,8 @@
 
    body.page-testimonials {
     --sm: cubic-bezier(0.16, 1, 0.3, 1);
-    --mint: #5ad6a4;
-    --gold: #f0b65a;
+    --mint: #ffc15e;
+    --gold: #ffc15e;
   }
   @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
@@ -53,7 +53,7 @@
       z-index: 1100;
       transform-origin: left center;
       transform: scaleX(0);
-      background: linear-gradient(90deg, var(--ag-green-700), var(--ag-earth-400, #e3a33c));
+      background: linear-gradient(90deg, var(--ag-green-700), var(--ag-earth-400, #f6a623));
       animation: ag-progress linear both;
       animation-timeline: scroll(root);
     }
@@ -64,9 +64,9 @@
      Hero: title left, featured film right
      ========================================================================== */
   body.page-testimonials .voice-hero { position: relative; isolation: isolate; overflow: hidden; color: #fff; padding-block: clamp(3rem, 6vw, 5rem) clamp(3.5rem, 7vw, 5.5rem);
-    background: radial-gradient(55% 80% at 12% 0%, rgba(227,163,60,.13), transparent 70%), radial-gradient(60% 70% at 88% 12%, rgba(90,214,164,.14), transparent 70%), linear-gradient(165deg, #0b3d26 0%, #07271a 65%, #05211a 100%); }
-  body.page-testimonials .hero-arc { position: absolute; z-index: -1; left: -30%; top: 38%; width: 110%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255,255,255,.13); background: radial-gradient(closest-side, rgba(90,214,164,.08), transparent 75%); pointer-events: none; translate: calc(var(--px, 0) * -18px) calc(var(--py, 0) * -14px); }
-  body.page-testimonials .hero-arc-2 { left: auto; right: -34%; top: -80%; width: 70%; border-color: rgba(227,163,60,.2); background: radial-gradient(closest-side, rgba(227,163,60,.11), transparent 75%); translate: calc(var(--px, 0) * 22px) calc(var(--py, 0) * 16px); }
+    background: radial-gradient(55% 80% at 12% 0%, rgba(246, 166, 35, .13), transparent 70%), radial-gradient(60% 70% at 88% 12%, rgba(255, 193, 94, .14), transparent 70%), linear-gradient(165deg, #1a5c3a 0%, #14663a 100%); }
+  body.page-testimonials .hero-arc { position: absolute; z-index: -1; left: -30%; top: 38%; width: 110%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255,255,255,.13); background: radial-gradient(closest-side, rgba(255, 193, 94, .08), transparent 75%); pointer-events: none; translate: calc(var(--px, 0) * -18px) calc(var(--py, 0) * -14px); }
+  body.page-testimonials .hero-arc-2 { left: auto; right: -34%; top: -80%; width: 70%; border-color: rgba(246, 166, 35, .2); background: radial-gradient(closest-side, rgba(246, 166, 35, .1), transparent 75%); translate: calc(var(--px, 0) * 22px) calc(var(--py, 0) * 16px); }
   html.js body.page-testimonials .hero-arc { animation: ag-drift 22s ease-in-out infinite alternate; }
   html.js body.page-testimonials .hero-arc-2 { animation-duration: 28s; animation-direction: alternate-reverse; }
   @keyframes ag-drift { from { transform: translate3d(0,0,0) rotate(0); } to { transform: translate3d(-14px,-18px,0) rotate(2deg); } }
@@ -79,14 +79,14 @@
   body.page-testimonials .voice-hero h1 { margin: 0 0 var(--ag-s4); color: #fff; font-size: clamp(2.4rem, 1.4rem + 3.6vw, 4.2rem); line-height: 1.04; letter-spacing: -.04em; overflow-wrap: anywhere; }
   body.page-testimonials .lede { max-width: 28rem; margin: 0 0 var(--ag-s6); color: rgba(255,255,255,.88); font-size: clamp(1.05rem, 1rem + .35vw, 1.2rem); line-height: 1.7; }
   body.page-testimonials .voice-hero .hero-copy > p:nth-child(5) { margin: 0; }
-  body.ag.page-testimonials .voice-hero .ag-btn { min-height: 50px; padding-inline: 1.5rem; border-radius: var(--ag-r-md); background: var(--mint); border-color: var(--mint); color: #05261a; transition: transform .4s var(--sm), box-shadow .4s var(--sm), background-color .3s; }
-  body.ag.page-testimonials .voice-hero .ag-btn:hover { background: #7ee3b9; color: #05261a; box-shadow: 0 10px 28px rgba(90,214,164,.3); transform: translateY(-2px); }
+  body.ag.page-testimonials .voice-hero .ag-btn { min-height: 50px; padding-inline: 1.5rem; border-radius: var(--ag-r-md); background: var(--mint); border-color: var(--mint); color: #3a2200; transition: transform .4s var(--sm), box-shadow .4s var(--sm), background-color .3s; }
+  body.ag.page-testimonials .voice-hero .ag-btn:hover { background: #ffc15e; color: #3a2200; box-shadow: 0 10px 28px rgba(246, 166, 35, .3); transform: translateY(-2px); }
   body.page-testimonials .ag-arrow { width: 18px; height: 18px; flex: none; transition: transform .4s var(--sm); }
   body.page-testimonials .voice-hero .ag-btn:hover .ag-arrow { transform: translateX(4px); }
   
   /* featured film: a lit screen with its title beneath */
   body.page-testimonials .stage { position: relative; overflow: hidden; border: 1px solid rgba(255,255,255,.16); border-radius: var(--ag-r-xl); background: rgba(255,255,255,.06); box-shadow: 0 40px 80px -30px rgba(0,0,0,.7), 0 0 0 8px rgba(255,255,255,.04); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-  body.page-testimonials .stage::before { content: "Featured film"; position: absolute; z-index: 3; left: 1rem; top: 1rem; padding: .3rem .8rem; border-radius: var(--ag-r-pill); background: var(--gold); color: #2a1a00; font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; pointer-events: none; }
+  body.page-testimonials .stage::before { content: "Featured film"; position: absolute; z-index: 3; left: 1rem; top: 1rem; padding: .3rem .8rem; border-radius: var(--ag-r-pill); background: var(--gold); color: #3a2200; font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; pointer-events: none; }
   body.page-testimonials .stage-copy { padding: clamp(1.1rem, 2vw, 1.7rem); }
   body.page-testimonials .stage-copy .ag-eyebrow { margin: 0 0 .5rem; }
   body.page-testimonials .stage-copy h2 { margin: 0; color: #fff; font-size: clamp(1.15rem, 1rem + .8vw, 1.6rem); line-height: 1.3; letter-spacing: -.015em; }
@@ -126,7 +126,7 @@
   }
   body.page-testimonials .clip { counter-increment: film; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--ag-line); border-radius: var(--ag-r-xl); background: var(--ag-surface); box-shadow: var(--ag-sh-1); transition: border-color .4s var(--sm), box-shadow .5s var(--sm), transform .55s var(--sm); }
   body.page-testimonials .clip-media { position: relative; }
-  body.page-testimonials .clip-no { position: absolute; left: .8rem; top: .8rem; padding: .22rem .65rem; border-radius: var(--ag-r-pill); background: rgba(5,33,26,.72); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .12em; pointer-events: none; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+  body.page-testimonials .clip-no { position: absolute; left: .8rem; top: .8rem; padding: .22rem .65rem; border-radius: var(--ag-r-pill); background: rgba(26, 92, 58, .82); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .12em; pointer-events: none; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
   body.page-testimonials .clip-no::before { content: counter(film, decimal-leading-zero); }
   body.page-testimonials .clip-copy { flex: 1; padding: 1.1rem 1.2rem 1.3rem; }
   body.page-testimonials .clip-copy .ag-eyebrow { margin: 0 0 .45rem; }
@@ -134,20 +134,20 @@
   body.page-testimonials .clip:hover { border-color: color-mix(in srgb, var(--ag-green-700) 38%, var(--ag-line)); box-shadow: var(--ag-sh-2); }
   
   /* animal health: dark panel */
-  body.page-testimonials .chapter-dark { position: relative; overflow: hidden; isolation: isolate; color: #fff; background: linear-gradient(165deg, #0b3d26 0%, #07271a 70%, #05211a 100%); }
-  body.page-testimonials .chapter-dark::before { content: ""; position: absolute; z-index: -1; right: -20%; top: -40%; width: 60%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(227,163,60,.22); background: radial-gradient(closest-side, rgba(227,163,60,.12), transparent 75%); }
+  body.page-testimonials .chapter-dark { position: relative; overflow: hidden; isolation: isolate; color: #fff; background: linear-gradient(165deg, #1a5c3a 0%, #14663a 100%); }
+  body.page-testimonials .chapter-dark::before { content: ""; position: absolute; z-index: -1; right: -20%; top: -40%; width: 60%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(246, 166, 35, .22); background: radial-gradient(closest-side, rgba(246, 166, 35, .12), transparent 75%); }
   body.page-testimonials .chapter-dark .sec-head h2 { color: #fff; }
-  body.page-testimonials .chapter-dark .rule { background: radial-gradient(circle at center, var(--mint) 0 4px, transparent 4.5px) center / 10px 10px no-repeat, linear-gradient(90deg, transparent, rgba(90,214,164,.6) 30%, rgba(90,214,164,.6) 70%, transparent) center / 100% 1px no-repeat; }
+  body.page-testimonials .chapter-dark .rule { background: radial-gradient(circle at center, var(--mint) 0 4px, transparent 4.5px) center / 10px 10px no-repeat, linear-gradient(90deg, transparent, rgba(255, 193, 94, .65) 30%, rgba(255, 193, 94, .65) 70%, transparent) center / 100% 1px no-repeat; }
   body.page-testimonials .chapter-dark .clip { border-color: rgba(255,255,255,.14); background: rgba(255,255,255,.06); box-shadow: none; }
   body.page-testimonials .chapter-dark .clip h3 { color: #fff; }
   body.ag.page-testimonials .chapter-dark .clip-copy .ag-eyebrow { color: var(--gold); }
-  body.page-testimonials .chapter-dark .clip:hover { border-color: rgba(90,214,164,.55); background: rgba(255,255,255,.09); }
+  body.page-testimonials .chapter-dark .clip:hover { border-color: rgba(255, 193, 94, .55); background: rgba(255,255,255,.09); }
   
   /* play surface: the script swaps the button for an iframe */
-  body.page-testimonials .yt, body.page-testimonials .yt-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #123524; }
+  body.page-testimonials .yt, body.page-testimonials .yt-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #1a5c3a; }
   body.page-testimonials .yt { position: relative; padding: 0; overflow: hidden; cursor: pointer; }
   body.page-testimonials .yt img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--sm); }
-  body.page-testimonials .yt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(5,33,26,.45)); pointer-events: none; }
+  body.page-testimonials .yt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(26, 92, 58, .45)); pointer-events: none; }
   body.page-testimonials .yt:hover img, body.page-testimonials .yt:focus-visible img { transform: scale(1.05); }
   body.page-testimonials .yt:focus-visible { outline: 3px solid var(--ag-green-700); outline-offset: -5px; }
   body.page-testimonials .play { position: absolute; z-index: 1; left: 50%; top: 50%; display: grid; place-items: center; width: 4.25rem; height: 4.25rem; border-radius: 50%; background: #fff; color: var(--ag-green-700); box-shadow: 0 10px 28px rgba(8,21,14,.35), 0 0 0 0 rgba(255,255,255,.5); translate: -50% -50%; transition: transform .4s var(--sm), background-color .3s var(--sm), color .3s var(--sm); }
