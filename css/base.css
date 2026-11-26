@@ -169,7 +169,8 @@ html.js body.ag [data-stagger] > .reveal:nth-child(6) { transition-delay: 375ms;
     scroll-behavior: auto !important;
   }
 
-  html.js body.ag .reveal {
+  html.js body.ag .reveal,
+  html.js .hero-rise {
     opacity: 1;
     transform: none;
   }

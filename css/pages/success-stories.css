@@ -166,7 +166,10 @@
   body.page-success-stories .reel-prev { left: .85rem; } body.page-success-stories .reel-next { right: .85rem; }
   body.page-success-stories .reel-btn:hover { background: var(--ag-green-700); color: #fff; }
   body.page-success-stories .reel-dots { display: flex; justify-content: center; gap: .45rem; margin-top: .9rem; }
-  body.page-success-stories .reel-dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; background: color-mix(in srgb, var(--ag-green-700) 35%, var(--ag-line)); cursor: pointer; transition: width .35s var(--sm), background-color .35s var(--sm); }
+  body.page-success-stories .reel-dots button { position: relative; width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; background: color-mix(in srgb, var(--ag-green-700) 35%, var(--ag-line)); cursor: pointer; transition: width .35s var(--sm), background-color .35s var(--sm); }
+  @media (max-width: 767.98px) {
+    body.page-success-stories .reel-dots button::before { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+  }
   body.page-success-stories .reel-dots button[aria-current="true"] { width: 1.6rem; background: var(--ag-green-700); }
   
   /* ==========================================================================
