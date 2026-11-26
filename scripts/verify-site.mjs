@@ -28,6 +28,7 @@ function fail(message) {
 }
 
 const titles = new Map();
+const shells = [];
 for (const file of pages) {
   const html = readFileSync(file, "utf8");
   const rel = file.slice(root.length + 1).replace(/\\/g, "/");
@@ -56,10 +57,32 @@ for (const file of pages) {
     if (!url || /^(?:https?:|mailto:|tel:|javascript:|#|data:)/.test(url)) continue;
     url = url.split("#")[0].split("?")[0];
     if (!url) continue;
-    const abs = resolve(dirname(file), decodeURIComponent(url));
+    const decoded = decodeURIComponent(url);
+    const abs = decoded.startsWith("/") ? join(root, decoded.slice(1)) : resolve(dirname(file), decoded);
     if (!existsSync(abs) || !statSync(abs).isFile()) fail(rel + " missing " + found[1]);
   }
+  const nav = html.match(/<!-- ag:navbar -->([\s\S]*?)<!-- \/ag:navbar -->/);
+  const foot = html.match(/<!-- ag:footer -->([\s\S]*?)<!-- \/ag:footer -->/);
+  if (!nav || !foot) fail(rel + " missing shared shell");
+  else {
+    const outside = html
+      .replace(/<!-- ag:navbar -->[\s\S]*?<!-- \/ag:navbar -->/g, "")
+      .replace(/<!-- ag:footer -->[\s\S]*?<!-- \/ag:footer -->/g, "");
+    if (/<header[^>]*class="[^"]*\b(?:site-nav|az-nav|ag-header)\b/.test(outside)) fail(rel + " has a header outside the shell");
+    if (/<footer[^>]*class="[^"]*\b(?:az-footer|ag-footer)\b/.test(outside)) fail(rel + " has a footer outside the shell");
+    const shell = nav[1] + foot[1];
+    for (const link of shell.matchAll(/href="([^"]+)"/g)) {
+      const href = link[1];
+      if (/^(?:https?:|mailto:|tel:|#)/.test(href)) continue;
+      if (!href.startsWith("/")) fail(rel + " shell link is not root-relative " + href);
+      const target = join(root, decodeURIComponent(href.slice(1).split("#")[0].split("?")[0]));
+      if (!existsSync(target)) fail(rel + " shell link missing " + href);
+    }
+    shells.push(nav[1].replace(/\s+is-current/g, "").replace(/\s+aria-current="page"/g, "").replace(/href="#(?:main|product)"/g, 'href="#CONTENT"'));
+  }
 }
+
+if (shells.length && shells.some((block) => block !== shells[0])) fail("navbar markup differs beyond the active state and skip target");
 
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
