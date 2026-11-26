@@ -123,7 +123,7 @@ function allProductsShell() {
   <link href="css/tokens.css" rel="stylesheet" />
   <link href="css/base.css" rel="stylesheet" />
   <link href="css/components.css" rel="stylesheet" />
-  <link href="css/site-nav.css" rel="stylesheet" />
+  <link href="css/site-shell.css" rel="stylesheet" />
   <link href="css/pages/all-products.css" rel="stylesheet" />
 </head>
 <body class="ag page-all-products">

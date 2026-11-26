@@ -134,6 +134,14 @@ function pageHtml(product, group, file) {
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>
+    try {
+      var savedTheme = localStorage.getItem("ag-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+  </script>
 <title>${esc(name)} | Human Health | Ashwamedh</title>
 <meta name="description" content="${esc(description)}" />
 <link rel="canonical" href="https://ashwamedhgroup.com/products/${file}.html" />
@@ -146,53 +154,17 @@ function pageHtml(product, group, file) {
 <link href="../img/favicon.ico" rel="icon" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet" />
 <script src="../js/vendor/lucide-1.81.0.min.js"></script>
-<link href="../css/bootstrap.min.css" rel="stylesheet" />
 <link href="../css/product-detail.css" rel="stylesheet" />
 <script type="application/ld+json">${json}</script>
-<link href="../css/site-nav.css" rel="stylesheet" />
+<link href="../css/site-shell.css" rel="stylesheet" />
 </head>
 <body class="az-page">
-<a class="az-skip" href="#product">Skip to product</a>
-<header class="site-nav" id="azNav">
-  <div class="site-nav-wrap">
-    <nav class="navbar navbar-expand-lg navbar-light site-navbar" aria-label="Primary">
-      <a href="../index.html" class="site-logo"><img src="../images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" /></a>
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-        <div class="navbar-nav">
-          <a href="../index.html" class="nav-item nav-link">Home</a>
-          <div class="nav-item dropdown">
-            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" data-bs-display="static" role="button" aria-expanded="false">About Us</a>
-            <div class="dropdown-menu site-menu">
-              <a href="../about-company.html" class="dropdown-item">About Company</a>
-              <a href="../leadership.html" class="dropdown-item">Leadership</a>
-              <a href="../nextGenLeadership.html" class="dropdown-item">Next Gen Leadership</a>
-              <a href="../successStories.html" class="dropdown-item">Success Stories</a>
-              <a href="../group-of-companies.html" class="dropdown-item">Group Of Companies</a>
-              <a href="../company-profile.html" class="dropdown-item">Company Profile</a>
-            </div>
-          </div>
-          <div class="nav-item dropdown">
-            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" data-bs-display="static" role="button" aria-expanded="false">Products</a>
-            <div class="dropdown-menu site-menu">
-              <a href="../plant-health-products.html" class="dropdown-item">Plant Health</a>
-              <a href="../human-health-products.html" class="dropdown-item active" aria-current="page">Human Health</a>
-              <a href="../animal-health-products.html" class="dropdown-item">Animal Health</a>
-            </div>
-          </div>
-          <a href="../testimonials.html" class="nav-item nav-link">Testimonials</a>
-          <a href="../contact-us.html" class="nav-item nav-link">Contact us</a>
-          <a href="../careers.html" class="nav-item nav-link">Careers</a>
-        </div>
-      </div>
-      <a class="site-shop" href="${shop}" target="_blank" rel="noopener noreferrer">Shop Now</a>
-      <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Open menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-    </nav>
-  </div>
-</header>
+<!-- ag:navbar -->
+<!-- /ag:navbar -->
 <main id="product">
   <section class="az-hero" aria-labelledby="azTitle">
     <div class="az-wrap">
@@ -226,65 +198,12 @@ ${sections}
   <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(ctaText)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div></div></div></section>
 </main>
 <div class="az-sticky" id="azSticky"><div><small>${esc(stickyLabel)}</small><b>${esc(stickyValue)}</b></div><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer">Buy ${esc(name)}</a></div>
-<footer class="az-footer">
-  <div class="az-wrap">
-    <div class="az-foot-grid">
-      <div>
-        <a class="az-foot-brand" href="../index.html"><img src="../images/AshwamedhGroupLogo.webp" width="1254" height="1254" alt="Ashwamedh" loading="lazy" /></a>
-        <p class="az-foot-about">Plant health, human health and animal health products from the Ashwamedh Group.</p>
-      </div>
-      <div>
-        <h2>Our Office</h2>
-        <p class="az-contact"><i data-lucide="map-pin" aria-hidden="true"></i><span>Plot No. B-27 (also listed as Plot No. A-27), MIDC Industrial Estate, Kopargaon, Ahilyanagar / Ahmednagar, Maharashtra 423601</span></p>
-        <p class="az-contact"><i data-lucide="map-pin" aria-hidden="true"></i><span>Alternative: Shop No.29,30, Gokul Nagari, Gokul Complex, Kopargaon, Maharashtra</span></p>
-        <p class="az-contact"><i data-lucide="phone" aria-hidden="true"></i><a href="tel:+917768004545">+91 7768004545</a></p>
-        <p class="az-contact"><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:ashwamedhoffice@gmail.com">ashwamedhoffice@gmail.com</a></p>
-        <div class="az-social">
-          <a href="https://x.com/waghc_dr?s=20" aria-label="Ashwamedh on X"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M14.7 10.3 22 2h-1.7l-6.3 7.2L8.8 2H2l7.7 11.1L2 22h1.7l6.8-7.8L15.2 22H22l-7.3-11.7Zm-2.4 2.8-.8-1.1L4.3 3.3h2.7l5 7.2.8 1.1 6.6 9.4h-2.7l-5.4-7.9Z"/></svg></a>
-          <a href="https://www.facebook.com/ashwamedh.agri" aria-label="Ashwamedh on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1Z"/></svg></a>
-          <a href="https://www.youtube.com/@AshwamedhAgri" aria-label="Ashwamedh on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M23 12.2s0-3.2-.4-4.6c-.2-.9-.9-1.6-1.8-1.8C19.2 5.4 12 5.4 12 5.4s-7.2 0-8.8.4c-.9.2-1.6.9-1.8 1.8C1 9 1 12.2 1 12.2s0 3.2.4 4.6c.2.9.9 1.6 1.8 1.8 1.6.4 8.8.4 8.8.4s7.2 0 8.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.4.4-4.6.4-4.6ZM9.8 15.5v-6.6l6.2 3.3-6.2 3.3Z"/></svg></a>
-          <a href="https://www.linkedin.com/company/ashwamedh-group/" aria-label="Ashwamedh on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M5.7 8.7H2.9V21h2.8V8.7ZM4.3 3C3.2 3 2.4 3.8 2.4 4.8S3.2 6.6 4.3 6.6 6.2 5.8 6.2 4.8 5.4 3 4.3 3ZM21 21h-2.8v-6.2c0-1.8-.8-2.4-1.8-2.4s-2 .9-2 2.5V21H11.6V8.7h2.7v1.7c.5-.9 1.7-1.9 3.5-1.9 2.3 0 4.2 1.5 4.2 4.8V21Z"/></svg></a>
-        </div>
-      </div>
-      <div>
-        <h2>Quick Links</h2>
-        <ul class="az-flinks">
-          <li><a href="../about-company.html">About us</a></li>
-          <li><a href="../plant-health-products.html">Products</a></li>
-          <li><a href="../testimonials.html">Testimonials</a></li>
-          <li><a href="../contact-us.html">Contact us</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Product Categories</h2>
-        <ul class="az-flinks">
-          <li><a href="../plant-health-products.html">Plant Health</a></li>
-          <li><a href="../human-health-products.html">Human Health</a></li>
-          <li><a href="../animal-health-products.html">Animal Health</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Subscribe</h2>
-        <p class="az-sub-p">For Daily Update</p>
-        <form action="https://formsubmit.co/ashwamedhit01@gmail.com" method="POST">
-          <label class="az-visually-hidden" for="whatsapp">Your WhatsApp number</label>
-          <div class="az-subscribe">
-            <input id="whatsapp" type="text" name="whatsapp" inputmode="tel" autocomplete="tel" placeholder="Your WhatsApp No." />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_next" value="https://ashwamedhgroup.com/thankyou.html" />
-            <button type="submit">Send</button>
-          </div>
-        </form>
-      </div>
-    </div>
-    <div class="az-copy"><p>&copy; <a href="#">Ashwamedh@copyright</a>, All Right Reserved.</p></div>
-  </div>
-</footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- ag:footer -->
+<!-- /ag:footer -->
 <script>
 (function () {
   var root = document.documentElement;
-  var nav = document.getElementById('azNav');
+  var nav = document.getElementById('siteNav');
   var sub = document.getElementById('azSub');
   function setOffsets() {
     var n = nav ? nav.offsetHeight : 0;
@@ -333,6 +252,9 @@ ${sections}
   if (window.lucide) lucide.createIcons({ attrs: { "stroke-width": 1.75, width: 20, height: 20 } });
 })();
 </script>
+<script src="../js/theme.js" defer></script>
+<script src="../js/motion.js" defer></script>
+<script src="../js/nav.js" defer></script>
 </body>
 </html>
 `;

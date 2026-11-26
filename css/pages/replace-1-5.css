@@ -15,13 +15,13 @@ body.rp-page{
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   font-weight:400;
 }
-body.rp-page .site-nav,
-body.rp-page .az-footer,
-body.rp-page button,
-body.rp-page input{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-body.rp-page h1,
-body.rp-page h2,
-body.rp-page h3{
+body.rp-page main button,
+body.rp-page main input,
+body.rp-page .az-sticky button,
+body.rp-page .az-sticky input{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body.rp-page main h1,
+body.rp-page main h2,
+body.rp-page main h3{
   font-family:Poppins,sans-serif;
   font-weight:600;
   letter-spacing:-.02em;
@@ -419,9 +419,6 @@ body.rp-page .az-cta h2{font-size:clamp(1.7rem,3vw,2.15rem)}
 body.rp-page .az-cta p{color:#4E5C54}
 body.rp-page .rp-cta-sel{color:#163028;font-weight:400}
 body.rp-page .rp-cta-sel b{color:#145C38}
-body.rp-page .az-footer{font-weight:400}
-body.rp-page .az-footer h2{font-family:Poppins,sans-serif;font-weight:600;letter-spacing:0;color:#fff}
-
 @media (min-width:768px){
   body.rp-page .az-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
   body.rp-page .az-media{position:sticky;top:calc(var(--az-nav) + .75rem)}
@@ -452,4 +449,30 @@ body.rp-page .az-footer h2{font-family:Poppins,sans-serif;font-weight:600;letter
   }
   body.rp-page .az-ben:last-child{border-bottom:0}
   body.rp-page .az-actions .az-btn{width:100%}
+}
+:root[data-theme="dark"] body.rp-page{
+  --az-bg:#17201b; --az-card:#1f2b24; --az-tx:#f1efe6; --az-tx2:#b3bdb4; --az-bd:#33443a;
+  --az-tint:#1f3328; --az-g1:#8fd9ae; --az-g1-dk:#5fcf8b;
+  background:var(--az-bg); color:var(--az-tx);
+}
+:root[data-theme="dark"] body.rp-page main h1,
+:root[data-theme="dark"] body.rp-page main h2,
+:root[data-theme="dark"] body.rp-page main h3,
+:root[data-theme="dark"] body.rp-page .rp-cta-sel{color:var(--az-tx)}
+:root[data-theme="dark"] body.rp-page .az-specs>div,
+:root[data-theme="dark"] body.rp-page .az-compat li{background:var(--az-card);border-color:var(--az-bd)}
+:root[data-theme="dark"] body.rp-page .az-cta-in{background:var(--az-tint)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) body.rp-page{
+    --az-bg:#17201b; --az-card:#1f2b24; --az-tx:#f1efe6; --az-tx2:#b3bdb4; --az-bd:#33443a;
+    --az-tint:#1f3328; --az-g1:#8fd9ae; --az-g1-dk:#5fcf8b;
+    background:var(--az-bg); color:var(--az-tx);
+  }
+  :root:not([data-theme="light"]) body.rp-page main h1,
+  :root:not([data-theme="light"]) body.rp-page main h2,
+  :root:not([data-theme="light"]) body.rp-page main h3,
+  :root:not([data-theme="light"]) body.rp-page .rp-cta-sel{color:var(--az-tx)}
+  :root:not([data-theme="light"]) body.rp-page .az-specs>div,
+  :root:not([data-theme="light"]) body.rp-page .az-compat li{background:var(--az-card);border-color:var(--az-bd)}
+  :root:not([data-theme="light"]) body.rp-page .az-cta-in{background:var(--az-tint)}
 }

@@ -4,7 +4,7 @@
 // Phase A marks index.html. Later phases add the same markers as each page is redesigned.
 
 import { spawnSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -64,12 +64,30 @@ const currentId = {
   "thankyou.html": "",
 };
 
-function renderNav(file) {
-  const active = new Set(activeIds[file] || []);
-  const current = currentId[file] || "";
+function catalogueOf(html) {
+  const crumb = html.match(/<nav class="az-crumb"[\s\S]*?<\/nav>/);
+  const blob = crumb ? crumb[0] : "";
+  if (blob.includes("plant-health-products.html")) return "plant";
+  if (blob.includes("human-health-products.html")) return "human";
+  if (blob.includes("animal-health-products.html")) return "animal";
+  return "";
+}
+
+function stateFor(file, html) {
+  if (activeIds[file]) {
+    return { active: new Set(activeIds[file]), current: currentId[file] || "" };
+  }
+  const cat = file.startsWith("products/") ? catalogueOf(html) : "";
+  return { active: new Set(cat ? ["products", cat] : []), current: cat };
+}
+
+function renderNav(file, html) {
+  const { active, current } = stateFor(file, html);
+  const skip = file.startsWith("products/") ? "#product" : "#main";
   const source = readFileSync(join(root, "docs/partials/navbar.html"), "utf8");
   return source
-    .replace(/\{\{active:([a-z0-9-]+)\}\}/g, (_, id) => (active.has(id) ? " active" : ""))
+    .replaceAll("{{skip}}", skip)
+    .replace(/\{\{active:([a-z0-9-]+)\}\}/g, (_, id) => (active.has(id) ? " is-current" : ""))
     .replace(/\{\{current:([a-z0-9-]+)\}\}/g, (_, id) => (id === current ? ' aria-current="page"' : ""))
     .trim();
 }
@@ -84,8 +102,12 @@ function replaceBlock(html, name, inner) {
   return html.replace(pattern, `<!-- ag:${name} -->\n${inner}\n<!-- /ag:${name} -->`);
 }
 
+const productPages = readdirSync(join(root, "products"))
+  .filter((name) => name.endsWith(".html"))
+  .map((name) => "products/" + name);
+
 let updated = 0;
-for (const file of pages) {
+for (const file of pages.concat(productPages)) {
   const path = join(root, file);
   let html;
   try {
@@ -98,9 +120,9 @@ for (const file of pages) {
     console.log("skip   " + file + " (no markers yet)");
     continue;
   }
-  const nextNav = replaceBlock(html, "navbar", renderNav(file));
+  const nextNav = replaceBlock(html, "navbar", renderNav(file, html));
   const next = replaceBlock(nextNav, "footer", renderFooter());
-  if (next.includes("{{active:") || next.includes("{{current:")) {
+  if (next.includes("{{active:") || next.includes("{{current:") || next.includes("{{skip}}")) {
     throw new Error("Unresolved partial token left in " + file);
   }
   if (next !== html) writeFileSync(path, next);
