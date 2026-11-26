@@ -67,7 +67,7 @@ function sectionBody(section) {
     }
     return '<ul class="az-benefits">' + items.map((item, index) => {
       const feature = index === 0 ? " is-feature" : "";
-      return '<li class="az-ben' + feature + '"><span class="az-ben-ic"><i class="fas fa-leaf" aria-hidden="true"></i></span><div><p>' + esc(item) + "</p></div></li>";
+      return '<li class="az-ben' + feature + '"><span class="az-ben-ic"><i data-lucide="leaf" aria-hidden="true"></i></span><div><p>' + esc(item) + "</p></div></li>";
     }).join("") + "</ul>";
   }
   if (section.text) return "<p>" + esc(section.text) + "</p>";
@@ -104,6 +104,20 @@ function pageHtml(product, group, file) {
     return '<section class="az-sec' + (tone ? " " + tone : "") + '" id="' + block.id + '" aria-labelledby="h-' + block.id + '"><div class="az-wrap"><div class="az-head"><span class="az-eyebrow">' + esc(group.name) + "</span><h2 id=\"h-" + block.id + '">' + esc(block.title) + "</h2></div>" + block.html + "</div></section>";
   }).join("\n");
   const soon = product.soon ? '<p class="az-note">Coming Soon</p>' : "";
+  const packSizes = (product.sections || [])
+    .filter((section) => heading(section.label).toLowerCase() === "presentation" && section.items)
+    .flatMap((section) => section.items.filter(Boolean))
+    .flatMap((item) => String(item).split(","))
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const packSentence = packSizes.length === 0 ? ""
+    : packSizes.length === 1 ? "Available in packing sizes " + packSizes[0] + "."
+    : packSizes.length === 2 ? "Available in packing sizes " + packSizes[0] + " and " + packSizes[1] + "."
+    : "Available in packing sizes " + packSizes.slice(0, -1).join(", ") + " and " + packSizes[packSizes.length - 1] + ".";
+  const packLine = packSentence ? '<p class="rp-sizes">' + esc(packSentence) + "</p>\n          " : "";
+  const ctaText = packSentence || blurb;
+  const stickyLabel = packSentence ? "Packing sizes" : group.name;
+  const stickyValue = packSentence ? packSizes.join(", ") : name;
   const sub = extra.map((section) => '<p class="az-sub">' + esc(section.text) + "</p>").join("");
   const description = blurb || name;
   const json = JSON.stringify({
@@ -132,10 +146,9 @@ function pageHtml(product, group, file) {
 <link href="../img/favicon.ico" rel="icon" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet" />
+<script src="../js/vendor/lucide-1.81.0.min.js"></script>
 <link href="../css/bootstrap.min.css" rel="stylesheet" />
-<link href="../css/style.css" rel="stylesheet" />
 <link href="../css/product-detail.css" rel="stylesheet" />
 <script type="application/ld+json">${json}</script>
 <link href="../css/site-nav.css" rel="stylesheet" />
@@ -187,12 +200,12 @@ function pageHtml(product, group, file) {
       <div class="az-hero-grid">
         <div class="az-media"><figure class="az-frame">${leaf}<img src="${esc(encodeURI(image))}" alt="${esc(name + " product packaging")}" fetchpriority="high" decoding="async" /></figure></div>
         <div class="az-info">
-          <span class="az-badge"><i class="fas fa-heartbeat" aria-hidden="true"></i>Human Health · ${esc(group.name)}</span>
+          <span class="az-badge"><i data-lucide="heart-pulse" aria-hidden="true"></i>Human Health · ${esc(group.name)}</span>
           <h1 id="azTitle">${esc(name)}</h1>
           <p class="az-lead">${esc(blurb)}</p>
           ${sub}
           ${soon}
-          <div class="az-actions" id="azActions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i class="fas fa-shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div>
+          ${packLine}<div class="az-actions" id="azActions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div>
           <dl class="az-keyfacts"><div><dt>Category</dt><dd>${esc(group.name)}</dd></div><div><dt>Range</dt><dd>Human Health</dd></div></dl>
         </div>
       </div>
@@ -203,16 +216,16 @@ function pageHtml(product, group, file) {
     <div class="az-wrap">
       <div class="az-head"><span class="az-eyebrow">Product data</span><h2 id="h-specifications">Specifications</h2></div>
       <dl class="az-specs">
-        <div><i class="fas fa-tag" aria-hidden="true"></i><dt>Category</dt><dd>${esc(group.name)}</dd></div>
-        <div><i class="fas fa-heartbeat" aria-hidden="true"></i><dt>Range</dt><dd>Human Health</dd></div>
-        ${product.soon ? '<div><i class="fas fa-clock" aria-hidden="true"></i><dt>Status</dt><dd>Coming Soon</dd></div>' : ""}
+        <div><i data-lucide="tag" aria-hidden="true"></i><dt>Category</dt><dd>${esc(group.name)}</dd></div>
+        <div><i data-lucide="heart-pulse" aria-hidden="true"></i><dt>Range</dt><dd>Human Health</dd></div>
+        ${product.soon ? '<div><i data-lucide="clock" aria-hidden="true"></i><dt>Status</dt><dd>Coming Soon</dd></div>' : ""}
       </dl>
     </div>
   </section>
 ${sections}
-  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(blurb)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i class="fas fa-shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div></div></div></section>
+  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(ctaText)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="../contact-us.html">Enquire Now</a></div></div></div></section>
 </main>
-<div class="az-sticky" id="azSticky"><div><small>${esc(group.name)}</small><b>${esc(name)}</b></div><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer">Buy ${esc(name)}</a></div>
+<div class="az-sticky" id="azSticky"><div><small>${esc(stickyLabel)}</small><b>${esc(stickyValue)}</b></div><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer">Buy ${esc(name)}</a></div>
 <footer class="az-footer">
   <div class="az-wrap">
     <div class="az-foot-grid">
@@ -222,15 +235,15 @@ ${sections}
       </div>
       <div>
         <h2>Our Office</h2>
-        <p class="az-contact"><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>Plot No. B-27 (also listed as Plot No. A-27), MIDC Industrial Estate, Kopargaon, Ahilyanagar / Ahmednagar, Maharashtra 423601</span></p>
-        <p class="az-contact"><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>Alternative: Shop No.29,30, Gokul Nagari, Gokul Complex, Kopargaon, Maharashtra</span></p>
-        <p class="az-contact"><i class="fa fa-phone-alt" aria-hidden="true"></i><a href="tel:+917768004545">+91 7768004545</a></p>
-        <p class="az-contact"><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:ashwamedhoffice@gmail.com">ashwamedhoffice@gmail.com</a></p>
+        <p class="az-contact"><i data-lucide="map-pin" aria-hidden="true"></i><span>Plot No. B-27 (also listed as Plot No. A-27), MIDC Industrial Estate, Kopargaon, Ahilyanagar / Ahmednagar, Maharashtra 423601</span></p>
+        <p class="az-contact"><i data-lucide="map-pin" aria-hidden="true"></i><span>Alternative: Shop No.29,30, Gokul Nagari, Gokul Complex, Kopargaon, Maharashtra</span></p>
+        <p class="az-contact"><i data-lucide="phone" aria-hidden="true"></i><a href="tel:+917768004545">+91 7768004545</a></p>
+        <p class="az-contact"><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:ashwamedhoffice@gmail.com">ashwamedhoffice@gmail.com</a></p>
         <div class="az-social">
-          <a href="https://x.com/waghc_dr?s=20" aria-label="Ashwamedh on X"><i class="fab fa-twitter" aria-hidden="true"></i></a>
-          <a href="https://www.facebook.com/ashwamedh.agri" aria-label="Ashwamedh on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-          <a href="https://www.youtube.com/@AshwamedhAgri" aria-label="Ashwamedh on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-          <a href="https://www.linkedin.com/company/ashwamedh-group/" aria-label="Ashwamedh on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="https://x.com/waghc_dr?s=20" aria-label="Ashwamedh on X"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M14.7 10.3 22 2h-1.7l-6.3 7.2L8.8 2H2l7.7 11.1L2 22h1.7l6.8-7.8L15.2 22H22l-7.3-11.7Zm-2.4 2.8-.8-1.1L4.3 3.3h2.7l5 7.2.8 1.1 6.6 9.4h-2.7l-5.4-7.9Z"/></svg></a>
+          <a href="https://www.facebook.com/ashwamedh.agri" aria-label="Ashwamedh on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1Z"/></svg></a>
+          <a href="https://www.youtube.com/@AshwamedhAgri" aria-label="Ashwamedh on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M23 12.2s0-3.2-.4-4.6c-.2-.9-.9-1.6-1.8-1.8C19.2 5.4 12 5.4 12 5.4s-7.2 0-8.8.4c-.9.2-1.6.9-1.8 1.8C1 9 1 12.2 1 12.2s0 3.2.4 4.6c.2.9.9 1.6 1.8 1.8 1.6.4 8.8.4 8.8.4s7.2 0 8.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.4.4-4.6.4-4.6ZM9.8 15.5v-6.6l6.2 3.3-6.2 3.3Z"/></svg></a>
+          <a href="https://www.linkedin.com/company/ashwamedh-group/" aria-label="Ashwamedh on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor"><path d="M5.7 8.7H2.9V21h2.8V8.7ZM4.3 3C3.2 3 2.4 3.8 2.4 4.8S3.2 6.6 4.3 6.6 6.2 5.8 6.2 4.8 5.4 3 4.3 3ZM21 21h-2.8v-6.2c0-1.8-.8-2.4-1.8-2.4s-2 .9-2 2.5V21H11.6V8.7h2.7v1.7c.5-.9 1.7-1.9 3.5-1.9 2.3 0 4.2 1.5 4.2 4.8V21Z"/></svg></a>
         </div>
       </div>
       <div>
@@ -317,6 +330,7 @@ ${sections}
     }).observe(actions);
     if (cta) new IntersectionObserver(function (en) { hidden.c = en[0].isIntersecting; update(); }).observe(cta);
   }
+  if (window.lucide) lucide.createIcons({ attrs: { "stroke-width": 1.75, width: 20, height: 20 } });
 })();
 </script>
 </body>

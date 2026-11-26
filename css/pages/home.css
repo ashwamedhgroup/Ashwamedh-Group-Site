@@ -672,5 +672,5 @@ body.page-home .product-links a {
   body.page-home .step:hover,
   body.page-home .logo-card:hover,
   body.page-home .check:hover,
-  body.page-home .tile:hover img,
-  }
+  body.page-home .tile:hover img { transform: none; }
+}
