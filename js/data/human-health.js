@@ -619,7 +619,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Orthorelief is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Morianga oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone denstity, strengthen the bones, fights againt inflammation relieving the joint pain"
+                "Orthorelief is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Morianga oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights againt inflammation relieving the joint pain"
               ]
             },
             {
@@ -629,7 +629,7 @@ window.AG_CATALOGUE = {
                 "OA (Osteoarthritis)",
                 "Joint pain",
                 "Spondylitis",
-                "RA (Rheumaroid arthritis)"
+                "RA (Rheumatoid arthritis)"
               ]
             },
             {
@@ -666,7 +666,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Orthorelief is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Morianga oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone denstity, strengthen the bones, fights againt inflammation relieving the joint pain"
+                "Orthorelief is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Morianga oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights againt inflammation relieving the joint pain"
               ]
             },
             {

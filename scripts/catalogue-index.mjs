@@ -1,6 +1,8 @@
 // Shared product index for the sitemap, the catalogue link lists, and all-products.html.
+import { execFileSync } from "node:child_process";
 import { readFileSync, readdirSync, statSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
 export const ORIGIN = "https://ashwamedhgroup.com";
 
@@ -104,8 +106,37 @@ export function loadGroups(root) {
   return { groups, files };
 }
 
+const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
+let commitDates;
+
+function loadCommitDates() {
+  if (commitDates) return commitDates;
+  commitDates = new Map();
+  try {
+    const out = execFileSync("git", ["log", "--format=%cs", "--name-only"], {
+      cwd: repoRoot,
+      encoding: "utf8",
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    let date = "";
+    for (const line of out.split(/\r?\n/)) {
+      if (/^\d{4}-\d{2}-\d{2}$/.test(line)) {
+        date = line;
+        continue;
+      }
+      const file = line.trim().replace(/\\/g, "/");
+      if (!file || !date || commitDates.has(file)) continue;
+      commitDates.set(file, date);
+    }
+  } catch {
+    commitDates = new Map();
+  }
+  return commitDates;
+}
+
 export function lastmod(path) {
-  return statSync(path).mtime.toISOString().slice(0, 10);
+  const rel = relative(repoRoot, path).replace(/\\/g, "/");
+  return loadCommitDates().get(rel) || statSync(path).mtime.toISOString().slice(0, 10);
 }
 
 export function esc(value) {
