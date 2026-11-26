@@ -275,6 +275,7 @@
 .az-foot-brand img{display:block;height:72px;width:auto}
 .az-foot-about{max-width:22rem;color:rgba(255,255,255,.7);font-size:.92rem}
 .az-foot-grid{display:grid;grid-template-columns:1fr;gap:2rem}
+.az-foot-grid>*{min-width:0}
 @media (min-width:768px){.az-foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1100px){.az-foot-grid{grid-template-columns:1.25fr 1.35fr .8fr .95fr 1.25fr;gap:2.5rem}}
 .az-contact{display:grid;grid-template-columns:1.2rem 1fr;gap:.75rem;margin:0 0 .85rem;align-items:start}
@@ -282,11 +283,11 @@
 .az-contact span,.az-contact a{overflow-wrap:anywhere}
 .az-flinks li+li{margin-top:.6rem}
 .az-social{display:flex;gap:.6rem;margin-top:1.1rem}
-.az-social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.22);color:#fff}
+.az-social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.22);color:#fff}
 .az-social a svg{width:18px;height:18px;display:block}
 .az-social a:hover{background:#fff;color:var(--az-g1)}
 .az-sub-p{margin-bottom:.8rem;color:rgba(255,255,255,.7)}
-.az-subscribe{display:flex;gap:.5rem}
+.az-subscribe{display:flex;flex-wrap:wrap;gap:.5rem;min-width:0}
 .az-subscribe input[type=text]{flex:1;min-width:0;height:48px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;padding:0 .9rem;font:inherit}
 .az-subscribe input[type=text]::placeholder{color:rgba(255,255,255,.55)}
 .az-subscribe input[type=text]:focus{outline:3px solid #a8d63f;outline-offset:1px;background:rgba(255,255,255,.12)}
@@ -403,7 +404,13 @@ html{scroll-behavior:smooth}
 .az-page #mode-of-action .az-flow li::after{display:none}
 .az-page #mode-of-action .az-flow .n{position:static;width:28px;height:28px;margin-bottom:.7rem;background:#E7F3E4;color:#145C38;border:0;font-size:.8rem;font-weight:600}
 .az-page #mode-of-action .az-flow h3{color:#fff;font-size:.95rem;margin:0 0 .35rem}
-.az-page #mode-of-action .az-flow p{color:rgba(255,255,255,.78);font-size:.82rem}
+.az-page #mode-of-action .az-flow p{color:rgba(255,255,255,.78);font-size:.875rem}
+@media (max-width:767.98px){
+  .az-page #mode-of-action .az-flow p,
+  .az-page .az-compat-note,
+  .az-page .az-note,
+  .az-page .az-sub{font-size:1rem}
+}
 .az-page .az-chips li{background:#E7F3E4;border-color:transparent;color:#1B6B45;border-radius:999px}
 .az-page .az-note{background:#E7F3E4;border:0;border-radius:12px}
 .az-page .az-compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;background:transparent;border:0;overflow:visible}

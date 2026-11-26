@@ -180,11 +180,14 @@ body.page-careers .chapter { padding-block: clamp(2.5rem, 5vw, 4rem) clamp(3rem,
 body.page-careers .career-frame {
   display: block;
   width: 100%;
-  height: min(1400px, 180vh);
+  height: min(70dvh, 36rem);
   border: 6px solid var(--ag-bg);
   border-radius: var(--ag-r-xl);
   background: var(--ag-surface);
   box-shadow: 0 30px 60px -24px rgba(26, 92, 58, 0.4);
+}
+@media (min-width: 768px) {
+  body.page-careers .career-frame { height: min(1400px, 180vh); }
 }
 body.page-careers .hero-arc { will-change: transform; backface-visibility: hidden; }
 
