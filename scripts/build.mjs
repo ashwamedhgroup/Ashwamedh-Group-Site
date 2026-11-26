@@ -3,6 +3,7 @@
 // Only files that already contain the ag:navbar / ag:footer markers are rewritten.
 // Phase A marks index.html. Later phases add the same markers as each page is redesigned.
 
+import { spawnSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -20,6 +21,7 @@ const pages = [
   "testimonials.html",
   "contact-us.html",
   "careers.html",
+  "all-products.html",
   "human-health-products.html",
   "animal-health-products.html",
   "plant-health-products.html",
@@ -37,6 +39,7 @@ const activeIds = {
   "testimonials.html": ["testimonials"],
   "contact-us.html": ["contact"],
   "careers.html": ["careers"],
+  "all-products.html": ["products"],
   "plant-health-products.html": ["products", "plant"],
   "human-health-products.html": ["products", "human"],
   "animal-health-products.html": ["products", "animal"],
@@ -54,6 +57,7 @@ const currentId = {
   "testimonials.html": "testimonials",
   "contact-us.html": "contact",
   "careers.html": "careers",
+  "all-products.html": "",
   "plant-health-products.html": "plant",
   "human-health-products.html": "human",
   "animal-health-products.html": "animal",
@@ -105,3 +109,8 @@ for (const file of pages) {
 }
 
 console.log(updated + " page(s) with shared navbar and footer.");
+
+for (const script of ["gen-discoverability.mjs", "gen-sitemap.mjs"]) {
+  const result = spawnSync(process.execPath, [join(root, "scripts", script)], { stdio: "inherit" });
+  if (result.status) process.exit(result.status);
+}

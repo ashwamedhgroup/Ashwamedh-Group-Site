@@ -638,6 +638,23 @@ body.page-home .hero-bg,
 body.page-home .cta-ring,
 body.page-home .float-badge { will-change: transform; backface-visibility: hidden; }
 
+body.page-home .product-links h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 0 0 1rem;
+}
+body.page-home .product-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+body.page-home .product-links a {
+  color: var(--ag-green-800);
+  font-weight: 700;
+}
+
 /* ==========================================================================
    Reduced motion
    ========================================================================== */

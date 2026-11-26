@@ -489,14 +489,14 @@ window.AG_CATALOGUE = {
         {
           "name": "Ayurlaps",
           "image": "images/products-photos/animal-webp/pol-ayurlaps.webp",
-          "blurb": "Prolyaps sympton management , Helps manage prolyaps sympton in poultry.",
+          "blurb": "Prolapse symptom management , Helps manage prolapse symptom in poultry.",
           "soon": false,
           "modalTitle": "Ayurlaps",
           "sections": [
             {
               "type": "text",
               "label": "",
-              "text": "Prolyaps sympton management , Helps manage prolyaps sympton in poultry."
+              "text": "Prolapse symptom management , Helps manage prolapse symptom in poultry."
             },
             {
               "type": "list",
@@ -1956,14 +1956,14 @@ window.AG_CATALOGUE = {
         {
           "name": "GutewellPro",
           "image": "images/products-photos/vet/gutwellpro-vet.png",
-          "blurb": "Ashwamedh GutwellPPro - Your key to optimal digestion, enhance milk production,and preventing loose dropping.",
+          "blurb": "Ashwamedh GutwellPro - Your key to optimal digestion, enhance milk production, and preventing loose droppings.",
           "soon": false,
           "modalTitle": "GutwellPro",
           "sections": [
             {
               "type": "text",
               "label": "",
-              "text": "Ashwamedh GutwellPPro - Your key to optimal digestion, enhance milk production,and preventing loose dropping."
+              "text": "Ashwamedh GutwellPro - Your key to optimal digestion, enhance milk production, and preventing loose droppings."
             },
             {
               "type": "list",

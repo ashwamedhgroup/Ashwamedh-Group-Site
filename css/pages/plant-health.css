@@ -324,3 +324,23 @@ body.page-health .hero-arc { will-change: transform; backface-visibility: hidden
   body.page-health .cat-card:hover { transform: none; }
   body.page-health .cat-drop-btn svg { transition: none; }
 }
+
+body.page-health .ag-browse {
+  margin: 1.5rem 0 0;
+  color: var(--ag-ink, #1c2b24);
+}
+body.page-health .ag-browse summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+body.page-health .ag-browse ul {
+  columns: 2;
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+}
+body.page-health .ag-browse a {
+  color: var(--ag-green-800, #14663a);
+}
+@media (max-width: 640px) {
+  body.page-health .ag-browse ul { columns: 1; }
+}

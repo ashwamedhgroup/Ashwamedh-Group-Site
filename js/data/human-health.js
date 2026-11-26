@@ -653,14 +653,14 @@ window.AG_CATALOGUE = {
         {
           "name": "Thyromon",
           "image": "images/products-photos/human-webp/Thyromon.webp",
-          "blurb": "An Ayurvedic Polyherbal medicine for Hyperthyroidsm.",
+          "blurb": "An Ayurvedic Polyherbal medicine for Hyperthyroidism.",
           "soon": false,
           "modalTitle": "Thyromon",
           "sections": [
             {
               "type": "text",
               "label": "",
-              "text": "An Ayurvedic Polyherbal medicine for Hyperthyroidsm."
+              "text": "An Ayurvedic Polyherbal medicine for Hyperthyroidism."
             },
             {
               "type": "list",

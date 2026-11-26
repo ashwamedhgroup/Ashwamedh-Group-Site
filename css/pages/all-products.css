@@ -1,0 +1,27 @@
+body.page-all-products h1 {
+  margin: 0 0 0.5rem;
+}
+body.page-all-products .lede {
+  max-width: 42rem;
+  margin: 0 0 2rem;
+  color: var(--ag-ink-soft, #3d4f46);
+}
+body.page-all-products h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.4rem;
+}
+body.page-all-products ul {
+  columns: 3;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+body.page-all-products a {
+  color: var(--ag-green-800);
+  font-weight: 600;
+}
+@media (max-width: 900px) {
+  body.page-all-products ul { columns: 2; }
+}
+@media (max-width: 560px) {
+  body.page-all-products ul { columns: 1; }
+}
