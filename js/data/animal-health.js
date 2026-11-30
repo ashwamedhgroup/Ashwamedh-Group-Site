@@ -166,7 +166,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/metabola-poultry-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -248,7 +248,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/ashwalive-poultry-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -331,7 +331,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/vimcy.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -399,7 +399,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/layboom.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -483,7 +483,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/detoxser-poultry-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -553,7 +553,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/ayurlaps.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -611,7 +611,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/ayurcal-poultry-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -671,7 +671,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/gutwellpro.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter , 5 Liter"
         },
         {
@@ -744,7 +744,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/flydust.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "6kg , 20kg"
         },
         {
@@ -880,7 +880,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/toxifixer-for-mash-feed.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "6kg , 25kg"
         },
         {
@@ -961,7 +961,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/detoxser-poultry-products-detosxer-pol1.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "6kg, 25kg"
         },
         {
@@ -1012,7 +1012,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/toxifixer-for-pellet-feed.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "6kg , 25kg"
         },
         {
@@ -1076,7 +1076,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/montox.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "6kg, 25Kg"
         },
         {
@@ -1153,7 +1153,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/3ecol-syrup.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter, 5 Liter"
         },
         {
@@ -1177,7 +1177,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/metabola-poultry-products-metabola-powder.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Denitro",
@@ -1224,7 +1224,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/denitro.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "1 Liter , 5 Liter"
         },
         {
@@ -1267,7 +1267,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/debact.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "2 Liter"
         }
       ]
@@ -1388,7 +1388,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Cal-G",
           "sections": [],
           "page": "products/cal-g.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Biorelife",
@@ -1408,7 +1408,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Diarol",
           "sections": [],
           "page": "products/diarol.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Dewom-20",
@@ -1819,7 +1819,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/metabola-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "1 Liter , 5 Liter"
         },
         {
@@ -1883,7 +1883,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/ashwalive-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "1 Liter , 5 Liter"
         },
         {
@@ -1950,7 +1950,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/ayurcal-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "1 Liter , 5 Liter"
         },
         {
@@ -2004,7 +2004,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/gutewellpro.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "",
           "pack": "1 Liter , 5 Liter"
         }
       ]

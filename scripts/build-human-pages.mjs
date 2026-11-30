@@ -5,7 +5,17 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const shop = "https://www.ashwamedhmart.com/products";
+function martBuy(url) {
+  const value = String(url || "").trim();
+  return /^https:\/\/www\.ashwamedhmart\.com\/product\/\d+$/.test(value) ? value : "";
+}
+
+function buyMarkup(name, url, icon) {
+  const href = martBuy(url);
+  if (!href) return "";
+  const lead = icon ? '<i data-lucide="shopping-cart" aria-hidden="true"></i>' : "";
+  return `<a class="az-btn az-btn-primary" href="${href}" target="_blank" rel="noopener noreferrer">${lead}Buy ${esc(name)}</a>`;
+}
 const leaf = '<svg class="l1" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false"><path d="M50 4C22 20 10 48 18 80c4 10 10 14 16 14 30-6 52-30 48-62C80 20 66 10 50 4zm-2 16c10 8 16 20 16 36-6-4-12-10-16-18-4-6-2-12 0-18z"/></svg><svg class="l2" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false"><path d="M50 4C22 20 10 48 18 80c4 10 10 14 16 14 30-6 52-30 48-62C80 20 66 10 50 4zm-2 16c10 8 16 20 16 36-6-4-12-10-16-18-4-6-2-12 0-18z"/></svg>';
 
 const window = {};
@@ -183,7 +193,7 @@ function pageHtml(product, group, file) {
           <p class="az-lead">${esc(blurb)}</p>
           ${sub}
           ${soon}
-          ${packLine}<div class="az-actions" id="azActions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="${enquireHref(name)}" target="_blank" rel="noopener noreferrer">Enquire Now</a></div>
+          ${packLine}<div class="az-actions" id="azActions">${buyMarkup(name, product.buy, true)}<a class="az-btn az-btn-ghost" href="${enquireHref(name)}" target="_blank" rel="noopener noreferrer">Enquire Now</a></div>
           <dl class="az-keyfacts"><div><dt>Category</dt><dd>${esc(group.name)}</dd></div><div><dt>Range</dt><dd>Human Health</dd></div></dl>
         </div>
       </div>
@@ -201,9 +211,9 @@ function pageHtml(product, group, file) {
     </div>
   </section>
 ${sections}
-  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(ctaText)}</p></div><div class="az-actions"><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer"><i data-lucide="shopping-cart" aria-hidden="true"></i>Buy ${esc(name)}</a><a class="az-btn az-btn-ghost" href="${enquireHref(name)}" target="_blank" rel="noopener noreferrer">Enquire Now</a></div></div></div></section>
+  <section class="az-cta" aria-label="Order or enquire"><div class="az-wrap"><div class="az-cta-in"><div><h2>${esc(name)}</h2><p>${esc(ctaText)}</p></div><div class="az-actions">${buyMarkup(name, product.buy, true)}<a class="az-btn az-btn-ghost" href="${enquireHref(name)}" target="_blank" rel="noopener noreferrer">Enquire Now</a></div></div></div></section>
 </main>
-<div class="az-sticky" id="azSticky"><div><small>${esc(stickyLabel)}</small><b>${esc(stickyValue)}</b></div><a class="az-btn az-btn-primary" href="${shop}" target="_blank" rel="noopener noreferrer">Buy ${esc(name)}</a></div>
+${martBuy(product.buy) ? `<div class="az-sticky" id="azSticky"><div><small>${esc(stickyLabel)}</small><b>${esc(stickyValue)}</b></div>${buyMarkup(name, product.buy, false)}</div>` : ""}
 <!-- ag:footer -->
 <!-- /ag:footer -->
 <script>
@@ -271,7 +281,7 @@ data.groups.forEach((group) => {
   group.products.forEach((product) => {
     const file = pageSlug(product, group);
     product.page = "products/" + file + ".html";
-    product.buy = shop;
+    product.buy = martBuy(product.buy);
     writeFileSync(join(root, "products", file + ".html"), pageHtml(product, group, file));
     written.push(product.name + " -> " + file + ".html");
   });

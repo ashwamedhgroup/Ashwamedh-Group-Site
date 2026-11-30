@@ -409,7 +409,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/mango-pop.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Sanjivani Paan",
@@ -449,7 +449,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/sanjivani-paan.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         }
       ]
     },
@@ -504,7 +504,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/coufex.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Protek",
@@ -556,7 +556,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/protek-ayurvedic-medicines.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Nephsol",
@@ -648,7 +648,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/orthorelif.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Thyromon",
@@ -666,7 +666,7 @@ window.AG_CATALOGUE = {
               "type": "list",
               "label": "About",
               "items": [
-                "Orthorelif is a Polyherbal medicine consisting of Triphala, Trikatu, Shigru (Moringa oleifera), Nirgundi (Vitex negundo), etc. Helps to increase the Bone density, strengthen the bones, fights against inflammation relieving the joint pain"
+                "Thyromon is an Ayurvedic polyherbal medicine for hyperthyroidism."
               ]
             },
             {
@@ -787,7 +787,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/ashwalive.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Aloevera Syrup",
@@ -879,7 +879,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/neuromac.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Rectimac",
@@ -973,7 +973,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/urogen.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Metabola",
@@ -1112,7 +1112,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/anarkali-cream.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Anarkali Tea",
@@ -1152,7 +1152,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/anarkali-tea.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Carbolac",
@@ -1284,7 +1284,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/neurospinac.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": ""
         },
         {
           "name": "Minrich",

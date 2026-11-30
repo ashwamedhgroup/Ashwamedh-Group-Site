@@ -1,5 +1,7 @@
 (function () {
-  var SHOP = "https://www.ashwamedhmart.com/products";
+  function martBuy(url) {
+    return /^https:\/\/www\.ashwamedhmart\.com\/product\/\d+$/.test(String(url || "")) ? url : "";
+  }
 
   function esc(value) {
     return String(value).replace(/[&<>"]/g, function (char) {
@@ -38,7 +40,7 @@
             modalTitle: product.modalTitle,
             sections: product.sections,
             page: product.page || "",
-            buy: product.buy || "",
+            buy: martBuy(product.buy),
             pack: product.pack || "",
             hay: [product.name, product.blurb, product.modalTitle].concat(sectionText(product.sections)).join(" ")
           };
@@ -81,7 +83,7 @@
             pack: row[4] || "",
             mixing: row[6] || "",
             page: link ? link.page : "",
-            buy: link ? link.buy : SHOP,
+            buy: martBuy(link && link.buy),
             hay: [row[0], row[1], row[2], row[3], category.n].join(" ")
           };
         })
