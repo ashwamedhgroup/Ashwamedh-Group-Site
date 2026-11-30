@@ -56,8 +56,7 @@
     }
     if (backdrop) backdrop.hidden = false;
     syncInert();
-    var first = nav && nav.querySelector("a, button");
-    if (first) first.focus();
+    if (nav && nav.focus) nav.focus({ preventScroll: true });
   }
 
   function visible(el) {
