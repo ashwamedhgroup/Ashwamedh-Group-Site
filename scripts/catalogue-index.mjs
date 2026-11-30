@@ -16,6 +16,7 @@ export const MARKETING = [
   ["company-profile.html", "company-profile.html"],
   ["testimonials.html", "testimonials.html"],
   ["contact-us.html", "contact-us.html"],
+  ["privacy.html", "privacy.html"],
   ["careers.html", "careers.html"],
   ["all-products.html", "all-products.html"],
   ["plant-health-products.html", "plant-health-products.html"],
@@ -93,10 +94,12 @@ export function loadGroups(root) {
   const linked = new Set(groups.flatMap((group) => group.items.map((item) => item.file.replace(/\\/g, "/"))));
   const missing = files.filter((name) => !linked.has("products/" + name));
   const extra = [...linked].filter((file) => !files.includes(file.replace(/^products\//, "")));
-  if (missing.length || extra.length || files.length !== 127) {
+  if (missing.length || extra.length) {
     throw new Error(
-      "Product index is not 127 pages. html=" +
+      "Product index mismatch. html=" +
         files.length +
+        " linked=" +
+        linked.size +
         " missing=" +
         missing.join(",") +
         " extra=" +

@@ -87,7 +87,7 @@ if (shells.length && shells.some((block) => block !== shells[0])) fail("navbar m
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 const productLocs = locs.filter((loc) => loc.includes("/products/"));
-if (productLocs.length !== 127) fail("sitemap products " + productLocs.length);
+if (productLocs.length !== products.length) fail("sitemap products " + productLocs.length + " html " + products.length);
 if (locs.some((loc) => loc.includes("thankyou"))) fail("sitemap includes thankyou");
 const all = readFileSync(join(root, "all-products.html"), "utf8");
 const catalogues = {

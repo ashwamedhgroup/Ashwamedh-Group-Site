@@ -630,6 +630,13 @@ html.ag-lock body { overflow: hidden; }
 .ag-footer .ag-field:has(:user-invalid) .ag-field-error,
 .ag-footer .ag-field:has([aria-invalid="true"]) .ag-field-error { display: block; }
 
+.ag-footer .ag-consent {
+  margin-top: 0.75rem;
+  color: var(--sh-ink);
+  font-size: 0.85rem;
+}
+.ag-footer .ag-consent a { color: var(--sh-green-ink); }
+
 .ag-footer-bar {
   display: flex;
   flex-wrap: wrap;

@@ -227,6 +227,32 @@ body.ag .ag-field:has([aria-invalid="true"]) .ag-field-error {
   display: block;
 }
 
+body.ag .ag-consent-field { margin-top: var(--ag-s3); }
+body.ag .ag-consent {
+  display: grid;
+  grid-template-columns: 1.15rem minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: start;
+  color: var(--ag-ink);
+  font-size: var(--ag-fs-sm);
+  font-weight: 500;
+  line-height: 1.45;
+}
+body.ag .ag-consent input[type="checkbox"] {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0.15rem 0 0;
+  accent-color: var(--ag-green-700);
+  flex: none;
+}
+body.ag .ag-consent label { margin: 0; }
+body.ag .ag-consent a {
+  color: var(--ag-green-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
 /* Modals, reserved for catalogue phases */
 body.ag .modal-content {
   background: var(--ag-surface);

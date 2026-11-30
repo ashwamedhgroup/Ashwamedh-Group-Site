@@ -123,6 +123,7 @@
           <li><a href="/testimonials.html">Testimonials</a></li>
           <li><a href="/contact-us.html">Contact us</a></li>
           <li><a href="/careers.html">Careers</a></li>
+          <li><a href="/privacy.html">Privacy notice</a></li>
         </ul>
       </nav>
       <nav aria-label="Products">
@@ -138,21 +139,27 @@
         <h2>Contact</h2>
         <p class="ag-contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Plot No. B-27 (also listed as Plot No. A-27), MIDC Industrial Estate, Kopargaon, Ahilyanagar / Ahmednagar, Maharashtra 423601</span></p>
         <p class="ag-contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Alternative: Shop No.29,30, Gokul Nagari, Gokul Complex, Kopargaon, Maharashtra</span></p>
-        <p class="ag-contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4h3l2 5-2 1a12 12 0 0 0 5 5l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+917768004545">WhatsApp +91 7768004545</a></p>
-        <p class="ag-contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><a href="mailto:ashwamedhoffice@gmail.com">ashwamedhoffice@gmail.com</a></p>
+        <p class="ag-contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4h3l2 5-2 1a12 12 0 0 0 5 5l1-2 5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg><a href="https://wa.me/917768004545" target="_blank" rel="noopener noreferrer">WhatsApp +91 7768004545</a></p>
       </div>
       <div>
         <h2>Subscribe</h2>
         <p class="ag-foot-note">For Daily Update</p>
-        <form class="ag-field" action="https://formsubmit.co/ashwamedhit01@gmail.com" method="POST" data-ag-form>
-          <label for="footer-whatsapp">WhatsApp number</label>
-          <div class="ag-sub">
-            <input id="footer-whatsapp" type="tel" name="whatsapp" inputmode="tel" autocomplete="tel" required minlength="8" placeholder="Your WhatsApp No." aria-describedby="footer-whatsapp-error" />
-            <input type="hidden" name="_captcha" value="true" />
-            <input type="hidden" name="_next" value="https://ashwamedhgroup.com/thankyou.html" />
-            <button type="submit">Send</button>
+        <form class="ag-wa-form" action="https://wa.me/917768004545" method="get" target="_blank" rel="noopener noreferrer" data-ag-form data-ag-wa="917768004545">
+          <div class="ag-field">
+            <label for="footer-whatsapp">WhatsApp number</label>
+            <div class="ag-sub">
+              <input id="footer-whatsapp" type="tel" name="whatsapp" inputmode="tel" autocomplete="tel" required minlength="8" placeholder="Your WhatsApp No." aria-describedby="footer-whatsapp-error" />
+              <button type="submit">Send</button>
+            </div>
+            <p class="ag-field-error" id="footer-whatsapp-error">Enter a WhatsApp number so we can reach you.</p>
           </div>
-          <p class="ag-field-error" id="footer-whatsapp-error">Enter a WhatsApp number so we can reach you.</p>
+          <div class="ag-field ag-consent-field">
+            <div class="ag-consent">
+              <input type="checkbox" id="footer-privacy" name="privacy" required aria-describedby="footer-privacy-error" />
+              <label for="footer-privacy">I agree to the <a href="/privacy.html">privacy notice</a> and to be contacted on WhatsApp.</label>
+            </div>
+            <p class="ag-field-error" id="footer-privacy-error">Please agree to the privacy notice.</p>
+          </div>
         </form>
       </div>
     </div>

@@ -1,4 +1,4 @@
-// Regenerate sitemap.xml from the marketing pages and the 127 product pages.
+// Regenerate sitemap.xml from the marketing pages and the product pages.
 // Run from the repo root: node scripts/gen-sitemap.mjs
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";

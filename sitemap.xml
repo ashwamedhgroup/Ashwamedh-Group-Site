@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/successStories.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/group-of-companies.html</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/company-profile.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/testimonials.html</loc>
@@ -34,7 +34,11 @@
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/contact-us.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ashwamedhgroup.com/privacy.html</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://ashwamedhgroup.com/careers.html</loc>
@@ -64,24 +68,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ashwamedhgroup.com/products/air-clarifier.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ashwamedhgroup.com/products/ampower-as.html</loc>
     <lastmod>2026-11-30</lastmod>
     <image:image>
       <image:loc>https://ashwamedhgroup.com/images/products-photos/agri-webp/ampower.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ashwamedhgroup.com/products/azospirillum.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -169,13 +159,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ashwamedhgroup.com/products/borozinc.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ashwamedhgroup.com/products/calmeal.html</loc>
     <lastmod>2026-11-30</lastmod>
     <image:image>
@@ -243,13 +226,6 @@
     <lastmod>2026-11-30</lastmod>
     <image:image>
       <image:loc>https://ashwamedhgroup.com/images/products-photos/agri-webp/floramix.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ashwamedhgroup.com/products/gluconacetobacter.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -400,24 +376,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ashwamedhgroup.com/products/rhizobium.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ashwamedhgroup.com/products/sacrobact.html</loc>
     <lastmod>2026-11-30</lastmod>
     <image:image>
       <image:loc>https://ashwamedhgroup.com/images/products-photos/agri-webp/sacrobact.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ashwamedhgroup.com/products/scavenger.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -474,13 +436,6 @@
     <lastmod>2026-11-30</lastmod>
     <image:image>
       <image:loc>https://ashwamedhgroup.com/images/products-photos/agri-webp/trichofert.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ashwamedhgroup.com/products/turbo.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <image:image>
-      <image:loc>https://ashwamedhgroup.com/images/products-photos/placeholder.png</image:loc>
     </image:image>
   </url>
   <url>
