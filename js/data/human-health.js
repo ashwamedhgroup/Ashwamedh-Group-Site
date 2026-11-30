@@ -56,7 +56,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/coufex-lozenge-mint.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/15"
         },
         {
           "name": "Coufex Lozenges (Orange)",
@@ -111,7 +111,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/coufex-lozenges-orange.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/16"
         },
         {
           "name": "Coufex Lozenges (Ginger)",
@@ -166,7 +166,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/coufex-lozenges-ginger.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/17"
         },
         {
           "name": "Reflux Lozenge",
@@ -222,7 +222,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/reflux-lozenge.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/8"
         },
         {
           "name": "Rectimac Lozenge",
@@ -273,7 +273,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/rectimac-lozenge.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/9"
         },
         {
           "name": "Pomegra Charge",
@@ -314,7 +314,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/pomegra-charge.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/11"
         },
         {
           "name": "Protek",
@@ -367,7 +367,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/protek-medicated-lozenges.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/22"
         },
         {
           "name": "Mango Pop",
@@ -601,7 +601,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/nephsol.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/78"
         },
         {
           "name": "Orthorelif",
@@ -692,7 +692,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/thyromon.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/108"
         },
         {
           "name": "Prostolyte",
@@ -740,7 +740,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/prostolyte.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/89"
         },
         {
           "name": "Ashwalive",
@@ -834,7 +834,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/aloevera-syrup.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/107"
         },
         {
           "name": "Neuromac",
@@ -927,7 +927,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/rectimac.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/79"
         },
         {
           "name": "Urogen",
@@ -1022,7 +1022,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/metabola.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/93"
         },
         {
           "name": "Aloederma Cream",
@@ -1068,7 +1068,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/aloederma-cream.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/101"
         },
         {
           "name": "Anarkali Cream",
@@ -1196,7 +1196,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/carbolac.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/90"
         },
         {
           "name": "Vertica Cream",
@@ -1238,7 +1238,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/vertica-cream.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/110"
         },
         {
           "name": "Neurospinac",
@@ -1334,7 +1334,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/minrich.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/104"
         }
       ]
     }

@@ -84,7 +84,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/poultrica-poultry-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/6",
           "pack": "2 Liter, 5 Liter"
         },
         {
@@ -754,7 +754,7 @@ window.AG_CATALOGUE = {
           "soon": false,
           "modalTitle": "Flytroler",
           "page": "products/flytroler.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/124",
           "pack": "5kg, 10kg",
           "sections": [
             {
@@ -1337,7 +1337,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/mustake-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/5",
           "pack": "500 ml, 1 Liter"
         },
         {
@@ -1348,7 +1348,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Fertiac Syrup",
           "sections": [],
           "page": "products/fertiac-syrup.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/114"
         },
         {
           "name": "Lumpox",
@@ -1358,7 +1358,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Lumpox",
           "sections": [],
           "page": "products/lumpox.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/115"
         },
         {
           "name": "Growbull",
@@ -1368,7 +1368,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Growbull",
           "sections": [],
           "page": "products/growbull.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/116"
         },
         {
           "name": "Livora",
@@ -1378,7 +1378,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Livora",
           "sections": [],
           "page": "products/livora.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/117"
         },
         {
           "name": "Cal-G",
@@ -1398,7 +1398,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Biorelife",
           "sections": [],
           "page": "products/biorelife-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/119"
         },
         {
           "name": "Diarol",
@@ -1418,7 +1418,7 @@ window.AG_CATALOGUE = {
           "modalTitle": "Dewom-20",
           "sections": [],
           "page": "products/dewom-20-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products"
+          "buy": "https://www.ashwamedhmart.com/product/121"
         },
         {
           "name": "Mustake",
@@ -1482,7 +1482,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/mustake-veterinary-products-mustake.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/5",
           "pack": "200ml , 500ml , 1 Liter"
         },
         {
@@ -1565,7 +1565,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/biorelife-veterinary-products-biorelife.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/119",
           "pack": "100ml"
         },
         {
@@ -1628,7 +1628,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/dewom-20-veterinary-products-dewom.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/121",
           "pack": "500ml , 1 Liter"
         },
         {
@@ -1689,7 +1689,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/fertiac.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/114",
           "pack": "1 Liter , 5 Liter"
         },
         {
@@ -1756,7 +1756,7 @@ window.AG_CATALOGUE = {
             }
           ],
           "page": "products/poultrica-veterinary-products.html",
-          "buy": "https://www.ashwamedhmart.com/products",
+          "buy": "https://www.ashwamedhmart.com/product/6",
           "pack": "1 Liter , 5 Liter"
         },
         {
