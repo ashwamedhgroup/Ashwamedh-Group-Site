@@ -27,6 +27,7 @@ const pages = [
   "animal-health-products.html",
   "plant-health-products.html",
   "thankyou.html",
+  "404.html",
 ];
 
 const activeIds = {
@@ -46,6 +47,7 @@ const activeIds = {
   "human-health-products.html": ["products", "human"],
   "animal-health-products.html": ["products", "animal"],
   "thankyou.html": [],
+  "404.html": [],
 };
 
 const currentId = {
@@ -65,6 +67,7 @@ const currentId = {
   "human-health-products.html": "human",
   "animal-health-products.html": "animal",
   "thankyou.html": "",
+  "404.html": "",
 };
 
 function catalogueOf(html) {

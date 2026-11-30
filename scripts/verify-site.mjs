@@ -38,9 +38,9 @@ for (const file of pages) {
   const h1 = html.match(/<h1[\s>]/g) || [];
   if (title.length !== 1) fail(rel + " titles " + title.length);
   if (desc.length !== 1) fail(rel + " descriptions " + desc.length);
-  if (rel === "thankyou.html") {
-    if (canon.length) fail("thankyou has a canonical");
-    if (!html.includes('name="robots" content="noindex,follow"')) fail("thankyou missing noindex");
+  if (rel === "thankyou.html" || rel === "404.html") {
+    if (canon.length) fail(rel + " has a canonical");
+    if (!html.includes('name="robots" content="noindex,follow"')) fail(rel + " missing noindex");
   } else if (canon.length !== 1) fail(rel + " canonicals " + canon.length);
   if (h1.length !== 1) fail(rel + " h1 " + h1.length);
   if (rel.startsWith("products/")) {
@@ -89,6 +89,7 @@ const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[
 const productLocs = locs.filter((loc) => loc.includes("/products/"));
 if (productLocs.length !== products.length) fail("sitemap products " + productLocs.length + " html " + products.length);
 if (locs.some((loc) => loc.includes("thankyou"))) fail("sitemap includes thankyou");
+if (locs.some((loc) => loc.includes("/404"))) fail("sitemap includes 404");
 const all = readFileSync(join(root, "all-products.html"), "utf8");
 const catalogues = {
   plant: readFileSync(join(root, "plant-health-products.html"), "utf8"),

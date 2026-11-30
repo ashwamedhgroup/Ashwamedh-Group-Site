@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "public");
 const dirs = ["css", "js", "img", "images", "products"];
-const named = ["robots.txt", "sitemap.xml", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "site.webmanifest"];
+const named = ["robots.txt", "sitemap.xml", "CNAME", "favicon.ico", "favicon.png", "apple-touch-icon.png", "site.webmanifest", ".htaccess"];
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out);

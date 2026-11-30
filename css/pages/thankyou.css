@@ -2,7 +2,8 @@
    File: thankyou.html
    Sections: success state */
 
-body.page-thankyou .thanks {
+body.page-thankyou .thanks,
+body.page-404 .thanks {
   min-height: 60vh;
   min-height: 60dvh;
   display: grid;
@@ -10,6 +11,14 @@ body.page-thankyou .thanks {
   text-align: center;
   padding-block: var(--ag-s7);
 }
+
+body.page-404 .thanks .ag-wrap { max-width: 36rem; }
+body.page-404 .ag-eyebrow {
+  margin: 0 0 var(--ag-s2);
+  color: var(--ag-green-700);
+}
+body.page-404 h1 { margin: 0 0 var(--ag-s4); }
+body.page-404 .thanks p a + a { margin-left: 0.5rem; }
 
 body.page-thankyou .mark {
   width: 5.5rem;
