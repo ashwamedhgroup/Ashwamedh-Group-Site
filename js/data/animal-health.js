@@ -403,90 +403,6 @@ window.AG_CATALOGUE = {
           "pack": "2 Liter , 5 Liter"
         },
         {
-          "name": "Detoxser",
-          "image": "images/products-photos/animal-webp/pol-detoxser.webp",
-          "blurb": "Liver and kidney function enhancer enhances liver and kidney function for overall well-being.",
-          "soon": false,
-          "modalTitle": "Detoxser",
-          "sections": [
-            {
-              "type": "text",
-              "label": "",
-              "text": "Liver and kidney function enhancer enhances liver and kidney function for overall well-being."
-            },
-            {
-              "type": "list",
-              "label": "Benefits:",
-              "items": [
-                "Liver regeneration, revitalization and rejuvenation.",
-                "Detoxifies, and thus prevents liver damage.",
-                "Reduces swelling, inflammation and serum uric acids.",
-                "Increase general metabolism.",
-                "Improve liver and kidney function."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Indications:",
-              "items": [
-                "Poly herbal Liver Detoxifying formulation.",
-                "Nutritional secondary metabolites.",
-                "Natural plant based Mineral."
-              ]
-            },
-            {
-              "type": "tables",
-              "label": "Dosage:",
-              "tables": [
-                {
-                  "caption": "Broilers",
-                  "rows": [
-                    [
-                      "From 0 to 2 week",
-                      "100ml 1000 Chicks"
-                    ],
-                    [
-                      "From 3 to 4 week",
-                      "100 to 150ml 1000 Birds"
-                    ],
-                    [
-                      "From 5 week onwards",
-                      "150 to 200ml 1000 Birds"
-                    ]
-                  ]
-                },
-                {
-                  "caption": "Layers",
-                  "rows": [
-                    [
-                      "For Chicks",
-                      "100ml 1000 Chicks"
-                    ],
-                    [
-                      "For Growers",
-                      "100 to 150ml 1000 Birds"
-                    ],
-                    [
-                      "For Layers",
-                      "150 to 200ml 1000 Birds"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Presentation:",
-              "items": [
-                "2 Liter , 5 Liter"
-              ]
-            }
-          ],
-          "page": "products/detoxser-poultry-products.html",
-          "buy": "",
-          "pack": "2 Liter , 5 Liter"
-        },
-        {
           "name": "Ayurlaps",
           "image": "images/products-photos/animal-webp/pol-ayurlaps.webp",
           "blurb": "Prolapse symptom management , Helps manage prolapse symptom in poultry.",
@@ -615,137 +531,149 @@ window.AG_CATALOGUE = {
           "pack": "2 Liter , 5 Liter"
         },
         {
-          "name": "GutwellPro",
-          "image": "images/products-photos/animal-webp/pol-gutwellpro.webp",
-          "blurb": "Biotechnical feed supplememt for gut health",
+          "name": "Pro Poultry Plus",
+          "image": "images/products-photos/animal-webp/propoultryplus.webp",
+          "blurb": "Probiotic supplement for loose dropping.",
           "soon": false,
-          "modalTitle": "GutwellPro",
+          "modalTitle": "Pro Poultry Plus",
           "sections": [
             {
               "type": "text",
               "label": "",
-              "text": "Enzyme Feed Supplement"
+              "text": "Brand: Pro Poultry+"
             },
             {
-              "type": "list",
-              "label": "Composition:",
-              "items": [
-                "Protease and Amylase:Potent enzymes for improved protein and starch digestion.",
-                "Organic Acids: Maintain balanced gut pH for optimal nutrient absorption.",
-                "Secondary Metabolities: Enhance overall health and vitality.",
-                "Vitamin B Complex:Essential for energy conversion and well being.",
-                "Flavonoids:Natural antioxidants for immune support.",
-                "Calcium and Phosphorous:Vital minerals for bone health and eggshell quality.",
-                "Trace Minerals:Ensure overall nutrient balance."
-              ]
+              "type": "text",
+              "label": "",
+              "text": "Probiotic Supplement"
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "For Loose Dropping"
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "प्रोबायोटिक सप्लिमेंट"
+            },
+            {
+              "type": "text",
+              "label": "",
+              "text": "लाखो शेतकऱ्यांच्या समृद्धीचे प्रतीक"
             },
             {
               "type": "list",
               "label": "Benefits:",
               "items": [
-                "Enhanced Digestion:Gutwellpro advanced enzyme blend improves food digestion, efficiently converting it into energy for your poultry.",
-                "Loose Dropping Prevention: Our formula is proven to maintain healthy and consistent stool quality, preventing loose droppings and promoting digestive health.",
-                "Weight Gain & Egg Production: Gutwellpro enhances weight gain in broilers and boosts egg production by 15 to 20 percent in layers and breeding farms.",
-                "Reduced Stress:Poultry health can suffer due to bacterial infections. Our supplement helps reduce stress caused by these infections, ensuring healthier flocks.",
-                "Improved Egg Quality :Gutwellpro supports the quality of eggs produced by your layer and breeder."
+                "Promotes Gut Health: Enhances beneficial microbial flora in the gut. Improves nutrient absorption and digestion.",
+                "Coccidiosis Prevention: Contains strains effective in preventing coccidiosis. Supports intestinal health, reducing the risk of infections.",
+                "Firm Stools and Loose Dropping Control: Regulates bowel movements, leading to firmer stools. Aids in controlling loose droppings, promoting cleaner living conditions.",
+                "Boosts Immunity: Enhances the overall immune response of poultry birds. Reduces susceptibility to common infections.",
+                "Improves Overall Health: Supports the well-being of poultry birds by maintaining a healthy gut microbiota. Contributes to the overall health and vitality of the flock."
               ]
             },
             {
-              "type": "list",
+              "type": "tables",
+              "label": "Available pack sizes:",
+              "tables": [
+                {
+                  "caption": "",
+                  "rows": [
+                    [
+                      "Packing",
+                      "Size"
+                    ],
+                    [
+                      "Small",
+                      "250 g"
+                    ],
+                    [
+                      "Medium",
+                      "500 g"
+                    ],
+                    [
+                      "Large",
+                      "1 kg"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tables",
               "label": "Dosage:",
-              "items": [
-                "Broilers :",
-                "1st Week : 100ml for every, 1000 flocks for 3 to 4 days per day.",
-                "2nd Week:150 ml for every 1000 flocks for 3 to 4 days.",
-                "3rd Week:200ml for every 1000 flocks for 3 to 4 days.",
-                "Layers and Breeders :",
-                "Administer 150ml to 200ml per day for 3 to 4 days"
+              "tables": [
+                {
+                  "caption": "Broiler (ब्रॉयलर)",
+                  "rows": [
+                    [
+                      "Bird age",
+                      "Dosage"
+                    ],
+                    [
+                      "0–2 weeks",
+                      "100 g per 1,000 birds"
+                    ],
+                    [
+                      "3–4 weeks",
+                      "150 g per 1,000 birds"
+                    ],
+                    [
+                      "5 weeks onwards",
+                      "150 g per 1,000 birds"
+                    ]
+                  ]
+                },
+                {
+                  "caption": "Layer (लेयर)",
+                  "rows": [
+                    [
+                      "Bird category",
+                      "Dosage"
+                    ],
+                    [
+                      "Chicks (पिल्ले)",
+                      "100 g per 1,000 birds"
+                    ],
+                    [
+                      "Growing-stage birds",
+                      "150 g per 1,000 birds"
+                    ],
+                    [
+                      "Egg-laying birds",
+                      "150 g per 1,000 birds"
+                    ]
+                  ]
+                }
               ]
             },
             {
               "type": "list",
               "label": "Presentation:",
               "items": [
-                "2 Liter , 5 Liter"
+                "250 g, 500 g, 1 kg"
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Company:",
+              "items": [
+                "Ashwamedh Medicare Pvt. Ltd.",
+                "Phone: +91 7768004545",
+                "Phone: +91 7768004552",
+                "Email: ashwamedhoffice@gmail.com",
+                "Email: office@ashwamedhgroup.com",
+                "Website: www.ashwamedhmart.com",
+                "Website: www.ashwamedhgroup.com",
+                "Instagram: ashwamedhgroup",
+                "Facebook: ashwamedh agro chemicals pvt. ltd."
               ]
             }
           ],
           "page": "products/gutwellpro.html",
           "buy": "",
-          "pack": "2 Liter , 5 Liter"
-        },
-        {
-          "name": "FlyDust",
-          "image": "images/products-photos/animal-webp/pol-flydust.webp",
-          "blurb": "Formulated With Specialized Cell Culture For Effective Fly Management",
-          "soon": false,
-          "modalTitle": "FlyDust",
-          "sections": [
-            {
-              "type": "text",
-              "label": "",
-              "text": "Formulated With Specialized Cell Culture For Effective Fly Management"
-            },
-            {
-              "type": "list",
-              "label": "Benefits:",
-              "items": [
-                "Specialized cell culture for targeted fly management. Proven efficacy in controlling fly populations in layer poultry farms."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Applications:",
-              "items": [
-                "Apply on layer poultry farms to control fly populations. Dusting of cultures every week for continuous fly population control."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Precautions",
-              "items": [
-                "Keep out of reach of children and pets. Avoid direct contact with eyes and skin. Store in a cool, dry place away from direct sunlight."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Caution:",
-              "items": [
-                "For agricultural use only. Follow recommended application rates."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Directions for Use:",
-              "items": [
-                "Wear protective gear during application. Ensure even distribution of Fly Dust on surfaces prone torly infestation. Apply weekly for optimal results"
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Environmental Note:",
-              "items": [
-                "Fly Dust is designed to be environmentally friendly, minimizing impact on non-target organisms."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Use:",
-              "items": [
-                "20 kg. FLY DUST for 5000 sq. fit shade area of litter."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Presentation:",
-              "items": [
-                "6kg , 20kg"
-              ]
-            }
-          ],
-          "page": "products/flydust.html",
-          "buy": "",
-          "pack": "6kg , 20kg"
+          "pack": "250 g, 500 g, 1 kg"
         },
         {
           "name": "Flytroler",
@@ -833,120 +761,54 @@ window.AG_CATALOGUE = {
           ]
         },
         {
-          "name": "ToxiFixer(for mash feed)",
-          "image": "images/products-photos/animal-webp/toxifixer-mach.webp",
-          "blurb": "Toxin binder for feed supplement safeguards poultry from harmful toxins.",
+          "name": "Flymate Trap",
+          "image": "images/products-photos/animal-webp/FlymateTrap.webp",
+          "blurb": "Natural bait for fly management for poultry farms.",
           "soon": false,
-          "modalTitle": "ToxiFixer(for mash feed)",
+          "modalTitle": "Flymate Trap",
           "sections": [
             {
               "type": "text",
               "label": "",
-              "text": "Toxin binder for feed supplement safeguards poultry from harmful toxins."
+              "text": "Agro / Veterinary / Poultry"
             },
-            {
-              "type": "list",
-              "label": "Benefits:",
-              "items": [
-                "Mycotoxin Binding: Toxifixer effectively binds mycotoxins present in feed, preventing them from harming your Flock.",
-                "Detoxification: ToxiFixer helps in detoxifying the feed, ensuring that your Flock is not exposed to harmful contaminants.",
-                "Improved Digestion: It aids in promoting better digestion and nutrient absorption, leading to healthier Flock.",
-                "Enhanced Immunity: ToxiFixer strengthens the immune system of your bird",
-                "Better Growth:Regular use of ToxiFixer can result in improved weight gain and overall growth of your Flock A little Toxifixer goes a long way in safeguarding your Flock.",
-                "Cost-Effective: A little Toxifixer goes a long way in safeguarding your Flock."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Usage Guideline:",
-              "items": [
-                "1.Standard Dose (Normal Conditions): For Broilers, Layer , and breeders farms add 1kg of toxifixer per 1 metric ton of feed.",
-                "2.High-Toxicity situations (when toxin level are elevated): For broiler , layer , and breeder farms use 1.5kg of toxifixer per 1 metric ton of feed."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "How To Use:",
-              "items": [
-                "Mix Toxifixer thoroughly with the complete batch of feed.Ensure even distribution of toxifixer."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Presentation:",
-              "items": [
-                "6kg , 25kg"
-              ]
-            }
-          ],
-          "page": "products/toxifixer-for-mash-feed.html",
-          "buy": "",
-          "pack": "6kg , 25kg"
-        },
-        {
-          "name": "Detoxser",
-          "image": "images/products-photos/animal-webp/detoxser.webp",
-          "blurb": "Liver and kidney function enhancer enhances liver and kidney function for overall well-being.",
-          "soon": false,
-          "modalTitle": "Detoxser",
-          "sections": [
             {
               "type": "text",
               "label": "",
-              "text": "Liver and kidney function enhancer enhances liver and kidney function for overall well-being."
+              "text": "Clean Farm, Healthy Birds, Better Productivity"
             },
             {
-              "type": "list",
-              "label": "Benefits:",
-              "items": [
-                "Liver Support: The combination of Herble Blend promote liver health, aiding in efficient metabolism and detoxification processes.",
-                "Kidney Health: The combination of Herble Blend promote support kidney health by promoting waste elimination and maintaining balanced fluid levels.",
-                "Natural and Safe: This herbal premix offers a natural and safe approach to liver and kidney support, avoiding potential side effects associated with synthetic additives. while these ingredients are traditionally believed to have potential benefits for liver and kidney health",
-                "Antioxidant Protection: The Herble Blend reach in antioxidant properties help protect liver and kidney cells from oxidative damage, ensuring longevity and optimal function.",
-                "Digestive Efficiency: The Herble Blend in better digestion, which indirectly benefits the liver and kidneys by ensuring nutrient absorption and waste elimination."
-              ]
-            },
-            {
-              "type": "tables",
-              "label": "Dosage:",
-              "tables": [
-                {
-                  "caption": "Broiler Feed",
-                  "rows": [
-                    [
-                      "Prestarter",
-                      "0.5 to 0.75Kg. per ton"
-                    ],
-                    [
-                      "Starter",
-                      "0.75 to 1 Kg. Per ton"
-                    ],
-                    [
-                      "Finisher",
-                      "1kg to 1.5kg. Per ton"
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "tables",
+              "type": "text",
               "label": "",
+              "text": "लाखो शेतकऱ्यांच्या समृद्धीचे प्रतीक"
+            },
+            {
+              "type": "text",
+              "label": "About:",
+              "text": "A natural fruit and yeast-based attractant specially formulated to attract and trap house flies and other flying insects in poultry farms, helping maintain a clean, healthy, and odour-free environment."
+            },
+            {
+              "type": "tables",
+              "label": "Composition:",
               "tables": [
                 {
-                  "caption": "Layer Feed",
+                  "caption": "",
                   "rows": [
                     [
-                      "Chicks",
-                      "0.5 to 0.75Kg. per ton"
+                      "Ingredient",
+                      "Quantity"
                     ],
                     [
-                      "Growing Bird",
-                      "0.75 to 1Kg. Per ton"
+                      "Protein Hydrolysates",
+                      "10%"
                     ],
                     [
-                      "Layer Bird",
-                      "1kg to 1.5kg. Per ton"
+                      "Fruit Extract & Plant Source",
+                      "Q.S. (Quantum Satis)"
+                    ],
+                    [
+                      "Total",
+                      "100%"
                     ]
                   ]
                 }
@@ -954,66 +816,69 @@ window.AG_CATALOGUE = {
             },
             {
               "type": "list",
-              "label": "Presentation:",
-              "items": [
-                "6kg, 25kg"
-              ]
-            }
-          ],
-          "page": "products/detoxser-poultry-products-detosxer-pol1.html",
-          "buy": "",
-          "pack": "6kg, 25kg"
-        },
-        {
-          "name": "ToxiFixer(for pellet feed)",
-          "image": "images/products-photos/animal-webp/toxifixer.webp",
-          "blurb": "Toxin binder for feed supplement safeguards poultry from harmful toxins.",
-          "soon": false,
-          "modalTitle": "ToxiFixer(for pellet feed)",
-          "sections": [
-            {
-              "type": "text",
-              "label": "",
-              "text": "Toxin binder for feed supplement safeguards poultry from harmful toxins."
-            },
-            {
-              "type": "list",
               "label": "Benefits:",
               "items": [
-                "Mycotoxin Binding: Toxifixer effectively binds mycotoxins present in feed, preventing them from harming your Flock.",
-                "Detoxification: ToxiFixer helps in detoxifying the feed, ensuring that your Flock is not exposed to harmful contaminants.",
-                "Improved Digestion: It aids in promoting better digestion and nutrient absorption, leading to healthier Flock.",
-                "Enhanced Immunity: ToxiFixer strengthens the immune system of your bird",
-                "Better Growth:Regular use of ToxiFixer can result in improved weight gain and overall growth of your Flock A little Toxifixer goes a long way in safeguarding your Flock.",
-                "Cost-Effective: A little Toxifixer goes a long way in safeguarding your Flock."
+                "Attracts and traps flies effectively.",
+                "Helps maintain farm hygiene.",
+                "Reduces odour and harmful microbes.",
+                "Natural fruit and yeast-based attractant.",
+                "Easy to use and eco-friendly."
               ]
             },
             {
               "type": "list",
-              "label": "Usage Guideline:",
+              "label": "How to prepare the fly trap:",
               "items": [
-                "1.Standard Dose (Normal Conditions): For Broilers, Layer , and breeders farms add 1kg of toxifixer per 1 metric ton of feed.",
-                "2.High-Toxicity situations (when toxin level are elevated): For broiler , layer , and breeder farms use 1.5kg of toxifixer per 1 metric ton of feed."
+                "Take 100 ml of Flymate Trap solution.",
+                "Add 100 g of jaggery (gul).",
+                "Dilute with clean water to make 1 litre of solution.",
+                "Pour into a clean jar and hang in the farm."
               ]
             },
             {
               "type": "list",
-              "label": "How To Use:",
+              "label": "Application rate:",
               "items": [
-                "Mix Toxifixer thoroughly with the complete batch of feed.Ensure even distribution of toxifixer."
+                "Broiler farms: Use 5 traps per 5,000 sq. ft. area.",
+                "Layer farms: Use 5 traps per 5,000 sq. ft. area."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Safety and caution:",
+              "items": [
+                "Keep out of reach of children.",
+                "For poultry farm use only.",
+                "Store in a cool and dry place away from direct sunlight.",
+                "Use only clean water for dilution.",
+                "Do not consume.",
+                "Do not feed to birds."
               ]
             },
             {
               "type": "list",
               "label": "Presentation:",
               "items": [
-                "6kg , 25kg"
+                "1 Ltr"
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Company:",
+              "items": [
+                "Marketed by: Ashwamedh Medicare Pvt. Ltd. (Towards Sustainable Wellness)",
+                "Manufactured by: Ashwamedh Agricare & Farm Solution Systems",
+                "Phone: +91 7768004545 / +91 7768004552",
+                "Email: office@ashwamedhgroup.com",
+                "Email: ashwamedhoffice@gmail.com",
+                "Website: www.ashwamedhgroup.com",
+                "Website: www.ashwamedhmart.com"
               ]
             }
           ],
-          "page": "products/toxifixer-for-pellet-feed.html",
+          "page": "products/flymate-trap.html",
           "buy": "",
-          "pack": "6kg , 25kg"
+          "pack": "1 Ltr"
         },
         {
           "name": "Montox",
@@ -1080,11 +945,11 @@ window.AG_CATALOGUE = {
           "pack": "6kg, 25Kg"
         },
         {
-          "name": "3ecol Syrup",
-          "image": "images/products-photos/animal-webp/3ecol.webp",
+          "name": "Gutmeg",
+          "image": "images/products-photos/animal-webp/gutmeg.webp",
           "blurb": "Immune Booster, Protect from E.coli infections",
           "soon": false,
-          "modalTitle": "3ecol Syrup",
+          "modalTitle": "Gutmeg",
           "sections": [
             {
               "type": "text",
@@ -1110,7 +975,7 @@ window.AG_CATALOGUE = {
                 "0-10 Days Old : 100 ml",
                 "10-20 Days Old : 150 ml",
                 "Above 20 Days Old : 200 ml",
-                "Add to Drinking Water : Pour the measured Anti-ECol dose into the drinking water supply.",
+                "Add to Drinking Water : Pour the measured Gutmeg dose into the drinking water supply.",
                 "Ensure Consumption : Ensure that the birds consume the medicated water within a 3-hour drinking window."
               ]
             },
@@ -1119,7 +984,7 @@ window.AG_CATALOGUE = {
               "label": "Directions for Use:",
               "items": [
                 "Step 1 : Assess the age of your poultry to determine the correct dosage.",
-                "Step 2 : Accurately measure the required volume of Anti-ECol.",
+                "Step 2 : Accurately measure the required volume of Gutmeg.",
                 "Step 3 : Integrate the measured dose into the drinking water.",
                 "Step 4 : Monitor the drinking period to ensure full consumption within 3 hours."
               ]
@@ -1155,120 +1020,6 @@ window.AG_CATALOGUE = {
           "page": "products/3ecol-syrup.html",
           "buy": "",
           "pack": "2 Liter, 5 Liter"
-        },
-        {
-          "name": "Metabola",
-          "image": "images/products-photos/animal-webp/metabola-bag.webp",
-          "blurb": "Ayurvedic supplement to boost immunity, gain weight and increase appetite.",
-          "soon": false,
-          "modalTitle": "Metabola",
-          "sections": [
-            {
-              "type": "text",
-              "label": "",
-              "text": "Poly Herbal Feed supplement for Growth. Promotion, Liver Tonic, Immuno Booster."
-            },
-            {
-              "type": "list",
-              "label": "Supplement facts :",
-              "items": [
-                "Serving Size : 1 to 1.5 Kg. per ton poultry feed Supplement"
-              ]
-            }
-          ],
-          "page": "products/metabola-poultry-products-metabola-powder.html",
-          "buy": ""
-        },
-        {
-          "name": "Denitro",
-          "image": "images/products-photos/animal-webp/denitro.webp",
-          "blurb": "An Innovative Cell Culture Designed For Efficient Denitrification To Reduce Ammonia Levels In Poultry Farms.",
-          "soon": false,
-          "modalTitle": "Denitro",
-          "sections": [
-            {
-              "type": "text",
-              "label": "",
-              "text": "Introducing Denitro, an innovative cell culture designed for efficient denitrification to reduce ammonia levels in poultry farms. This revolutionary solution offers a bird-friendly composition, ensuring a healthier environment for your poultry."
-            },
-            {
-              "type": "list",
-              "label": "Benefits:",
-              "items": [
-                "Ammonia Reduction: Denitro actively reduces ammonia levels, promoting a healthier atmosphere for poultry.",
-                "Odor Control: Effectively minimizes unpleasant odors associated with poultry farming.",
-                "Environmentally Friendly: The bird-friendly composition ensures minimal impact on poultry health and the surrounding ecosystem.",
-                "Improved Air Quality: Enhances overall air quality within poultry facilities."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Application -",
-              "items": [
-                "Dilution Ratio: Mix 10 ml of Denitro with 10 liters of water."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Application Method:",
-              "items": [
-                "Simply spray the mixture on poultry manure and moist areas in the shade."
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Presentation:",
-              "items": [
-                "1 Liter , 5 Liter"
-              ]
-            }
-          ],
-          "page": "products/denitro.html",
-          "buy": "",
-          "pack": "1 Liter , 5 Liter"
-        },
-        {
-          "name": "Debact",
-          "image": "images/products-photos/animal-webp/debact.webp",
-          "blurb": "Vector fly control effective control against vector flies.",
-          "soon": false,
-          "modalTitle": "Debact",
-          "sections": [
-            {
-              "type": "text",
-              "label": "",
-              "text": "Vector fly control effective control against vector flies."
-            },
-            {
-              "type": "list",
-              "label": "Application Method:",
-              "items": [
-                "Spray Application: Mix 10 ml of Debact with one liter of water and spray weekly on floors, wires, and shaded surfaces for comprehensive pest control.",
-                "Attractant Preparation and Placement: Create an attractant by blending 250 ml cell culture, one lit. of milk, and one kg of jaggery. Ferment the solution for two to three days and strategically place pots at 10 to 15 feet intervals outside the shade to control incoming flies"
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Benefits:",
-              "items": [
-                "Effective Pest Control: Debact efficiently manages fly and vector insect populations in poultry farms.",
-                "User-Friendly Application: The application is simple, requiring a weekly 10 ml per liter of water spray for ease of use.",
-                "Comprehensive Area Coverage: Targets critical areas such as floors, wires, and shaded surfaces, ensuring thorough protection against pests.",
-                "Long-Lasting Defense: Weekly applications provide a sustained and prolonged defense, maintaining a pest-free poultry environment.",
-                "Custom Attractant Formula: Debact presents a unique attractant preparation involving a blend of 250 ml cell culture, one liter of milk, and one kg of jaggery. Enhanced Attraction Through Fermentation:"
-              ]
-            },
-            {
-              "type": "list",
-              "label": "Presentation:",
-              "items": [
-                "2 Liter"
-              ]
-            }
-          ],
-          "page": "products/debact.html",
-          "buy": "",
-          "pack": "2 Liter"
         }
       ]
     },
